@@ -1,0 +1,110 @@
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import { useStateContext } from "../../state/Statecontext";
+
+const Navbar = (props) => {
+  const [hasPop, setHasPop] = useState(false);
+  const { user } = useStateContext();
+
+  return (
+    <nav
+      className={`navbar fixed-top navbar slideIn custom-navbar px-0 pt-0 ${
+        !props.hasBg ? "bg-light" : "text-light dd"
+      } shadow-sm`}
+    >
+      {hasPop && (
+        <nav
+          className="navbar text-light custom-navmenu themebg pt-0 growIn w-100 small"
+          onClick={() => setHasPop((prev) => !prev)}
+        >
+          <div className="container py-4 ">
+            <div className="col-lg-4 mb-3 mb-md-0 ">
+              From cybersecurity and software development to IT training and
+              educational technology services. Empowering businesses and
+              students across Wannue, Tarka.
+            </div>
+            <div className="ms-auto me-auto me-md-2">
+              <Link
+                to={"/search"}
+                className="me-1 mb-1 mb-md-0 subnav-btn rounded btn"
+                onClick={() => window.scroll({ top: 0 })}
+              >
+                Search for Housing & Land
+              </Link>
+              <Link
+                to={"/about-us"}
+                className="me-1 mb-1 mb-md-0 subnav-btn rounded btn"
+              >
+                About Us
+              </Link>
+              <Link
+                to={"/contact-us"}
+                className="me-1 mb-1 mb-md-0 subnav-btn rounded btn"
+              >
+                Contact
+              </Link>
+              <Link
+                to={user?.email ? "/auth/user-profile" : "/auth/login"}
+                className={`me-1 mb-1 mb-md-0 subnav-btn rounded btn`}
+              >
+                {user?.email ? "Profile" : "Login"}
+              </Link>
+            </div>
+          </div>
+        </nav>
+      )}
+      <div className="container pt-2">
+        <a
+          className="navbar-brand ps-2 d-flex align-items-center"
+          href="index.html"
+        >
+          <img
+            src="img/logo.png"
+            alt="GUE CYBER LIMITED Logo "
+            className="me-2 h-[30px] md:h-[40px]"
+          />
+          <span className="fs-4 fs-md-2 ">GUE CYBER LIMITED</span>
+        </a>
+        <div
+          className="d-none d-lg-flex navbar-nav ms-auto flex-row"
+          id="navbarNav"
+        >
+          <div className="nav-item">
+            <a className="nav-link" href="/">
+              Home
+            </a>
+          </div>
+          <div className="nav-item">
+            <a className="nav-link" href="#about">
+              About Us
+            </a>
+          </div>
+          <div className="nav-item">
+            <a className="nav-link" href="#services">
+              Services
+            </a>
+          </div>
+          <div className="nav-item">
+            <a className="nav-link" href="#contact">
+              Contact
+            </a>
+          </div>
+        </div>
+        <a
+          className={`burger me-2 ${hasPop && "active"} ${
+            props?.hasBg && "text-light"
+          } d-lg-none`}
+          data-bs-toggle="collapse"
+          data-bs-target="#main-navbar"
+          onClick={() => {
+            setHasPop((prev) => !prev);
+          }}
+        >
+          <span></span>
+        </a>
+      </div>
+    </nav>
+  );
+};
+
+export default Navbar;

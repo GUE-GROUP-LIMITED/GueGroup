@@ -1,0 +1,901 @@
+:root {
+  --background-color: #ffffff;
+  /* Background color for the entire website, including individual sections */
+  --default-color: #272829;
+  /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #45505b;
+  /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #0563bb;
+  /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --surface-color: #ffffff;
+  /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #ffffff;
+  /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+  --scroll-behaviour: cubic-beizer(0.1, 0.6, 1, 0.4);
+}
+
+/* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
+:root {
+  --nav-color: #45505b;
+  /* The default color of the main navmenu links */
+  --nav-hover-color: #0563bb;
+  /* Applied to main navmenu links when they are hovered over or active */
+  --nav-mobile-background-color: #ffffff;
+  /* Used as the background color for mobile navigation menu */
+  --nav-dropdown-background-color: #ffffff;
+  /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
+  --nav-dropdown-color: #212529;
+  /* Used for navigation links of the dropdown items in the navigation menu. */
+  --nav-dropdown-hover-color: #0563bb;
+  /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
+  scroll-behavior: var(--scroll-behaviour);
+}
+
+/* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
+
+.light-background {
+  --background-color: #f9f9f9;
+  --surface-color: #ffffff;
+}
+
+.dark-background {
+  --background-color: #060606;
+  --default-color: #ffffff;
+  --heading-color: #ffffff;
+  --surface-color: #252525;
+  --contrast-color: #ffffff;
+}
+
+/* Smooth scroll */
+:root {
+  scroll-behavior: smooth;
+}
+
+/*--------------------------------------------------------------
+  # General Styling & Shared Classes
+  --------------------------------------------------------------*/
+body {
+  color: var(--default-color);
+  background-color: var(--background-color);
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: color-mix(in srgb, var(--accent-color), transparent 25%);
+  text-decoration: none;
+}
+
+/*--------------------------------------------------------------
+  # Global Footer
+  --------------------------------------------------------------*/
+.footer {
+  color: var(--default-color);
+  background-color: var(--background-color);
+  font-size: 14px;
+  text-align: center;
+  padding: 30px 0;
+  position: relative;
+}
+
+.footer h3 {
+  font-size: 36px;
+  font-weight: 700;
+  position: relative;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+
+.footer p {
+  font-size: 15;
+  font-style: italic;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+.footer .social-links {
+  margin: 0 0 30px 0;
+}
+
+.footer .social-links a {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  line-height: 1;
+  margin: 0 4px;
+  border-radius: 50%;
+  text-align: center;
+  width: 36px;
+  height: 36px;
+  transition: 0.3s;
+}
+
+.footer .social-links a:hover {
+  background: color-mix(in srgb, var(--accent-color), transparent 20%);
+  text-decoration: none;
+}
+
+.footer .copyright {
+  padding-top: 25px;
+  border-top: 1px solid
+    color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.footer .credits {
+  font-size: 13px;
+  padding-top: 5px;
+}
+
+/*--------------------------------------------------------------
+  # Preloader
+  --------------------------------------------------------------*/
+@keyframes animate-preloader {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes animateGrowIn {
+  0% {
+    opacity: 0.8;
+    border-radius: 6px;
+    position: relative;
+    bottom: 3px;
+  }
+
+  100% {
+    opacity: 1;
+    border-radius: auto;
+    position: relative;
+    bottom: 0px;
+  }
+}
+
+.growIn {
+  animation: animateGrowIn 0.1s linear;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    bottom: 50px;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    bottom: 0px;
+  }
+}
+
+.slideIn {
+  animation: slideIn 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes slideLeft {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    left: 50px;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    left: 0px;
+  }
+}
+
+.slideLeft {
+  animation: slideLeft 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes slideRight {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    right: 50px;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    right: 0px;
+  }
+}
+
+.slideRight {
+  animation: slideRight 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes slideLeft {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    left: 50px;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    left: 0px;
+  }
+}
+
+.slideLeft {
+  animation: slideLeft 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes growUp {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    top: 50px;
+    scale: 0.8;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    top: 0px;
+    scale: 1;
+  }
+}
+
+.growUp {
+  animation: growUp 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0.7;
+    position: relative;
+    bottom: -50px;
+  }
+
+  100% {
+    opacity: 1;
+    position: relative;
+    bottom: 0px;
+  }
+}
+
+.slideUp {
+  animation: slideUp 0.9s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+/*--------------------------------------------------------------
+  # Scroll Top Button
+  --------------------------------------------------------------*/
+.scroll-top {
+  position: fixed;
+  visibility: hidden;
+  opacity: 0;
+  right: 15px;
+  bottom: -15px;
+  z-index: 99999;
+  background-color: var(--accent-color);
+  width: 44px;
+  height: 44px;
+  border-radius: 50px;
+  transition: all 0.4s;
+}
+
+.scroll-top i {
+  font-size: 24px;
+  color: var(--contrast-color);
+  line-height: 0;
+}
+
+.scroll-top:hover {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+  color: var(--contrast-color);
+}
+
+.scroll-top.active {
+  visibility: visible;
+  opacity: 1;
+  bottom: 15px;
+}
+
+/*--------------------------------------------------------------
+  # Disable aos animation delay on mobile devices
+  --------------------------------------------------------------*/
+@media screen and (max-width: 768px) {
+  [data-aos-delay] {
+    transition-delay: 0 !important;
+  }
+}
+
+.readmore {
+  display: inline-block;
+  border: 1px solid #4811af;
+  padding: 10px 15px;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #000;
+  transition: 0.2s all ease;
+  font-weight: 700;
+  background: #4811af !important;
+}
+
+.themebg {
+  background: #4811af !important;
+  color: #efefef;
+}
+
+.themetxt {
+  color: #4811af !important;
+}
+
+.readmore:active,
+.readmore:focus,
+.readmore:hover {
+  outline: none;
+}
+
+.readmore:hover {
+  color: #fff;
+  text-decoration: none;
+  background: #3b9916;
+}
+
+.sticky-content {
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0;
+  /* required */
+}
+
+.list-line li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 30px;
+}
+
+.list-line li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  width: 10px;
+  height: 2px;
+  background: #000;
+}
+
+.custom-progress {
+  height: 7px;
+  border-radius: 0;
+}
+
+.custom-progress .progress-bar {
+  background: #000;
+}
+
+@keyframes animate-loading {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom Navmenu */
+.custom-navmenu {
+  background: #4811af;
+}
+
+.custom-navmenu .custom-menu,
+.custom-navmenu .custom-menu li {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.custom-navmenu .custom-menu li {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+.custom-navmenu .custom-menu li a {
+  color: #fff;
+  padding: 10px 0 !important;
+}
+
+.custom-navmenu .custom-menu li a:hover {
+  text-decoration: none;
+}
+
+.custom-navmenu .custom-menu li.active a {
+  text-decoration: underline;
+}
+
+.custom-navmenu h3 {
+  font-size: 20px;
+  color: #fff;
+}
+
+.custom-navmenu p {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.custom-navmenu a {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.custom-navmenu a:hover {
+  color: #fff;
+}
+
+/* Custom Navbar */
+.custom-navbar {
+  padding-top: 50px;
+  width: 100%;
+}
+
+@media (max-width: 780px) {
+  .custom-navbar > .container {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 1.7rem;
+}
+
+/* Burger */
+.burger {
+  width: 28px;
+  height: 32px;
+  cursor: pointer;
+  position: relative;
+  color: inherit;
+}
+
+.burger:before,
+.burger span,
+.burger:after {
+  width: 100%;
+  height: 2px;
+  display: block;
+  background: #000;
+  border-radius: 2px;
+  position: absolute;
+  opacity: 1;
+  color: inherit;
+}
+
+.dd .burger:before,
+.dd .burger span,
+.dd .burger:after {
+  width: 100%;
+  height: 2px;
+  display: block;
+  background: #efefef;
+  border-radius: 2px;
+  position: absolute;
+  opacity: 1;
+  color: inherit;
+}
+
+.burger:before,
+.burger:after {
+  transition: top 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    opacity 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 1.15s cubic-bezier(0.86, 0, 0.07, 1);
+  -webkit-transition: top 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    -webkit-transform 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    opacity 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 1.15s cubic-bezier(0.86, 0, 0.07, 1);
+  content: "";
+  color: inherit;
+}
+
+.burger:before {
+  top: 4px;
+  color: inherit;
+}
+
+.burger span {
+  top: 15px;
+  color: inherit;
+}
+
+.burger:after {
+  top: 26px;
+}
+
+/* Hover */
+.burger:hover:before {
+  top: 7px;
+}
+
+.burger:hover:after {
+  top: 23px;
+}
+
+/* Click */
+.burger.active span {
+  opacity: 0;
+}
+
+.burger.active:before,
+.burger.active:after {
+  top: 40%;
+}
+
+.burger.active:before {
+  transform: rotate(45deg);
+}
+
+.burger.active:after {
+  transform: rotate(-45deg);
+}
+
+.burger:focus {
+  outline: none;
+}
+
+/*--------------------------------------------------------------
+  # Footer
+  --------------------------------------------------------------*/
+.footer {
+  padding: 0 0 4rem 0;
+}
+
+.footer a {
+  color: #000;
+}
+
+.icon {
+  position: relative;
+  bottom: 2px;
+}
+
+svg,
+path {
+  transition: none !important;
+}
+
+.downCard {
+  transition: all, 0.2s;
+  position: relative;
+  top: 40px;
+  padding: 20px;
+}
+
+.shadow-lev {
+  box-shadow: 0 20px 2rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.ani {
+  transition: all, 0.2s;
+}
+
+@keyframes slideCard {
+  0% {
+    position: relative;
+    bottom: 0px;
+    top: 40px;
+  }
+
+  20% {
+    position: relative;
+    bottom: 10px;
+    top: 0px;
+  }
+
+  90% {
+    position: relative;
+    bottom: 10px;
+    top: 0px;
+  }
+
+  100% {
+    position: relative;
+    bottom: 0px;
+    top: 40px;
+  }
+}
+
+.slidecard {
+  animation: slideCard 3s cubic-bezier(0.075, 0.165, 0.165, 1) !important;
+}
+
+@keyframes dl {
+  0% {
+    display: none !important;
+  }
+
+  100% {
+    display: inline !important;
+  }
+}
+
+.dl-1 {
+  animation: dl 1000ms linear !important;
+}
+
+.dl-2 {
+  animation: dl 1200ms linear !important;
+}
+
+.dl-3 {
+  animation: dl 1300ms linear !important;
+}
+
+.dl-4 {
+  animation: dl 1400ms linear !important;
+}
+
+@keyframes aniPale {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  20% {
+    transform: rotateX(5deg);
+    scale: 1.002;
+  }
+
+  55% {
+    transform: rotateY(2deg);
+    scale: 1.02;
+  }
+
+  100% {
+    transform: rotateY(0deg);
+    scale: 1.005;
+  }
+}
+
+@keyframes aniPan {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  10% {
+    transform: rotateY(0.2deg);
+  }
+
+  20% {
+    transform: rotateY(1deg);
+  }
+
+  80% {
+    transform: rotateY(1deg);
+  }
+
+  90% {
+    transform: rotateY(0.2deg);
+  }
+
+  100% {
+    transform: rotateY(0deg);
+  }
+}
+
+@keyframes aniPanReverse {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  10% {
+    transform: rotateY(-0.2deg);
+  }
+
+  20% {
+    transform: rotateY(-1deg);
+  }
+
+  80% {
+    transform: rotateY(-1deg);
+  }
+
+  90% {
+    transform: rotateY(-0.2deg);
+  }
+
+  100% {
+    transform: rotateY(0deg);
+  }
+}
+
+.hovShade {
+  transition: all, 0.6s;
+  border-radius: 0px;
+  padding: 10px;
+}
+
+.hovShade:hover {
+  border-radius: 8px;
+  animation: aniPale 0.5s linear;
+  box-shadow: 0 1rem 5rem rgba(0, 0, 0, 0.275) !important;
+}
+
+.pan {
+  border-radius: 8px;
+  animation: aniPan 0.5s linear;
+}
+
+.panRev {
+  border-radius: 8px;
+  animation: aniPanReverse 0.5s linear;
+}
+
+.col-12:has(.hovShade),
+.panContainer {
+  perspective: 500px;
+}
+
+.pc {
+  perspective: 300px;
+}
+
+@keyframes gradShift {
+  0% {
+    background-color: #f0f0f0;
+  }
+
+  /* Soft Gray */
+  16% {
+    background-color: #b0e0e6;
+  }
+
+  /* Powder Blue */
+  33% {
+    background-color: #e0f7fa;
+  }
+
+  /* Light Mint */
+  50% {
+    background-color: #e6e6fa;
+  }
+
+  /* Lavender */
+  66% {
+    background-color: #ffe4e1;
+  }
+
+  /* Light Peach */
+  83% {
+    background-color: #f5f5dc;
+  }
+
+  /* Pale Beige */
+  100% {
+    background-color: #f0f0f0;
+  }
+
+  /* Loop back to Soft Gray */
+}
+
+.gradShift {
+  animation: gradShift 5s linear infinite !important;
+}
+
+.acbg {
+  background-color: #48aa219d !important;
+}
+
+.acbg:hover,
+.nav-links a:hover {
+  background-color: #3d8f1c !important;
+  color: #efefef !important;
+  box-shadow: 0 20px 2rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.no-dec {
+  text-decoration: none !important;
+}
+
+.text-dark a {
+  color: #0b0b0b;
+}
+
+.text-dark a:hover {
+  color: #0f0f0f;
+}
+
+.text-light a {
+  color: #d1d1d1;
+}
+
+.text-light a:hover {
+  color: #efefef !important;
+}
+
+.ndd .dropdown {
+  position: absolute;
+  display: none;
+  z-index: 5;
+}
+
+.ndd .dropdown .d-inner {
+  position: relative;
+  background-color: #fafafa;
+  padding: 5px;
+  border-radius: 8px;
+  right: 30px;
+  top: 5px;
+}
+
+.ndd .dropdown li {
+  display: flex;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.ndd .dropdown li a {
+  transition: none;
+  text-decoration: none;
+  padding: 4px;
+  color: #0e0e0e;
+  padding-right: 30px;
+  padding-left: 10px;
+  width: 100%;
+  text-align: left !important;
+}
+
+.ndd .dropdown li:hover a {
+  color: inherit !important;
+}
+
+.ndd .dropdown li:hover {
+  transition: all, 0.3s;
+  color: #efefef !important;
+  background-color: #4811af;
+  border-radius: 4px;
+  box-shadow: 0 20px 2rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.ndd:hover .dropdown,
+.ndd .dropdown:hover {
+  position: absolute;
+  display: block;
+}
+
+.subnav-btn {
+  background-color: #efefef30 !important;
+}
+
+.subnav-btn:hover {
+  background-color: #efefef50 !important;
+}
+
+.spinner {
+  animation: animate-preloader 1.5s linear infinite !important;
+}
+
+.small * {
+  font-size: 0.9em !important;
+}
+
+#hero {
+  background: url("/images/hero.png");
+  background-size: cover;
+  background-color: #80948973;
+}
+div a {
+  color: #3d8f1c;
+}
+
+.small {
+  font-size: 0.8em !important;
+}
