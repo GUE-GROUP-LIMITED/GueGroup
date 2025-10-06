@@ -35,6 +35,12 @@
     --bg-primary: #ffffff;
     --bg-secondary: #f8fafc;
     --bg-dark: #0f172a;
+
+    /* New Design Colors */
+     --dark-teal: #142f32;
+     --bg-grey: #E3FFCC;
+     --new-brown: #282930;
+        --new-grey: #777C90;
     
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-purple) 100%);
