@@ -45,8 +45,9 @@ nav{
 }
 .nav-item:hover .nav-text {
     color: var(--dark-teal);
-    font-size: 50px;
+    background-color: white;
     cursor: pointer;
+    scale: 1.9;
 }
 .nav-btn{
     background-color: var(--dark-teal);
@@ -54,4 +55,11 @@ nav{
     padding: 15px 30px;
     border-radius: 29px;
     font-weight: 600;
+}
+.nav-btn:hover{
+    background-color: var(--bg-grey);
+    color: var(--dark-teal);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    scale: 1.05;
 }
