@@ -63,7 +63,7 @@ const Navbar = (props) => {
             alt="GUE CYBER LIMITED Logo "
             className="me-2 h-[30px] md:h-[40px]"
           />
-          <span className="fs-4 fs-md-2 ">GUE CYBER LIMITED</span>
+          <span className="fs-4 fs-md-2 font-semibold ">GUE CYBER LIMITED</span>
         </a>
         <div
           className="d-none d-lg-flex navbar-nav ms-auto flex-row"
