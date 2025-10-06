@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
+import Hero from "../pages/Hero";
 
 const Home = () => {
   return (
@@ -8,22 +9,8 @@ const Home = () => {
       <header>
         <Navbar />
       </header>
-      <section className="hero text-white text-center">
-        <div className="container">
-          <h1 className="$animate-on-scroll">Welcome to GUE CYBER LIMITED</h1>
-          <p className="$animate-on-scroll">
-            Your comprehensive IT solutions partner. From cybersecurity and
-            software development to IT training and educational technology
-            services. Empowering businesses and students across Wannue, Tarka.
-          </p>
-          <a
-            href="#services"
-            className="btn btn-light btn-lg $animate-on-scroll"
-          >
-            Discover Our Services
-          </a>
-        </div>
-      </section>
+     
+     <Hero />
 
       {/* About Section */}
       <section className="about py-5" id="about">
