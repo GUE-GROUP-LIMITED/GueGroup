@@ -24,11 +24,35 @@ const Hero = () => {
                 </a>
           </button>
           </div>
-          
-
         </div>
         <div className="hero-cards-container">
-            
+            <div className="card-img">
+                <img src="" alt="" />
+            </div>
+            <div className="card-customers">
+                <h1>100+</h1>
+                <p>Our Esteemed <br />
+                Clients and <br />
+                Partners</p>
+            </div>
+            <div className="card-project">
+                <img src="" alt="" />
+                <p>Total Projects 8%</p>
+                <h1>10+</h1>
+                <p>Progress in the last couple months</p>
+            </div>
+            <div className="card-experience">
+                
+                <h1>6+</h1>
+                <p>Years of <br />Dedicated <br />
+                Service</p>
+            </div>
+            <div className="card-solution">
+                <img src="" alt="" />
+                <p>IT support for Business <br />
+                 Student Tech Support
+                </p>
+            </div>
         </div>
       </section>
   )
