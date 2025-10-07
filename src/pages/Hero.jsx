@@ -1,9 +1,10 @@
 import React from 'react'
+import '../css/hero.css'
 
 const Hero = () => {
   return (
-    <section className="hero text-white text-center">
-        <div className="container">
+    <section className="hero">
+        <div className="container ">
           <h1 className="$animate-on-scroll">Welcome to GUE CYBER LIMITED</h1>
           <p className="$animate-on-scroll">
             Your comprehensive IT solutions partner. From cybersecurity and
@@ -12,7 +13,7 @@ const Hero = () => {
           </p>
           <a
             href="#services"
-            className="btn btn-light btn-lg $animate-on-scroll"
+            className=" $animate-on-scroll"
           >
             Discover Our Services
           </a>
