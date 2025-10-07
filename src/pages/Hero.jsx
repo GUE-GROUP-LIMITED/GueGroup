@@ -27,7 +27,9 @@ const Hero = () => {
           
 
         </div>
-        
+        <div className="hero-cards-container">
+            
+        </div>
       </section>
   )
 }
