@@ -130,7 +130,7 @@ p {
 }
 
 /* Enhanced Button Styles */
-.btn {
+/* .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -146,7 +146,7 @@ p {
     overflow: hidden;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-}
+} */
 
 .btn::before {
     content: '';

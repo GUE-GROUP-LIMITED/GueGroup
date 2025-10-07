@@ -11,17 +11,62 @@
 
 .hero{
     height: 100vh;
-   background: #ffffff5c;
-background: linear-gradient(90deg,rgba(227, 255, 204, 0.163) 31%, rgba(216, 242, 189, 0.516) 79%, rgba(223, 221, 221, 0.179) 98%);
-    h1{
+   background: #f5f7f9;
+/* background: linear-gradient(90deg,rgba(227, 255, 204, 0.163) 31%, rgba(216, 242, 189, 0.516) 79%, rgba(223, 221, 221, 0.179) 98%); */
+   
+}
+.hero .container{
+     h1{
         text-align: center;
         font-family: 'Manrope', sans-serif;
         display: flex;
         justify-content: center;
         flex-direction:column ;
+        line-height: 70px;
+        padding-top: 8%;
+        text-transform: uppercase;
+        color: #2c2d31;
         span{
-            color:var(--new-brown);
+            color:#0d2f32;
             
         }
+    }
+    p{
+        text-align:center ;
+        width: 50%;
+        margin: auto;
+    }
+    p:hover{
+        color: green;
+    }
+}
+
+.hero-btn-container{
+ display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 3%;
+gap: 5rem;
+ button{
+    background-color: var(--dark-teal);
+    
+    color: white;
+    padding: 15px 30px;
+    border-radius: 29px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    
+ }
+ a{
+        color: white;
+    }
+    .hero-secondary-btn{
+        background-color: white;
+        border: 0.2px dotted var(--dark-teal);
+        a{
+            color: var(--dark-teal);
+        }
+        
     }
 }
