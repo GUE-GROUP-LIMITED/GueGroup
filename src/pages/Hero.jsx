@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <section className="hero">
         <div className="container ">
-          <h1 className="$animate-on-scroll">Welcome to GUE CYBER LIMITED</h1>
+          <h1 className="$animate-on-scroll">Empowering businesses  <span>Welcome to GUE CYBER LIMITED</span></h1>
           <p className="$animate-on-scroll">
             Your comprehensive IT solutions partner. From cybersecurity and
             software development to IT training and educational technology
