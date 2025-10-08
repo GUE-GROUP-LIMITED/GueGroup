@@ -2,7 +2,7 @@ import React from "react";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import Hero from "../pages/Hero";
-
+import About from "./About";
 const Home = () => {
   return (
     <main>
@@ -11,9 +11,9 @@ const Home = () => {
       </header>
      
      <Hero />
-
+     <About />
       {/* About Section */}
-      <section className="about py-5" id="about">
+      {/* <section className="about py-5" id="about">
         <div className="container">
           <div className="row">
             <div className="col-lg-10 mx-auto">
@@ -123,7 +123,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Services Section */}
       <section className="services-analysis py-5" id="services">

@@ -118,9 +118,6 @@ gap: 5rem;
     img{
         width: 20%;
         margin-left: 40%;
-        margin-bottom: 20px;
-    }
-    p{
         /* font-size: 24px; */
     }
 }
@@ -132,5 +129,181 @@ gap: 5rem;
         width: 20%;
         margin-left: 5rem;
         margin-bottom: 20px;
+    }
+}
+
+/* Responsive Styles for Hero Section */
+
+/* Tablet Styles */
+@media screen and (max-width: 1024px) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 3rem;
+    }
+
+    .hero .container h1 {
+        font-size: 2.5rem;
+        line-height: 55px;
+        padding-top: 5%;
+    }
+
+    .hero .container p {
+        width: 70%;
+    }
+
+    .hero-btn-container {
+        gap: 3rem;
+        flex-wrap: wrap;
+    }
+
+    .hero-cards-container {
+        gap: 2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-solution {
+        width: 40%;
+    }
+
+    .card-project {
+        width: 40%;
+    }
+
+    .card-experience {
+        padding: 5rem 3rem;
+    }
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 768px) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+    }
+
+    .hero .container h1 {
+        font-size: 1.8rem;
+        line-height: 40px;
+        padding-top: 10%;
+    }
+
+    .hero .container p {
+        width: 90%;
+        font-size: 0.95rem;
+    }
+
+    .hero-btn-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-bottom: 5%;
+    }
+
+    .hero-btn-container button {
+        width: 100%;
+        max-width: 300px;
+        padding: 12px 20px;
+    }
+
+    .hero-cards-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        margin: 5% 0;
+    }
+
+    .card-customers,
+    .card-project,
+    .card-solution,
+    .card-experience {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .card-customers h1,
+    .card-project h1,
+    .card-experience h1 {
+        text-align: center;
+    }
+
+    .card-customers p,
+    .card-project p,
+    .card-solution p,
+    .card-experience p {
+        text-align: center;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .card-solution {
+        width: 100%;
+    }
+
+    .card-solution img {
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        width: 30%;
+    }
+
+    .card-project {
+        width: 100%;
+    }
+
+    .card-project img {
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        width: 25%;
+    }
+
+    .card-experience {
+        padding: 3rem 2rem;
+    }
+}
+
+/* Small Mobile Styles */
+@media screen and (max-width: 480px) {
+    .hero .container h1 {
+        font-size: 1.5rem;
+        line-height: 35px;
+    }
+
+    .hero .container p {
+        width: 95%;
+        font-size: 0.9rem;
+    }
+
+    .hero-btn-container button {
+        font-size: 0.9rem;
+        padding: 10px 18px;
+    }
+
+    .card-customers,
+    .card-project,
+    .card-solution,
+    .card-experience {
+        padding: 3%;
+    }
+
+    .card-experience {
+        padding: 2rem 1.5rem;
+    }
+
+    .card-solution img {
+        width: 35%;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+
+    .card-project img {
+        width: 30%;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
     }
 }
