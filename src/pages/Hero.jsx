@@ -1,5 +1,7 @@
 import React from 'react'
 import '../css/hero.css'
+import img1 from '../../public/img/rocket-svgrepo-com.svg'
+import img from '../../public/img/online-presentation_18804821.png'
 
 const Hero = () => {
   return (
@@ -25,30 +27,31 @@ const Hero = () => {
           </button>
           </div>
         </div>
-        <div className="hero-cards-container">
-            <div className="card-img">
-                <img src="" alt="" />
-            </div>
-            <div className="card-customers">
-                <h1>100+</h1>
+        <div className="$animate-on-scroll hero-cards-container">
+            {/* <div className="card-img">
+                img
+                <img src={img1} alt="" />
+            </div> */}
+            <div className="$animate-on-scroll card-customers">
+                <h1 className='text-white'>100+</h1>
                 <p>Our Esteemed <br />
                 Clients and <br />
                 Partners</p>
             </div>
-            <div className="card-project">
-                <img src="" alt="" />
-                <p>Total Projects 8%</p>
+            <div className="$animate-on-scroll card-project ">
+                <img src={img1} alt="" />
                 <h1>10+</h1>
+                <p>Total Projects 8%</p>
                 <p>Progress in the last couple months</p>
             </div>
-            <div className="card-experience">
+            <div className="$animate-on-scroll card-experience">
                 
                 <h1>6+</h1>
                 <p>Years of <br />Dedicated <br />
                 Service</p>
             </div>
-            <div className="card-solution">
-                <img src="" alt="" />
+            <div className="$animate-on-scroll card-solution">
+                <img src={img} alt=""  />
                 <p>IT support for Business <br />
                  Student Tech Support
                 </p>
