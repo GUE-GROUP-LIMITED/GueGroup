@@ -1,11 +1,19 @@
-import React from "react";
+import React, { useState } from "react";
 import "../../css/nav.css";
- import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 // import { useStateContext } from "../../state/Statecontext";
 
 const Navbar = (props) => {
-  // const [hasPop, setHasPop] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   // const { user } = useStateContext();
+
+  const toggleMenu = () => {
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  const closeMenu = () => {
+    setIsMenuOpen(false);
+  };
 
   return (
     // <nav
@@ -108,25 +116,40 @@ const Navbar = (props) => {
     <nav>
       <div className="nav-container">
         <a href="index.html" className="brand">
-          <img
-            src="img/logo.png"/>
+          <img src="img/logo.png" alt="GUE CYBER LIMITED Logo" />
           <span className="font-semibold">GUE CYBER LIMITED</span>
         </a>
-        <div className="nav-links">
-          <Link to="/" className="nav-item">
+
+        {/* Desktop Navigation */}
+        <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
+          <Link to="/" className="nav-item" onClick={closeMenu}>
             <span className="nav-text">Home</span>
           </Link>
-          <Link to="/about" className="nav-item">
+          <Link to="/about" className="nav-item" onClick={closeMenu}>
             <span className="nav-text">About Us</span>
           </Link>
-          <Link to="/services" className="nav-item">
+          <Link to="/services" className="nav-item" onClick={closeMenu}>
             <span className="nav-text">Services</span>
           </Link>
-          <Link to="/contact" className="nav-item">
+          <Link to="/contact" className="nav-item" onClick={closeMenu}>
             <span className="nav-text">Contact</span>
           </Link>
+          <button className="nav-btn mobile-signup">Sign Up</button>
         </div>
-       <button className="nav-btn"> Sign Up</button>
+
+        {/* Desktop Sign Up Button */}
+        <button className="nav-btn desktop-signup">Sign Up</button>
+
+        {/* Mobile Menu Toggle */}
+        <button 
+          className={`mobile-menu-toggle ${isMenuOpen ? 'active' : ''}`}
+          onClick={toggleMenu}
+          aria-label="Toggle menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </nav>
   );

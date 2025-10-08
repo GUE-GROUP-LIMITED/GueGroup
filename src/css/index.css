@@ -130,7 +130,7 @@ p {
 }
 
 /* Enhanced Button Styles */
-.btn {
+/* .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -146,7 +146,7 @@ p {
     overflow: hidden;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-}
+} */
 
 .btn::before {
     content: '';
@@ -194,7 +194,7 @@ p {
 }
 
 /* Enhanced Navigation */
-.navbar {
+/* .navbar {
     background: rgba(255, 255, 255, 0.95) !important;
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--gray-200);
@@ -237,11 +237,11 @@ p {
 
 .navbar-nav .nav-link:hover::after {
     width: 80%;
-}
+} */
 
 /* Hero Section Enhancement */
-.hero {
-    background: var(--gradient-hero), url('img/DALL·E\ 2024-12-16\ 17.17.35\ -\ A\ professional\ and\ futuristic\ cybersecurity-themed\ hero\ image\ for\ a\ website\,\ featuring\ abstract\ digital\ patterns\,\ glowing\ lines\,\ and\ a\ secure\ network\ .webp');
+/* .hero {
+     background: var(--gradient-hero), url('img/DALL·E\ 2024-12-16\ 17.17.35\ -\ A\ professional\ and\ futuristic\ cybersecurity-themed\ hero\ image\ for\ a\ website\,\ featuring\ abstract\ digital\ patterns\,\ glowing\ lines\,\ and\ a\ secure\ network\ .webp'); 
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -290,7 +290,7 @@ p {
 
 .hero .btn {
     animation: fadeInUp 0.8s ease-out 0.4s both;
-}
+} */
 
 /* About Section Enhancement */
 .about {
