@@ -1,46 +1,9 @@
-import img1 from '../../public/img/img (1).jpg'
-import img2 from '../../public/img/img (2).jpg'
-import img3 from '../../public/img/img (3).jpg'
-const About = () => {
-  const services = [
-    {
-      icon: "✦",
-      title: "Software Development",
-      description: "Creating custom solutions tailored to your business needs",
-      arrow: "↗"
-    },
-    {
-      icon: "⬚",
-      title: "Web Design",
-      description: "Building modern, responsive, and user-friendly websites",
-      arrow: "↗"
-    },
-    {
-      icon: "🔧",
-      title: "Cybersecurity Solutions",
-      description: "Protecting your digital assets with cutting-edge security measures",
-      arrow: "↗"
-    },
-    {
-      icon: "🛡",
-      title: "Intranet Development",
-      description: "Developing secure internal networks and communication systems",
-      arrow: "↗"
-    },
-    {
-      icon: "📦",
-      title: "IT Training",
-      description: "Comprehensive technology training programs for individuals and organizations",
-      arrow: "↗"
-    },
-    {
-      icon: "📊",
-      title: "Educational Technology Centers",
-      description: "Developing and managing JAMB, NECO, and WAEC CBT centers",
-      arrow: "↗"
-    }
-  ];
+// Use public/ URLs for images (Vite serves public directory at root)
+const img1 = '/img/img (1).jpg'
+const img2 = '/img/img (2).jpg'
+const img3 = '/img/img (3).jpg'
 
+const About = () => {
   return (
     <section className="about-section" id="about">
       <div className="about-container">
@@ -55,18 +18,11 @@ const About = () => {
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="services-grid">
-          {services.map((service, index) => (
-            <div key={index} className="service-card $animate-on-scroll">
-              <div className="service-icon-row">
-                <span className="service-icon">{service.icon}</span>
-                <span className="service-arrow">{service.arrow}</span>
-              </div>
-              <h3 className="service-title">{service.title}</h3>
-              <p className="service-description">{service.description}</p>
-            </div>
-          ))}
+        {/* Services summary (moved to Services page) */}
+        <div className="services-cta text-center mb-5">
+          <h2 className="$animate-on-scroll">Our Services</h2>
+          <p className="$animate-on-scroll">We offer a broad range of services spanning cybersecurity, engineering, education technology, and estates management.</p>
+          <a href="/services" className="btn btn-primary mt-3">Explore Services</a>
         </div>
 
         {/* Company Journey Section */}
@@ -147,54 +103,7 @@ const About = () => {
           </div>
         </div>
 
-        {/* Educational Services Section */}
-        <div className="educational-services">
-          <div className="services-grid-layout">
-            {/* Left Side - Content */}
-            <div className="services-content $animate-on-scroll">
-              <h2>Educational Technology Excellence</h2>
-              <p className="services-intro">
-                We are proud to be developing state-of-the-art{" "}
-                <strong>Computer-Based Test (CBT) centers</strong> in Wannue, providing modern testing environments for:
-              </p>
-              
-              <div className="edu-benefits">
-                <div className="edu-benefit-item">
-                  <div className="edu-icon">●</div>
-                  <div>
-                    <h4>JAMB Examinations</h4>
-                    <p>Joint Admissions and Matriculation Board examinations with state-of-the-art facilities</p>
-                  </div>
-                </div>
-
-                <div className="edu-benefit-item">
-                  <div className="edu-icon">●</div>
-                  <div>
-                    <h4>NECO Assessments</h4>
-                    <p>National Examinations Council assessments in secure, reliable environments</p>
-                  </div>
-                </div>
-
-                <div className="edu-benefit-item">
-                  <div className="edu-icon">●</div>
-                  <div>
-                    <h4>WAEC Tests</h4>
-                    <p>West African Examinations Council tests with modern technology infrastructure</p>
-                  </div>
-                </div>
-              </div>
-
-              <p className="services-conclusion">
-                These centers provide students with modern, reliable, and secure testing environments, contributing to educational excellence in our community.
-              </p>
-            </div>
-
-            {/* Right Side - Image */}
-            <div className="services-image $animate-on-scroll">
-              <img src={img2} alt="Educational Technology" />
-            </div>
-          </div>
-        </div>
+        {/* Educational services moved to the Services page for greater focus */}
 
         {/* Company History Section */}
         <div className="company-history">
@@ -208,31 +117,41 @@ const About = () => {
             <div className="history-content $animate-on-scroll">
               <h2>Our Journey</h2>
               <p>
-                GUE Cyber Limited began as an enterprise business under the name{" "}
-                <strong>GABBITO ICT WORLD</strong>, originally registered on March 11, 2010, 
-                in Makurdi with Registration Number <strong>RC - MK3593</strong>. The company 
-                initially focused on offering comprehensive IT support and training services to 
-                businesses and individuals in the region.
+                GUE Group began in Makurdi as <strong>GABBITO ICT WORLD</strong>, officially registered on March 11, 2010 (RC - MK3593).
+                Initially we focused on delivering IT support and practical training to local businesses and individuals.
               </p>
 
               <p>
-                As technology evolved and our expertise expanded, the company transformed into{" "}
-                <strong>Gabbito ICT Limited</strong>, broadening our service offerings and 
-                establishing a stronger presence in the technology sector.
+                As our expertise and ambitions grew, we rebranded to <strong>Gabbito ICT Limited</strong> and expanded into software
+                development, web design, and intranet solutions. This evolution positioned us for broader regional engagement.
               </p>
 
               <p>
-                Today, we operate as <strong>GUE CYBER LIMITED</strong>, officially registered 
-                on March 15, 2025, with Registration Number <strong>RC - 8341363</strong>. Our 
-                evolution reflects our commitment to staying at the forefront of technological 
-                advancement and cybersecurity innovation.
+                Today we operate as <strong>GUE CYBER LIMITED</strong> (registered March 15, 2025 — RC: 8341363). Our services now span
+                cybersecurity, enterprise engineering, education technology, and real estate solutions — all delivered with a focus on
+                reliability, security, and measurable business impact.
+              </p>
+
+              <p>
+                In 2020 we established <strong>CODE-SNIPPET ENTERPRISE</strong> (RC - 3167539), a software development firm based in Abuja.
+                After joining the GUE Group, the business evolved into <strong>GUE Engineering Limited</strong> (RC - 8342226, registered
+                March 17, 2025), specializing in systems design, automation, and professional IT training programs.
+              </p>
+
+              <p>
+                In May 2024 we registered <strong>ALIWE &amp; GYUVE-ADO LTD</strong> (RC - 7501599), focusing on education, consultancy,
+                and related activities.
+              </p>
+
+              <p>
+                In March 2025 we incorporated <strong>GUE REALTY LTD</strong> (RC - 8371222) to provide real estate and estates management
+                technology services, including security systems and site IT infrastructure.
               </p>
 
               <p className="history-quote">
                 <em>
-                  From humble beginnings to becoming a comprehensive technology solutions provider, 
-                  GUE CYBER LIMITED continues to evolve, serving businesses, educational institutions, 
-                  and students with cutting-edge IT services and secure learning environments.
+                  From modest beginnings to a diversified group, GUE Group combines deep technical expertise with practical solutions
+                  to help businesses, institutions, and communities operate more securely and effectively.
                 </em>
               </p>
             </div>
