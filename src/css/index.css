@@ -321,7 +321,7 @@ p {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    background: linear-gradient(135deg, #0d3d3d 0%, #1a5555 100%);
 }
 
 .hero-bg {
@@ -354,7 +354,7 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: radial-gradient(ellipse at center, transparent 0%, rgba(15, 23, 42, 0.8) 100%);
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(13, 61, 61, 0.8) 100%);
 }
 
 .hero-content {

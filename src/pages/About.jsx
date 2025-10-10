@@ -20,7 +20,7 @@ const About = () => {
 
         {/* Services summary (moved to Services page) */}
         <div className="services-cta text-center mb-5">
-          <h2 className="$animate-on-scroll">Our Services</h2>
+          <h2 className="$animate-on-scroll" style={{color: 'white'}}>Our Services</h2>
           <p className="$animate-on-scroll">We offer a broad range of services spanning cybersecurity, engineering, education technology, and estates management.</p>
           <a href="/services" className="btn btn-primary mt-3">Explore Services</a>
         </div>

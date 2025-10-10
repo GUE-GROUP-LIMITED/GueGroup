@@ -101,7 +101,7 @@ nav {
 .mobile-menu-toggle span {
     width: 25px;
     height: 3px;
-    background-color: var(--dark-teal);
+    background-color: white;
     transition: all 0.3s ease;
     border-radius: 3px;
 }
@@ -116,6 +116,24 @@ nav {
 
 .mobile-menu-toggle.active span:nth-child(3) {
     transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Menu Overlay */
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .menu-overlay {
+        display: block;
+    }
 }
 
 /* Hide mobile signup by default */
@@ -173,13 +191,14 @@ nav {
         height: 100vh;
         width: 70%;
         max-width: 300px;
-        background-color: #f5f7f9;
+        background-color: #1a1a1a;
         flex-direction: column;
         justify-content: flex-start;
         padding: 80px 2rem 2rem;
-        gap: 2rem;
+        gap: 1.5rem;
         transition: right 0.3s ease;
-        box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+        box-shadow: -2px 0 10px rgba(0,0,0,0.3);
+        z-index: 1000;
     }
 
     .nav-links.active {
@@ -188,11 +207,25 @@ nav {
 
     .nav-item {
         width: 100%;
-        padding: 0.5rem 0;
+        padding: 0.75rem 1rem;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+
+    .nav-item:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-item .nav-text {
+        color: white;
+        font-size: 1.1rem;
     }
 
     .mobile-signup {
-        display: none;
+        display: block;
+        width: 100%;
+        margin-top: 1rem;
+        padding: 12px 24px;
     }
 
     .brand {
