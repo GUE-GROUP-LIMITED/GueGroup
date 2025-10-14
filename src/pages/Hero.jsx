@@ -1,132 +1,116 @@
 import React, { useEffect, useState } from 'react'
 import '../css/hero.css'
 
-// Keep both sections: advanced animated hero and the Ui-Update cards/CTA
 const Hero = () => {
   const [isVisible, setIsVisible] = useState(false)
-  const [currentText, setCurrentText] = useState(0)
-
-  const heroTexts = [
-    'Cybersecurity Excellence',
-    'Engineering Innovation',
-    'Industrial Solutions',
-    'Educational Excellence',
-    'Estate Management'
-  ]
-
-  const stats = [
-    { number: '500+', label: 'Clients Protected' },
-    { number: '99.9%', label: 'Uptime Guarantee' },
-    { number: '24/7', label: 'Support Available' },
-    { number: '10+', label: 'Years Experience' }
-  ]
 
   useEffect(() => {
     setIsVisible(true)
-    const interval = setInterval(() => {
-      setCurrentText((prev) => (prev + 1) % heroTexts.length)
-    }, 3000)
-    return () => clearInterval(interval)
   }, [])
 
   return (
-    <>
-      {/* Advanced animated hero (rotating text + stats) */}
-      <section className="hero-advanced">
-        <div className="hero-bg">
-          <div className="hero-particles" />
-          <div className="hero-gradient" />
+    <section className="hero-section">
+      {/* Decorative floating icons */}
+      <div className="floating-icons">
+        <div className="floating-icon icon-1">
+          <i className="bi bi-shield-check"></i>
         </div>
+        <div className="floating-icon icon-2">
+          <i className="bi bi-gear"></i>
+        </div>
+        <div className="floating-icon icon-3">
+          <i className="bi bi-graph-up"></i>
+        </div>
+        <div className="floating-icon icon-4">
+          <i className="bi bi-laptop"></i>
+        </div>
+      </div>
 
-        <div className="hero-content">
-          <div className="container">
-            <div className={`hero-main ${isVisible ? 'animate-in' : ''}`}>
-              <div className="hero-badge">
-                <span className="badge-dot" />
-                <span>Trusted by Industry Leaders</span>
-              </div>
+      <div className="hero-container">
+        {/* Main Hero Content */}
+        <div className={`hero-main-content ${isVisible ? 'fade-in' : ''}`}>
+          <h1 className="hero-main-title">
+            Securing Tomorrow,
+            <br />
+            Delivering Today
+          </h1>
+          
+          <p className="hero-subtitle">
+            GUE is a group of companies that delivers comprehensive solutions across Cybersecurity, Engineering,
+            Industries, Education, and Estates. We protect what matters most while driving innovation for tomorrow's challenges.
+          </p>
 
-              <h1 className="hero-title">
-                Securing Tomorrow,
-                <br />
-                <span className="hero-highlight">Delivering Today</span>
-              </h1>
+          {/* CTA Buttons */}
+          <div className="hero-cta-buttons">
+            <a href="#services" className="btn-get-started">
+              Get Started
+            </a>
+            <a href="#contact" className="btn-try-demo">
+              Try Demo
+            </a>
+          </div>
 
-              <div className="hero-dynamic-text">
-                <span>Leading in </span>
-                <span className="rotating-text" key={currentText}>{heroTexts[currentText]}</span>
-              </div>
-
-              <p className="hero-description">
-                GUE is a group of companies that delivers comprehensive solutions across Cybersecurity, Engineering,
-                Industries, Education, and Estates. We protect what matters most while driving innovation for tomorrow's challenges.
-              </p>
-
-              <div className="hero-actions">
-                <a href="#services" className="btn-primary-hero">
-                  <span>Explore Solutions</span>
-                  <i className="bi bi-arrow-right" />
-                </a>
-                <a href="#contact" className="btn-secondary-hero">
-                  <i className="bi bi-play-circle" />
-                  <span>Watch Demo</span>
-                </a>
-              </div>
-
-              <div className="hero-trust">
-                <span className="trust-text">Trusted by</span>
-                <div className="trust-logos">
-                  <div className="trust-logo">Enterprise</div>
-                  <div className="trust-logo">Government</div>
-                  <div className="trust-logo">Education</div>
-                </div>
-              </div>
+          {/* Rating */}
+          <div className="hero-rating">
+            <div className="stars">
+              <i className="bi bi-star-fill"></i>
+              <i className="bi bi-star-fill"></i>
+              <i className="bi bi-star-fill"></i>
+              <i className="bi bi-star-fill"></i>
+              <i className="bi bi-star-fill"></i>
+              <span className="rating-score">5.0</span>
             </div>
+            <p className="rating-text">from 152+ reviews</p>
+          </div>
+        </div>
 
-            <div className={`hero-stats ${isVisible ? 'animate-stats' : ''}`}>
-              {stats.map((stat, index) => (
-                <div key={index} className="stat-item" style={{ animationDelay: `${index * 0.1}s` }}>
-                  <div className="stat-number">{stat.number}</div>
-                  <div className="stat-label">{stat.label}</div>
-                </div>
-              ))}
+        {/* Stats Cards */}
+        <div className={`hero-stats-cards ${isVisible ? 'slide-up' : ''}`}>
+          {/* Card 1 - Image Card */}
+          <div className="stat-card card-image">
+            <img src="/img/img (2).jpg" alt="project" />
+          </div>
+
+          {/* Card 2 - Dark Card with Clients */}
+          <div className="stat-card card-dark">
+            <div className="card-content">
+              <h2 className="card-number">100+</h2>
+              <p className="card-label">Our Esteemed<br />Clients and<br />Partners</p>
+            </div>
+          </div>
+
+          {/* Card 3 - Light Card with Projects */}
+          <div className="stat-card card-light">
+            <div className="card-icon">
+              <i className="bi bi-folder"></i>
+            </div>
+            <div className="card-content">
+              <p className="card-small-label">Total Projects</p>
+              <h2 className="card-number-dark">1951+</h2>
+              <p className="card-sublabel">Completed Projects</p>
+            </div>
+          </div>
+
+          {/* Card 4 - Green Card with Years */}
+          <div className="stat-card card-green">
+            <div className="card-content">
+              <h2 className="card-number-green">6+</h2>
+              <p className="card-label-green">Years of<br />Dedicated<br />Service</p>
+            </div>
+          </div>
+
+          {/* Card 5 - Dark Card with Solution */}
+          <div className="stat-card card-dark-solution">
+            <div className="card-icon-white">
+              <i className="bi bi-check-circle"></i>
+            </div>
+            <div className="card-content">
+              <p className="card-solution-text">Achieve Optimal<br />Efficiency and Boost<br />Production</p>
             </div>
           </div>
         </div>
-
-        <div className="scroll-indicator">
-          <div className="scroll-arrow">
-            <i className="bi bi-chevron-down" />
-          </div>
-          <span>Scroll to explore</span>
-        </div>
-    
-
-        <div className="animate-on-scroll hero-cards-container">
-          <div className="animate-on-scroll card-customers">
-            <h1 className="text-white">100+</h1>
-            <p>Our Esteemed <br />Clients and <br />Partners</p>
-          </div>
-
-          <div className="animate-on-scroll card-project">
-            <img src="/img/img (1).jpg" alt="project" />
-            <h1>10+</h1>
-            <p>Total Projects</p>
-            <p>Progress in the last couple months</p>
-          </div>
-
-          <div className="animate-on-scroll card-experience">
-            <h1>6+</h1>
-            <p>Years of <br />Dedicated <br />Service</p>
-          </div>
-
-          <div className="animate-on-scroll card-solution">
-            <img src="/img/online-presentation_18804821.png" alt="solution" />
-            <p>IT support for Business <br />Student Tech Support</p>
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }
 
