@@ -48,7 +48,7 @@ const Navbar = (props) => {
       <div className="nav-container">
         <Link to="/" className="brand" onClick={closeMenu}>
           <img src="/img/logomain.png" alt="GUE Group Logo" />
-          <span className="font-semibold">GUE GROUP OF COMPANIES</span>
+          <span className="font-semibold">THE GUE GROUP</span>
         </Link>
 
         {/* Hamburger Menu Button */}
@@ -96,6 +96,14 @@ const Navbar = (props) => {
             onClick={closeMenu}
           >
             <span className="nav-text">Services</span>
+          </Link>
+          
+          <Link 
+            to="/for-funders"
+            className="nav-item"
+            onClick={closeMenu}
+          >
+            <span className="nav-text">For Funders</span>
           </Link>
           
           {location.pathname === '/' ? (

@@ -1,4 +1,6 @@
 import React, { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
+import companies from '../data/companies'
 import '../css/hero.css'
 
 const Hero = () => {
@@ -49,25 +51,18 @@ const Hero = () => {
       <div className="hero-container">
         {/* Main Hero Content */}
         <div className={`hero-main-content ${isVisible ? 'fade-in' : ''}`}>
-          <h1 className="hero-main-title">
-            Securing Tomorrow,
-            <br />
-            Delivering Today
-          </h1>
-          
+          <h1 className="hero-main-title">GUE Group — A family of specialist companies</h1>
+
           <p className="hero-subtitle">
-            GUE is a group of companies that delivers comprehensive solutions across Cybersecurity, Engineering,
-            Industries, Education, and Estates. We protect what matters most while driving innovation for tomorrow's challenges.
+            GUE Group brings together focused companies delivering cybersecurity, systems engineering, education and
+            real-estate services. Explore our subsidiaries to find the right expertise for your organisation.
           </p>
 
           {/* CTA Buttons */}
           <div className="hero-cta-buttons">
-            <a href="#services" className="btn-get-started">
-              Get Started
-            </a>
-            <a href="#contact" className="btn-try-demo">
-              Try Demo
-            </a>
+            <Link to="/services" className="btn-get-started" aria-label="Explore our companies">Explore our companies</Link>
+            <a href="#contact" className="btn-try-demo" aria-label="Contact GUE Group">Contact GUE Group</a>
+            <Link to="/for-funders" className="btn-try-demo" aria-label="For Funders">For Funders</Link>
           </div>
 
           {/* Rating */}
@@ -84,7 +79,7 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Stats Cards */}
+  {/* Stats Cards */}
         <div className={`hero-stats-cards ${isVisible ? 'slide-up' : ''}`}>
           {/* Card 1 - Image Card */}
           <div className="stat-card card-image">
@@ -114,7 +109,7 @@ const Hero = () => {
           {/* Card 4 - Green Card with Years */}
           <div className="stat-card card-green">
             <div className="card-content">
-              <h2 className="card-number-green">6+</h2>
+              <h2 className="card-number-green">15+</h2>
               <p className="card-label-green">Years of<br />Dedicated<br />Service</p>
             </div>
           </div>
@@ -128,6 +123,18 @@ const Hero = () => {
               <p className="card-solution-text">Achieve Optimal<br />Efficiency and Boost<br />Production</p>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Subsidiary strip */}
+      <div className="subsidiary-strip">
+          <div className="subsidiary-container">
+          {companies.map((c) => (
+            <Link key={c.slug} to={`/companies/${c.slug}`} className="subsidiary-item" aria-label={`Learn more about ${c.name}`} title={c.short}>
+              <img src={c.logo} alt={`${c.name} logo`} className="subsidiary-logo" loading="lazy" />
+              <span className="subsidiary-name">{c.name}</span>
+            </Link>
+          ))}
         </div>
       </div>
     </section>

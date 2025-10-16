@@ -33,20 +33,33 @@ const About = () => {
       <div className="about-container">
         {/* Header Section */}
         <div className="about-header">
-          <h1 className="about-title">
-            Efficient and Integrated<br />
-            Technology Services
-          </h1>
-          <p className="about-subtitle">
-            Simplify operations with our efficient, quality-focused services
-          </p>
+          <h1 className="about-title">About GUE Group</h1>
+          <p className="about-subtitle">A family of specialist companies bringing technology, engineering and property expertise to businesses and institutions. Each subsidiary is aligned to development finance programs (BOI/BOA) to accelerate funding and project delivery.</p>
         </div>
 
-        {/* Services summary (moved to Services page) */}
-        <div className="services-cta text-center mb-5">
-          <h2 className="$animate-on-scroll" style={{color: 'white'}}>Our Services</h2>
-          <p className="$animate-on-scroll">We offer a broad range of services spanning cybersecurity, engineering, education technology, and estates management.</p>
-          <a href="/services" className="btn btn-primary mt-3">Explore Services</a>
+        {/* Group overview and subsidiaries */}
+        <div className="group-overview mb-5 $animate-on-scroll">
+          <p>
+            GUE Group is a purpose-driven corporate group that combines focused expertise across cybersecurity, systems engineering,
+            education and real estate. We operate as a set of specialist companies that collaborate when projects require multi-disciplinary skills,
+            while each company remains deeply expert in its domain.
+          </p>
+
+          <div>
+            <h3>Our companies and focus areas</h3>
+            <ul>
+              <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
+              <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
+              <li><strong>GUE Realty Limited</strong> — property development, asset management, facilities services and lease administration.</li>
+              <li><strong>Aliwe &amp; Gyuve-Ado Ltd</strong> — education platforms, workforce training, agro-manufacturing support and consultancy.</li>
+            </ul>
+          </div>
+
+          <div className="text-center">
+            <h2 className="$animate-on-scroll" style={{color: 'white'}}>What we do</h2>
+            <p className="$animate-on-scroll">We help organisations secure systems, build resilient infrastructure, and unlock operational efficiency through practical, outcome-focused solutions.</p>
+            <a href="/services" className="btn btn-primary mt-3">Explore Services</a>
+          </div>
         </div>
 
         {/* Company Journey Section */}
@@ -92,37 +105,58 @@ const About = () => {
             {/* Right Side - Benefits */}
             <div className="journey-right">
               <h2 className="benefits-title $animate-on-scroll">
-                Key Benefits of Our System for Your Business Efficiency
+                How we deliver measurable impact
               </h2>
               <p className="benefits-subtitle $animate-on-scroll">
-                Our systems boost productivity, cut costs, and drive business growth
+                We combine domain expertise with practical delivery practices to reduce risk, accelerate outcomes and improve long-term resilience.
               </p>
 
               <div className="benefits-list">
                 <div className="benefit-item $animate-on-scroll">
                   <div className="benefit-icon">●</div>
                   <div className="benefit-content">
-                    <h4>Boosting Quality with Tech</h4>
-                    <p>With modern technology, we help you achieve top-product quality. Discover how we can enhance your standards.</p>
+                    <h4>Reduce risk and increase security</h4>
+                    <p>We secure critical systems and processes with practical controls, monitoring and response capabilities that scale with your needs.</p>
                   </div>
                 </div>
 
                 <div className="benefit-item $animate-on-scroll">
                   <div className="benefit-icon">●</div>
                   <div className="benefit-content">
-                    <h4>Optimized Production Process</h4>
-                    <p>Boost factory efficiency and productivity with our innovative solutions. See how the latest technology can maximize your output.</p>
+                    <h4>Improve operational efficiency</h4>
+                    <p>Our engineering and process work reduces waste and accelerates time-to-value for operational teams.</p>
                   </div>
                 </div>
 
                 <div className="benefit-item $animate-on-scroll">
                   <div className="benefit-icon">●</div>
                   <div className="benefit-content">
-                    <h4>AI-Driven Production</h4>
-                    <p>Leverage the power of AI to transform your manufacturing processes, achieving faster and more effective results.</p>
+                    <h4>Build capabilities</h4>
+                    <p>Through training and advisory services we transfer skills to your teams so improvements are sustainable.</p>
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Mission / Vision / Values */}
+        <div className="mission-values $animate-on-scroll" style={{marginTop: 36}}>
+          <h3>Our purpose</h3>
+          <p>To enable organisations to operate securely and efficiently by combining specialist teams, practical delivery and measurable outcomes.</p>
+
+          <div style={{display: 'flex', gap: 20, marginTop: 18, flexWrap: 'wrap'}}>
+            <div style={{flex: '1 1 200px'}}>
+              <h4>Vision</h4>
+              <p>Be the trusted group for practical technology and property solutions across the region.</p>
+            </div>
+            <div style={{flex: '1 1 200px'}}>
+              <h4>Mission</h4>
+              <p>Deliver reliable, secure and outcome-oriented services through focused subsidiaries and collaborative delivery.</p>
+            </div>
+            <div style={{flex: '1 1 200px'}}>
+              <h4>Values</h4>
+              <p>Practicality • Trust • Expertise • Accountability</p>
             </div>
           </div>
         </div>
@@ -141,49 +175,62 @@ const About = () => {
             <div className="history-content $animate-on-scroll">
               <h2>Our Journey</h2>
               <p>
-                GUE Group began in Makurdi as <strong>GABBITO ICT WORLD</strong>, officially registered on March 11, 2010 (RC - MK3593).
-                Initially we focused on delivering IT support and practical training to local businesses and individuals.
+                Our story began in Makurdi in 2010 with a small IT training and support business. Over the following decade we evolved
+                into a group structure that supports clients across technology and property sectors.
               </p>
 
               <p>
-                As our expertise and ambitions grew, we rebranded to <strong>Gabbito ICT Limited</strong> and expanded into software
-                development, web design, and intranet solutions. This evolution positioned us for broader regional engagement.
-              </p>
-
-              <p>
-                Today we operate as <strong>GUE CYBER LIMITED</strong> (registered March 15, 2025 — RC: 8341363). Our services now span
-                cybersecurity, enterprise engineering, education technology, and real estate solutions — all delivered with a focus on
-                reliability, security, and measurable business impact.
-              </p>
-
-              <p>
-                In 2020 we established <strong>CODE-SNIPPET ENTERPRISE</strong> (RC - 3167539), a software development firm based in Abuja.
-                After joining the GUE Group, the business evolved into <strong>GUE Engineering Limited</strong> (RC - 8342226, registered
-                March 17, 2025), specializing in systems design, automation, and professional IT training programs.
-              </p>
-
-              <p>
-                In May 2024 we registered <strong>ALIWE &amp; GYUVE-ADO LTD</strong> (RC - 7501599), focusing on education, consultancy,
-                and related activities.
-              </p>
-
-              <p>
-                In March 2025 we incorporated <strong>GUE REALTY LTD</strong> (RC - 8371222) to provide real estate and estates management
-                technology services, including security systems and site IT infrastructure.
+                Key milestones:
+                <ul>
+                  <li>2010 — Founded as Gabbito ICT World (IT support & training)</li>
+                  <li>2020 — Launched Code-Snippet Enterprise (software development)</li>
+                  <li>2024 — Registered Aliwe &amp; Gyuve-Ado Ltd (education & consultancy)</li>
+                  <li>2025 — Formed GUE Engineering Limited and GUE Realty Limited to focus on engineering and property services</li>
+                </ul>
               </p>
 
               <p className="history-quote">
                 <em>
-                  From modest beginnings to a diversified group, GUE Group combines deep technical expertise with practical solutions
-                  to help businesses, institutions, and communities operate more securely and effectively.
+                  From local training to a group of specialist companies — we build practical solutions that protect, improve and
+                  scale the operations of our clients.
                 </em>
               </p>
             </div>
           </div>
         </div>
+
+        {/* Executive Team */}
+        <div className="executive-team $animate-on-scroll" style={{marginTop: 40}}>
+          <h2>Executive Team</h2>
+          <p className="$animate-on-scroll">Our leadership brings together operational experience and technical depth.</p>
+          <div className="team-grid">
+            {/* Render team from data */}
+            {(() => {
+              try {
+                const team = require('../data/team').default;
+                return team.map((member, idx) => (
+                  <div key={idx} className="team-card $animate-on-scroll">
+                    <div className="team-photo">
+                      <img src={member.photo} alt={`${member.name} photo`} onError={(e)=>{e.target.style.display='none'}} />
+                    </div>
+                    <h4>{member.name}</h4>
+                    <p className="team-role">{member.role}</p>
+                    <p className="team-bio">{member.bio}</p>
+                  </div>
+                ));
+              } catch (err) {
+                return null;
+              }
+            })()}
+          </div>
+        </div>
       </div>
 
       <style jsx>{`
+        /* Inline styles updated to improve contrast: make text white and darken previously light sections
+           Reason: ensure readability across sections (company journey, educational services, history, stats)
+        */
+
         .$animate-on-scroll {
           opacity: 0;
           transform: translateY(30px);
@@ -222,7 +269,7 @@ const About = () => {
 
         .about-subtitle {
           font-size: 1rem;
-          color: rgba(255, 255, 255, 0.8);
+          color: rgba(255, 255, 255, 0.85);
           font-weight: 300;
         }
 
@@ -234,9 +281,9 @@ const About = () => {
         }
 
         .service-card {
-          background: rgba(255, 255, 255, 0.08);
-          backdrop-filter: blur(10px);
-          border: 1px solid rgba(255, 255, 255, 0.1);
+          background: rgba(255, 255, 255, 0.04);
+          backdrop-filter: blur(8px);
+          border: 1px solid rgba(255, 255, 255, 0.06);
           border-radius: 12px;
           padding: 32px 24px;
           transition: all 0.3s ease;
@@ -244,9 +291,9 @@ const About = () => {
         }
 
         .service-card:hover {
-          background: rgba(255, 255, 255, 0.12);
+          background: rgba(255, 255, 255, 0.06);
           transform: translateY(-4px);
-          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
 
         .service-icon-row {
@@ -263,7 +310,7 @@ const About = () => {
 
         .service-arrow {
           font-size: 1.5rem;
-          color: rgba(255, 255, 255, 0.6);
+          color: rgba(255, 255, 255, 0.7);
           transition: transform 0.3s ease;
         }
 
@@ -281,13 +328,14 @@ const About = () => {
         .service-description {
           font-size: 0.95rem;
           line-height: 1.6;
-          color: rgba(255, 255, 255, 0.75);
+          color: rgba(255, 255, 255, 0.8);
           margin: 0;
         }
 
-        /* Company Journey Section */
+        /* Company Journey Section - darkened for readability */
         .company-journey {
-          background: #ffffff;
+          background: linear-gradient(180deg, rgba(7,10,13,0.9), rgba(13,20,28,0.95));
+          color: rgba(255,255,255,0.95);
           padding: 80px 40px;
           margin-top: 0;
         }
@@ -307,12 +355,13 @@ const About = () => {
         }
 
         .stats-card {
-          background: #f8f9fa;
+          background: rgba(255,255,255,0.03);
           padding: 24px;
           border-radius: 12px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 20px;
+          border: 1px solid rgba(255,255,255,0.04);
         }
 
         .stat-item {
@@ -322,26 +371,28 @@ const About = () => {
 
         .stat-label {
           font-size: 0.85rem;
-          color: #666;
+          color: rgba(255,255,255,0.7);
           margin-bottom: 8px;
         }
 
         .stat-value {
           font-size: 1.5rem;
           font-weight: 700;
-          color: #0d2f32;
+          color: #ffffff;
         }
 
         .stat-unit {
           font-size: 0.9rem;
           font-weight: 400;
+          color: rgba(255,255,255,0.75);
         }
 
         .chart-visual {
-          background: #e8f5e9;
+          background: rgba(255,255,255,0.03);
           padding: 32px;
           border-radius: 12px;
           position: relative;
+          border: 1px solid rgba(255,255,255,0.04);
         }
 
         .chart-icon {
@@ -350,7 +401,8 @@ const About = () => {
           right: 20px;
           width: 40px;
           height: 40px;
-          opacity: 0.3;
+          opacity: 0.18;
+          filter: brightness(1.6) saturate(0.8);
         }
 
         .chart-bars {
@@ -363,7 +415,7 @@ const About = () => {
 
         .bar {
           flex: 1;
-          background: linear-gradient(to top, #2e7d32, #66bb6a);
+          background: linear-gradient(to top, #2563eb, #60a5fa);
           border-radius: 4px;
           min-height: 40px;
         }
@@ -371,31 +423,31 @@ const About = () => {
         .chart-label h3 {
           font-size: 2.5rem;
           font-weight: 700;
-          color: #2e7d32;
+          color: #ffffff;
           margin: 0 0 8px 0;
         }
 
         .chart-label p {
           font-size: 0.95rem;
-          color: #555;
+          color: rgba(255,255,255,0.8);
           margin: 0;
         }
 
         .journey-right {
-          color: #333;
+          color: rgba(255,255,255,0.95);
         }
 
         .benefits-title {
           font-size: 2rem;
           font-weight: 700;
-          color: #0d2f32;
+          color: #ffffff;
           margin-bottom: 16px;
           line-height: 1.3;
         }
 
         .benefits-subtitle {
           font-size: 1rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           margin-bottom: 32px;
         }
 
@@ -413,7 +465,7 @@ const About = () => {
         .benefit-icon {
           width: 24px;
           height: 24px;
-          background: #0d2f32;
+          background: #2563eb;
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -426,21 +478,23 @@ const About = () => {
         .benefit-content h4 {
           font-size: 1.1rem;
           font-weight: 600;
-          color: #0d2f32;
+          color: #ffffff;
           margin: 0 0 8px 0;
         }
 
         .benefit-content p {
           font-size: 0.95rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           line-height: 1.6;
           margin: 0;
         }
 
-        /* Educational Services Section */
+        /* Educational Services Section - dark background */
         .educational-services {
-          background: #f8f9fa;
+          background: rgba(7,10,13,0.95);
           padding: 80px 40px;
+          color: rgba(255,255,255,0.95);
+          border-top: 1px solid rgba(255,255,255,0.03);
         }
 
         .services-grid-layout {
@@ -455,13 +509,13 @@ const About = () => {
         .services-content h2 {
           font-size: 2rem;
           font-weight: 700;
-          color: #0d2f32;
+          color: #ffffff;
           margin-bottom: 20px;
         }
 
         .services-intro {
           font-size: 1rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           margin-bottom: 32px;
           line-height: 1.6;
         }
@@ -481,7 +535,7 @@ const About = () => {
         .edu-icon {
           width: 24px;
           height: 24px;
-          background: #0d2f32;
+          background: #2563eb;
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -494,20 +548,20 @@ const About = () => {
         .edu-benefit-item h4 {
           font-size: 1.1rem;
           font-weight: 600;
-          color: #0d2f32;
+          color: #ffffff;
           margin: 0 0 8px 0;
         }
 
         .edu-benefit-item p {
           font-size: 0.95rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           line-height: 1.6;
           margin: 0;
         }
 
         .services-conclusion {
           font-size: 0.95rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           line-height: 1.6;
         }
 
@@ -515,13 +569,14 @@ const About = () => {
           width: 100%;
           height: auto;
           border-radius: 12px;
-          box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+          box-shadow: 0 4px 20px rgba(0,0,0,0.4);
         }
 
-        /* Company History Section */
+        /* Company History Section - dark */
         .company-history {
-          background: #ffffff;
+          background: linear-gradient(180deg, rgba(8,10,14,0.95), rgba(16,24,32,0.98));
           padding: 80px 40px;
+          color: rgba(255,255,255,0.95);
         }
 
         .history-layout {
@@ -537,30 +592,30 @@ const About = () => {
           width: 100%;
           height: auto;
           border-radius: 12px;
-          box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+          box-shadow: 0 4px 20px rgba(0,0,0,0.4);
         }
 
         .history-content h2 {
           font-size: 2rem;
           font-weight: 700;
-          color: #0d2f32;
+          color: #ffffff;
           margin-bottom: 24px;
         }
 
         .history-content p {
           font-size: 1rem;
-          color: #666;
+          color: rgba(255,255,255,0.85);
           line-height: 1.8;
           margin-bottom: 20px;
         }
 
         .history-quote {
           font-style: italic;
-          color: #0d2f32;
-          background: #f8f9fa;
+          color: #ffffff;
+          background: rgba(255,255,255,0.03);
           padding: 24px;
           border-radius: 8px;
-          border-left: 4px solid #0d2f32;
+          border-left: 4px solid #2563eb;
         }
 
         @media (max-width: 768px) {
