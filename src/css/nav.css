@@ -12,7 +12,7 @@
 
 nav {
     font-family: "Manrope", sans-serif;
-    background-color: black;
+    background-color:var(--dark-teal);
     padding: 0 4rem;
     position: sticky;
     top: 0;

@@ -1,9 +1,33 @@
+import { useEffect } from 'react';
+
 // Use public/ URLs for images (Vite serves public directory at root)
 const img1 = '/img/img (1).jpg'
 const img2 = '/img/img (2).jpg'
 const img3 = '/img/img (3).jpg'
 
 const About = () => {
+  useEffect(() => {
+    // Scroll animation observer
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-visible');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all elements with $animate-on-scroll class
+    const elements = document.querySelectorAll('.\\$animate-on-scroll');
+    elements.forEach(el => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="about-section" id="about">
       <div className="about-container">
@@ -160,6 +184,17 @@ const About = () => {
       </div>
 
       <style jsx>{`
+        .$animate-on-scroll {
+          opacity: 0;
+          transform: translateY(30px);
+          transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .$animate-on-scroll.animate-visible {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
         .about-section {
           background: linear-gradient(135deg, #0d3d3d 0%, #1a5555 100%);
           min-height: 100vh;
