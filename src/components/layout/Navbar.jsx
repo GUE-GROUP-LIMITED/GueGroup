@@ -98,13 +98,7 @@ const Navbar = (props) => {
             <span className="nav-text">Services</span>
           </Link>
           
-          <Link 
-            to="/for-funders"
-            className="nav-item"
-            onClick={closeMenu}
-          >
-            <span className="nav-text">For Funders</span>
-          </Link>
+          {/* "For Funders" link removed from navbar per request */}
           
           {location.pathname === '/' ? (
             <a 
