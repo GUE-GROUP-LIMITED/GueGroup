@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import companies from '../data/companies'
-import '../css/hero.css'
+import '../css/Hero.css'
 
 const Hero = () => {
   const [isVisible, setIsVisible] = useState(false)
