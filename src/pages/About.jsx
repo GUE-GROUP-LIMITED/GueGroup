@@ -46,7 +46,7 @@ const About = () => {
           </p>
 
           <div>
-            <h3>Our companies and focus areas</h3>
+            <h3 className='text-white'>Our companies and focus areas</h3>
             <ul>
               <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
               <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
@@ -58,7 +58,7 @@ const About = () => {
           <div className="text-center">
             <h2 className="$animate-on-scroll" style={{color: 'white'}}>What we do</h2>
             <p className="$animate-on-scroll">We help organisations secure systems, build resilient infrastructure, and unlock operational efficiency through practical, outcome-focused solutions.</p>
-            <a href="/services" className="btn btn-primary mt-3">Explore Services</a>
+            <a href="/services" className="btn btn-secondary mt-3">Explore Services</a>
           </div>
         </div>
 
@@ -141,21 +141,54 @@ const About = () => {
         </div>
 
         {/* Mission / Vision / Values */}
-        <div className="mission-values $animate-on-scroll" style={{marginTop: 36}}>
-          <h3>Our purpose</h3>
-          <p>To enable organisations to operate securely and efficiently by combining specialist teams, practical delivery and measurable outcomes.</p>
+        <div className="mission-values-section $animate-on-scroll">
+          <div className="mission-header">
+            <h2>Our Purpose and Values</h2>
+            <p>To enable organisations to operate securely and efficiently by combining specialist teams, practical delivery and measurable outcomes.</p>
+          </div>
 
-          <div style={{display: 'flex', gap: 20, marginTop: 18, flexWrap: 'wrap'}}>
-            <div style={{flex: '1 1 200px'}}>
-              <h4>Vision</h4>
+          <div className="values-grid">
+            <div className="value-card $animate-on-scroll">
+              <div className="card-icon-row">
+                <div className="card-icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                  </svg>
+                </div>
+                <div className="card-arrow">↗</div>
+              </div>
+              <h3>Vision</h3>
               <p>Be the trusted group for practical technology and property solutions across the region.</p>
             </div>
-            <div style={{flex: '1 1 200px'}}>
-              <h4>Mission</h4>
+
+            <div className="value-card $animate-on-scroll">
+              <div className="card-icon-row">
+                <div className="card-icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M9 3v18"/>
+                    <path d="M15 3v18"/>
+                  </svg>
+                </div>
+                <div className="card-arrow">↗</div>
+              </div>
+              <h3>Mission</h3>
               <p>Deliver reliable, secure and outcome-oriented services through focused subsidiaries and collaborative delivery.</p>
             </div>
-            <div style={{flex: '1 1 200px'}}>
-              <h4>Values</h4>
+
+            <div className="value-card $animate-on-scroll">
+              <div className="card-icon-row">
+                <div className="card-icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                    <polyline points="22 4 12 14.01 9 11.01"/>
+                  </svg>
+                </div>
+                <div className="card-arrow">↗</div>
+              </div>
+              <h3>Values</h3>
               <p>Practicality • Trust • Expertise • Accountability</p>
             </div>
           </div>
@@ -618,6 +651,176 @@ const About = () => {
           border-left: 4px solid #2563eb;
         }
 
+        /* Mission Values Section */
+        .mission-values-section {
+          padding: 80px 40px;
+          max-width: 1200px;
+          margin: 0 auto;
+        }
+
+        .mission-header {
+          text-align: center;
+          margin-bottom: 48px;
+        }
+
+        .mission-header h2 {
+          font-size: 2rem;
+          font-weight: 700;
+          color: #ffffff;
+          margin-bottom: 16px;
+        }
+
+        .mission-header p {
+          font-size: 1rem;
+          color: rgba(255, 255, 255, 0.85);
+          max-width: 800px;
+          margin: 0 auto;
+          line-height: 1.6;
+        }
+
+        .values-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 24px;
+          margin-top: 40px;
+        }
+
+        .value-card {
+          background: rgba(255, 255, 255, 0.04);
+          backdrop-filter: blur(8px);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          border-radius: 12px;
+          padding: 32px 24px;
+          transition: all 0.3s ease;
+          cursor: pointer;
+          position: relative;
+        }
+
+        .value-card:hover {
+          background: rgba(255, 255, 255, 0.06);
+          transform: translateY(-4px);
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .card-icon-row {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          margin-bottom: 20px;
+        }
+
+        .card-icon {
+          width: 48px;
+          height: 48px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: rgba(255, 255, 255, 0.9);
+        }
+
+        .card-arrow {
+          font-size: 1.5rem;
+          color: rgba(255, 255, 255, 0.6);
+          transition: transform 0.3s ease;
+        }
+
+        .value-card:hover .card-arrow {
+          transform: translate(4px, -4px);
+          color: rgba(255, 255, 255, 0.9);
+        }
+
+        .value-card h3 {
+          font-size: 1.25rem;
+          font-weight: 600;
+          color: #ffffff;
+          margin-bottom: 12px;
+        }
+
+        .value-card p {
+          font-size: 0.95rem;
+          color: rgba(255, 255, 255, 0.8);
+          line-height: 1.6;
+          margin: 0;
+        }
+
+        /* Executive Team Section */
+        .executive-team {
+          padding: 80px 40px;
+          max-width: 1200px;
+          margin: 0 auto;
+          text-align: center;
+        }
+
+        .executive-team h2 {
+          font-size: 2rem;
+          font-weight: 700;
+          color: #ffffff;
+          margin-bottom: 16px;
+        }
+
+        .executive-team > p {
+          font-size: 1rem;
+          color: rgba(255, 255, 255, 0.85);
+          margin-bottom: 40px;
+        }
+
+        .team-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+          gap: 32px;
+          margin-top: 40px;
+        }
+
+        .team-card {
+          background: rgba(255, 255, 255, 0.04);
+          backdrop-filter: blur(8px);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          border-radius: 12px;
+          padding: 32px 24px;
+          text-align: center;
+          transition: all 0.3s ease;
+        }
+
+        .team-card:hover {
+          background: rgba(255, 255, 255, 0.06);
+          transform: translateY(-4px);
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .team-photo {
+          width: 120px;
+          height: 120px;
+          margin: 0 auto 20px;
+          border-radius: 50%;
+          overflow: hidden;
+          border: 3px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .team-photo img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        .team-card h4 {
+          font-size: 1.25rem;
+          font-weight: 600;
+          color: #ffffff;
+          margin-bottom: 8px;
+        }
+
+        .team-role {
+          font-size: 0.9rem;
+          color: rgba(255, 255, 255, 0.7);
+          margin-bottom: 12px;
+        }
+
+        .team-bio {
+          font-size: 0.95rem;
+          color: rgba(255, 255, 255, 0.8);
+          line-height: 1.6;
+        }
+
         @media (max-width: 768px) {
           .about-title {
             font-size: 2rem;
@@ -648,6 +851,36 @@ const About = () => {
 
           .chart-label h3 {
             font-size: 2rem;
+          }
+
+          .mission-values-section {
+            padding: 40px 20px;
+          }
+
+          .mission-header h2 {
+            font-size: 1.5rem;
+          }
+
+          .values-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+          }
+
+          .value-card {
+            padding: 24px 20px;
+          }
+
+          .executive-team {
+            padding: 40px 20px;
+          }
+
+          .executive-team h2 {
+            font-size: 1.5rem;
+          }
+
+          .team-grid {
+            grid-template-columns: 1fr;
+            gap: 24px;
           }
         }
       `}</style>
