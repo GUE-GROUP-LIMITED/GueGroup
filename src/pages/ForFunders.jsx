@@ -69,41 +69,139 @@ const ForFunders = () => {
           </div>
 
           {/* Additional Information Sections */}
-          <div className="info-sections">
-            {companies.map((company) => (
-              <div key={`info-${company.slug}`} className="info-card">
-                <div className="info-header">
-                  <img src={company.logo} alt={company.name} />
-                  <h3>{company.name}</h3>
+          <div className="info-sections-grid">
+            {companies.map((company, index) => {
+              const cardTypes = ['tracking', 'service', 'stats', 'innovation'];
+              const cardType = cardTypes[index % 4];
+              
+              return (
+                <div key={`info-${company.slug}`} className={`modern-info-card card-type-${cardType}`}>
+                  {/* Card Type 1: Tracking/List Style */}
+                  {cardType === 'tracking' && (
+                    <>
+                      <div className="card-header-section">
+                        <div className="header-badge">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                          </svg>
+                          <span>{company.services[0] || 'Service'}</span>
+                        </div>
+                        <div className="header-badge">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                          </svg>
+                          <span>{company.services[1] || 'Support'}</span>
+                        </div>
+                      </div>
+                      
+                      <div className="tracking-list">
+                        {company.services.slice(0, 3).map((service, idx) => (
+                          <div key={idx} className="tracking-item">{service}</div>
+                        ))}
+                      </div>
+
+                      <div className="card-info-section">
+                        <h3>{company.name}</h3>
+                        {company.suggestedCAC && <p className="small-text">{company.suggestedCAC}</p>}
+                      </div>
+
+                      {company.templateDownload && (
+                        <a href={company.templateDownload} download className="action-btn btn-light">
+                          Download Template
+                        </a>
+                      )}
+                    </>
+                  )}
+
+                  {/* Card Type 2: Service/Image Style */}
+                  {cardType === 'service' && (
+                    <>
+                      <div className="card-image-header">
+                        <img src={companyImages[index % companyImages.length]} alt={company.name} />
+                        <div className="image-overlay-text">
+                          <h3>{company.name}</h3>
+                          <p>{company.services.join(' • ')}</p>
+                        </div>
+                      </div>
+                      
+                      <div className="card-info-section">
+                        {company.suggestedCAC && <p className="small-text">{company.suggestedCAC}</p>}
+                        {company.contact && (
+                          <p className="contact-info">
+                            {company.contact.name}<br/>
+                            <a href={`mailto:${company.contact.email}`}>{company.contact.email}</a><br/>
+                            {company.contact.phone}
+                          </p>
+                        )}
+                      </div>
+                    </>
+                  )}
+
+                  {/* Card Type 3: Stats/Metrics Style */}
+                  {cardType === 'stats' && (
+                    <>
+                      <div className="stats-card-content">
+                        <div className="big-stat">
+                          <h2>{company.services.length}+</h2>
+                          <p>Service Areas</p>
+                        </div>
+                        {company.suggestedCAC && (
+                          <p className="stats-description">{company.suggestedCAC}</p>
+                        )}
+                      </div>
+
+                      <div className="card-info-section">
+                        <h4>{company.name}</h4>
+                        {company.contact && (
+                          <p className="contact-info">
+                            {company.contact.name}<br/>
+                            <a href={`mailto:${company.contact.email}`}>{company.contact.email}</a>
+                          </p>
+                        )}
+                      </div>
+
+                      {company.templateDownload && (
+                        <a href={company.templateDownload} download className="action-btn btn-dark">
+                          Download Template
+                        </a>
+                      )}
+                    </>
+                  )}
+
+                  {/* Card Type 4: Innovation/Feature Style */}
+                  {cardType === 'innovation' && (
+                    <>
+                      <div className="innovation-content">
+                        <div className="icon-badge-large">
+                          <img src={company.logo} alt={company.name} />
+                        </div>
+                        <h3>{company.name}</h3>
+                        {company.suggestedCAC && <p>{company.suggestedCAC}</p>}
+                      </div>
+
+                      <div className="card-info-section">
+                        {company.contact && (
+                          <p className="contact-info">
+                            <strong>Contact:</strong><br/>
+                            {company.contact.name}<br/>
+                            <a href={`mailto:${company.contact.email}`}>{company.contact.email}</a><br/>
+                            {company.contact.phone}
+                          </p>
+                        )}
+                      </div>
+
+                      {company.templateDownload && (
+                        <a href={company.templateDownload} download className="action-btn btn-dark">
+                          Download Template
+                        </a>
+                      )}
+                    </>
+                  )}
                 </div>
-
-                {company.suggestedCAC && (
-                  <div className="info-block">
-                    <h4>Suggested CAC Description</h4>
-                    <p>{company.suggestedCAC}</p>
-                  </div>
-                )}
-
-                {company.contact && (
-                  <div className="info-block">
-                    <h4>Contact Information</h4>
-                    <p>
-                      {company.contact.name}<br/>
-                      <a href={`mailto:${company.contact.email}`}>{company.contact.email}</a><br/>
-                      {company.contact.phone}
-                    </p>
-                  </div>
-                )}
-
-                {company.templateDownload && (
-                  <div className="info-block">
-                    <a href={company.templateDownload} download className="download-btn">
-                      Download Application Template
-                    </a>
-                  </div>
-                )}
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="footer-note">
@@ -308,90 +406,287 @@ const ForFunders = () => {
           color: #0a0a0a;
         }
 
-        .info-sections {
+        /* Modern Info Cards Grid */
+        .info-sections-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          grid-template-columns: repeat(2, 1fr);
           gap: 24px;
           margin-bottom: 40px;
         }
 
-        .info-card {
+        .modern-info-card {
           background: white;
-          border-radius: 16px;
-          padding: 32px;
-          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          border-radius: 20px;
+          overflow: hidden;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+          transition: all 0.3s ease;
+          display: flex;
+          flex-direction: column;
         }
 
-        .info-header {
+        .modern-info-card:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Card Type 1: Tracking Style (White with light green button) */
+        .card-type-tracking {
+          background: #ffffff;
+          padding: 24px;
+        }
+
+        .card-header-section {
+          display: flex;
+          gap: 12px;
+          margin-bottom: 20px;
+        }
+
+        .header-badge {
           display: flex;
           align-items: center;
-          gap: 16px;
-          margin-bottom: 24px;
-          padding-bottom: 20px;
-          border-bottom: 2px solid #f0f0f0;
+          gap: 6px;
+          padding: 8px 12px;
+          background: #f5f5f5;
+          border-radius: 20px;
+          font-size: 0.8rem;
+          color: #555;
         }
 
-        .info-header img {
-          width: 48px;
-          height: 48px;
-          object-fit: contain;
+        .header-badge svg {
+          width: 14px;
+          height: 14px;
         }
 
-        .info-header h3 {
+        .tracking-list {
+          background: #fafafa;
+          border-radius: 12px;
+          padding: 16px;
+          margin-bottom: 20px;
+        }
+
+        .tracking-item {
+          padding: 10px 0;
+          font-size: 0.9rem;
+          color: #666;
+          border-bottom: 1px solid #e8e8e8;
+        }
+
+        .tracking-item:last-child {
+          border-bottom: none;
+        }
+
+        /* Card Type 2: Service/Image Style */
+        .card-type-service {
+          background: #1a1a1a;
+          color: white;
+        }
+
+        .card-image-header {
+          position: relative;
+          height: 200px;
+          overflow: hidden;
+        }
+
+        .card-image-header img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        .image-overlay-text {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          padding: 20px;
+          background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 100%);
+          color: white;
+        }
+
+        .image-overlay-text h3 {
           font-size: 1.25rem;
+          font-weight: 700;
+          margin-bottom: 8px;
+        }
+
+        .image-overlay-text p {
+          font-size: 0.85rem;
+          line-height: 1.5;
+          opacity: 0.9;
+        }
+
+        /* Card Type 3: Stats Style (White with big number) */
+        .card-type-stats {
+          background: #ffffff;
+          padding: 32px 24px;
+        }
+
+        .stats-card-content {
+          margin-bottom: 24px;
+        }
+
+        .big-stat {
+          margin-bottom: 20px;
+        }
+
+        .big-stat h2 {
+          font-size: 3rem;
+          font-weight: 700;
+          color: #0a0a0a;
+          margin: 0 0 8px 0;
+        }
+
+        .big-stat p {
+          font-size: 1rem;
           font-weight: 600;
           color: #0a0a0a;
           margin: 0;
         }
 
-        .info-block {
+        .stats-description {
+          font-size: 0.9rem;
+          color: #666;
+          line-height: 1.6;
+        }
+
+        /* Card Type 4: Innovation Style (Light green background) */
+        .card-type-innovation {
+          background: linear-gradient(135deg, #d4f4dd 0%, #e8f9ed 100%);
+          padding: 32px 24px;
+        }
+
+        .innovation-content {
           margin-bottom: 24px;
         }
 
-        .info-block:last-child {
-          margin-bottom: 0;
+        .icon-badge-large {
+          width: 48px;
+          height: 48px;
+          background: white;
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 20px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
 
-        .info-block h4 {
-          font-size: 0.95rem;
-          font-weight: 600;
+        .icon-badge-large img {
+          width: 32px;
+          height: 32px;
+          object-fit: contain;
+        }
+
+        .innovation-content h3 {
+          font-size: 1.5rem;
+          font-weight: 700;
           color: #0a0a0a;
-          margin-bottom: 8px;
-          text-transform: uppercase;
-          letter-spacing: 0.5px;
+          margin-bottom: 12px;
         }
 
-        .info-block p {
-          font-size: 0.95rem;
-          color: #555;
+        .innovation-content p {
+          font-size: 0.9rem;
+          color: #4a4a4a;
+          line-height: 1.6;
+        }
+
+        /* Common Card Elements */
+        .card-info-section {
+          padding: 20px 24px;
+          border-top: 1px solid rgba(0, 0, 0, 0.05);
+          margin-top: auto;
+        }
+
+        .card-type-tracking .card-info-section,
+        .card-type-stats .card-info-section {
+          border-top: 1px solid #e8e8e8;
+        }
+
+        .card-type-service .card-info-section {
+          border-top: 1px solid rgba(255, 255, 255, 0.1);
+          background: #1a1a1a;
+        }
+
+        .card-type-innovation .card-info-section {
+          border-top: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .card-info-section h3,
+        .card-info-section h4 {
+          font-size: 1.1rem;
+          font-weight: 600;
+          margin: 0 0 8px 0;
+        }
+
+        .card-type-service .card-info-section h4 {
+          color: white;
+        }
+
+        .small-text {
+          font-size: 0.8rem;
+          color: #888;
+          line-height: 1.5;
+          margin: 0;
+        }
+
+        .contact-info {
+          font-size: 0.85rem;
           line-height: 1.6;
           margin: 0;
         }
 
-        .info-block a {
+        .card-type-service .contact-info {
+          color: rgba(255, 255, 255, 0.8);
+        }
+
+        .contact-info a {
           color: #2563eb;
           text-decoration: none;
         }
 
-        .info-block a:hover {
+        .card-type-service .contact-info a {
+          color: #d4f4dd;
+        }
+
+        .contact-info a:hover {
           text-decoration: underline;
         }
 
-        .download-btn {
-          display: inline-block;
-          background: linear-gradient(135deg, #d4f4dd 0%, #e8f9ed 100%);
-          color: #0a0a0a;
+        /* Action Buttons */
+        .action-btn {
+          width: 100%;
           padding: 12px 24px;
-          border-radius: 8px;
+          border-radius: 50px;
           font-size: 0.95rem;
           font-weight: 600;
-          text-decoration: none;
+          border: none;
+          cursor: pointer;
           transition: all 0.3s ease;
+          text-decoration: none;
+          display: inline-block;
+          text-align: center;
+          margin-top: 16px;
         }
 
-        .download-btn:hover {
+        .btn-light {
+          background: linear-gradient(135deg, #d4f4dd 0%, #e8f9ed 100%);
+          color: #0a0a0a;
+        }
+
+        .btn-light:hover {
           transform: translateY(-2px);
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-dark {
+          background: #0a0a0a;
+          color: white;
+        }
+
+        .btn-dark:hover {
+          background: #2a2a2a;
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
         }
 
         .footer-note {
@@ -408,7 +703,21 @@ const ForFunders = () => {
           margin: 0;
         }
 
+        @media (max-width: 1200px) {
+          .funders-container {
+            padding: 0 20px;
+          }
+
+          .companies-cards {
+            gap: 32px;
+          }
+        }
+
         @media (max-width: 1024px) {
+          .funders-section {
+            padding: 60px 20px;
+          }
+
           .company-feature-card {
             grid-template-columns: 1fr;
             min-height: auto;
@@ -422,23 +731,154 @@ const ForFunders = () => {
           .card-image-section {
             min-height: 300px;
           }
+
+          .info-sections-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+          }
         }
 
         @media (max-width: 768px) {
+          .funders-section {
+            padding: 40px 16px;
+          }
+
+          .funders-header {
+            margin-bottom: 40px;
+          }
+
           .funders-header h1 {
             font-size: 2rem;
           }
 
-          .info-sections {
-            grid-template-columns: 1fr;
+          .funders-header p {
+            font-size: 0.95rem;
+          }
+
+          .companies-cards {
+            gap: 24px;
           }
 
           .card-content-section h2 {
             font-size: 1.5rem;
           }
 
+          .company-description {
+            font-size: 0.9rem;
+          }
+
           .stats-number {
             font-size: 2rem;
+          }
+
+          .stats-header h3 {
+            font-size: 1.1rem;
+          }
+
+          .info-sections-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+          }
+
+          .card-type-tracking,
+          .card-type-stats,
+          .card-type-innovation {
+            padding: 20px;
+          }
+
+          .card-image-header {
+            height: 180px;
+          }
+
+          .big-stat h2 {
+            font-size: 2.5rem;
+          }
+
+          .innovation-content h3 {
+            font-size: 1.3rem;
+          }
+
+          .footer-note {
+            padding: 24px;
+          }
+
+          .footer-note p {
+            font-size: 0.9rem;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .funders-header h1 {
+            font-size: 1.75rem;
+          }
+
+          .card-content-section,
+          .card-stats-section {
+            padding: 24px 20px;
+          }
+
+          .card-content-section h2 {
+            font-size: 1.3rem;
+          }
+
+          .learn-more-btn {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+          }
+
+          .stats-badge {
+            padding: 16px;
+          }
+
+          .stats-number {
+            font-size: 1.75rem;
+          }
+
+          .card-type-tracking,
+          .card-type-stats,
+          .card-type-innovation {
+            padding: 16px;
+          }
+
+          .card-image-header {
+            height: 160px;
+          }
+
+          .big-stat h2 {
+            font-size: 2rem;
+          }
+
+          .innovation-content h3 {
+            font-size: 1.2rem;
+          }
+
+          .icon-badge-large {
+            width: 40px;
+            height: 40px;
+          }
+
+          .icon-badge-large img {
+            width: 26px;
+            height: 26px;
+          }
+
+          .action-btn {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+          }
+
+          .header-badge {
+            font-size: 0.75rem;
+            padding: 6px 10px;
+          }
+
+          .card-info-section {
+            padding: 16px 20px;
+          }
+
+          .card-info-section h3,
+          .card-info-section h4 {
+            font-size: 1rem;
           }
         }
       `}</style>
