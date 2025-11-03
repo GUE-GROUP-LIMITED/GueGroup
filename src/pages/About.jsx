@@ -38,27 +38,141 @@ const About = () => {
         </div>
 
         {/* Group overview and subsidiaries */}
-        <div className="group-overview mb-5 $animate-on-scroll">
-          <p>
-            GUE Group is a purpose-driven corporate group that combines focused expertise across cybersecurity, systems engineering,
-            education and real estate. We operate as a set of specialist companies that collaborate when projects require multi-disciplinary skills,
-            while each company remains deeply expert in its domain.
-          </p>
+        <div className="group-overview-section $animate-on-scroll">
+          <div className="overview-grid">
+            {/* Left Content */}
+            <div className="overview-content">
+              <h2 className="section-heading">About GUE Group</h2>
+              <p className="section-description">
+                GUE Group is a purpose-driven corporate group that combines focused expertise across cybersecurity, systems engineering,
+                education and real estate. We operate as a set of specialist companies that collaborate when projects require multi-disciplinary skills,
+                while each company remains deeply expert in its domain.
+              </p>
 
-          <div>
-            <h3 className='text-white'>Our companies and focus areas</h3>
-            <ul>
-              <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
-              <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
-              <li><strong>GUE Realty Limited</strong> — property development, asset management, facilities services and lease administration.</li>
-              <li><strong>Aliwe &amp; Gyuve-Ado Ltd</strong> — education platforms, workforce training, agro-manufacturing support and consultancy.</li>
-            </ul>
+              <div className="companies-list">
+                <h3>Our companies and focus areas</h3>
+                <ul>
+                  <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
+                  <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
+                  <li><strong>GUE Realty Limited</strong> — property development, asset management, facilities services and lease administration.</li>
+                  <li><strong>Aliwe &amp; Gyuve-Ado Ltd</strong> — education platforms, workforce training, agro-manufacturing support and consultancy.</li>
+                </ul>
+              </div>
+
+              <button className="cta-button">Work With Us</button>
+            </div>
+
+            {/* Right Visual */}
+            <div className="overview-visual $animate-on-scroll">
+              <div className="visual-container">
+                <div className="icon-grid">
+                  <div className="floating-icon" style={{top: '10%', left: '15%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <circle cx="12" cy="12" r="10"/>
+                      <path d="M12 6v6l4 2"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '15%', right: '20%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="3" y="3" width="18" height="18" rx="2"/>
+                      <path d="M9 3v18"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '35%', left: '10%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                      <path d="M2 17l10 5 10-5"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '40%', left: '45%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{bottom: '25%', left: '20%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{bottom: '20%', right: '15%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                      <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '60%', right: '25%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{bottom: '35%', left: '55%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
+        </div>
 
-          <div className="text-center">
-            <h2 className="$animate-on-scroll" style={{color: 'white'}}>What we do</h2>
-            <p className="$animate-on-scroll">We help organisations secure systems, build resilient infrastructure, and unlock operational efficiency through practical, outcome-focused solutions.</p>
-            <a href="/services" className="btn btn-secondary mt-3">Explore Services</a>
+        {/* What we do Section */}
+        <div className="what-we-do-section $animate-on-scroll">
+          <div className="what-we-do-grid">
+            {/* Left Visual */}
+            <div className="what-we-do-visual $animate-on-scroll">
+              <div className="visual-container">
+                <div className="icon-grid">
+                  <div className="floating-icon" style={{top: '10%', left: '15%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                      <path d="M2 17l10 5 10-5"/>
+                      <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '15%', right: '20%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <circle cx="12" cy="12" r="3"/>
+                      <path d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '35%', left: '10%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="3" y="3" width="7" height="7"/>
+                      <rect x="14" y="3" width="7" height="7"/>
+                      <rect x="14" y="14" width="7" height="7"/>
+                      <rect x="3" y="14" width="7" height="7"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{top: '40%', right: '15%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{bottom: '25%', left: '20%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                      <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                  </div>
+                  <div className="floating-icon" style={{bottom: '20%', right: '15%'}}>
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Content */}
+            <div className="what-we-do-content">
+              <h2 className="section-heading">What we do</h2>
+              <p className="section-description text-gray-900">
+                We help organisations secure systems, build resilient infrastructure, and unlock operational efficiency through practical, outcome-focused solutions.
+              </p>
+              <a href="/services" className="cta-button">Explore Services</a>
+            </div>
           </div>
         </div>
 
@@ -304,6 +418,175 @@ const About = () => {
           font-size: 1rem;
           color: rgba(255, 255, 255, 0.85);
           font-weight: 300;
+        }
+
+        /* Group Overview Section */
+        .group-overview-section {
+          background: #ffffff;
+          padding: 80px 40px;
+          margin: 40px 0;
+        }
+
+        .overview-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 60px;
+          align-items: center;
+          max-width: 1200px;
+          margin: 0 auto;
+        }
+
+        .overview-content {
+          padding-right: 20px;
+        }
+
+        .section-heading {
+          font-size: 2.5rem;
+          font-weight: 700;
+          color: #0a0a0a;
+          margin-bottom: 20px;
+          line-height: 1.2;
+        }
+
+        .section-description {
+          font-size: 1rem;
+          color: #4a4a4a;
+          line-height: 1.8;
+          margin-bottom: 24px;
+        }
+
+        .companies-list {
+          margin-bottom: 32px;
+        }
+
+        .companies-list h3 {
+          font-size: 1.25rem;
+          font-weight: 600;
+          color: #0a0a0a;
+          margin-bottom: 16px;
+        }
+
+        .companies-list ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+        }
+
+        .companies-list li {
+          font-size: 0.95rem;
+          color: #4a4a4a;
+          line-height: 1.8;
+          margin-bottom: 12px;
+          padding-left: 20px;
+          position: relative;
+        }
+
+        .companies-list li::before {
+          content: "•";
+          position: absolute;
+          left: 0;
+          color: #2563eb;
+          font-weight: bold;
+        }
+
+        .companies-list strong {
+          color: #0a0a0a;
+          font-weight: 600;
+        }
+
+        .cta-button {
+          background: #d4f4dd;
+          color: #0a0a0a;
+          border: none;
+          padding: 14px 32px;
+          border-radius: 8px;
+          font-size: 1rem;
+          font-weight: 600;
+          cursor: pointer;
+          transition: all 0.3s ease;
+          text-decoration: none;
+          display: inline-block;
+        }
+
+        .cta-button:hover {
+          background: #b8e6c5;
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .overview-visual,
+        .what-we-do-visual {
+          position: relative;
+          min-height: 400px;
+        }
+
+        .visual-container {
+          background: linear-gradient(135deg, #d4f4dd 0%, #e8f9ed 100%);
+          border-radius: 20px;
+          padding: 40px;
+          position: relative;
+          height: 100%;
+          min-height: 400px;
+          overflow: hidden;
+        }
+
+        .icon-grid {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          min-height: 350px;
+        }
+
+        .floating-icon {
+          position: absolute;
+          width: 48px;
+          height: 48px;
+          background: rgba(255, 255, 255, 0.9);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+          animation: float 3s ease-in-out infinite;
+          color: #2563eb;
+        }
+
+        .floating-icon:nth-child(1) { animation-delay: 0s; }
+        .floating-icon:nth-child(2) { animation-delay: 0.3s; }
+        .floating-icon:nth-child(3) { animation-delay: 0.6s; }
+        .floating-icon:nth-child(4) { animation-delay: 0.9s; }
+        .floating-icon:nth-child(5) { animation-delay: 1.2s; }
+        .floating-icon:nth-child(6) { animation-delay: 1.5s; }
+        .floating-icon:nth-child(7) { animation-delay: 1.8s; }
+        .floating-icon:nth-child(8) { animation-delay: 2.1s; }
+
+        @keyframes float {
+          0%, 100% {
+            transform: translateY(0px);
+          }
+          50% {
+            transform: translateY(-10px);
+          }
+        }
+
+        /* What We Do Section */
+        .what-we-do-section {
+          background: #f8f9fa;
+          padding: 80px 40px;
+          margin: 40px 0;
+        }
+
+        .what-we-do-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 60px;
+          align-items: center;
+          max-width: 1200px;
+          margin: 0 auto;
+        }
+
+        .what-we-do-content {
+          padding-left: 20px;
         }
 
         .services-grid {
@@ -881,6 +1164,44 @@ const About = () => {
           .team-grid {
             grid-template-columns: 1fr;
             gap: 24px;
+          }
+
+          .group-overview-section,
+          .what-we-do-section {
+            padding: 40px 20px;
+          }
+
+          .overview-grid,
+          .what-we-do-grid {
+            grid-template-columns: 1fr;
+            gap: 40px;
+          }
+
+          .overview-content,
+          .what-we-do-content {
+            padding: 0;
+          }
+
+          .section-heading {
+            font-size: 1.75rem;
+          }
+
+          .visual-container {
+            min-height: 300px;
+          }
+
+          .icon-grid {
+            min-height: 250px;
+          }
+
+          .floating-icon {
+            width: 40px;
+            height: 40px;
+          }
+
+          .floating-icon svg {
+            width: 24px;
+            height: 24px;
           }
         }
       `}</style>
