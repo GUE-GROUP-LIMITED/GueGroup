@@ -440,17 +440,19 @@ const About = () => {
           padding-right: 20px;
         }
 
-        .section-heading {
+        .overview-content .section-heading,
+        .what-we-do-content .section-heading {
           font-size: 2.5rem;
           font-weight: 700;
-          color: #0a0a0a;
+          color: #0a0a0a !important;
           margin-bottom: 20px;
           line-height: 1.2;
         }
 
-        .section-description {
+        .overview-content .section-description,
+        .what-we-do-content .section-description {
           font-size: 1rem;
-          color: #4a4a4a;
+          color: #4a4a4a !important;
           line-height: 1.8;
           margin-bottom: 24px;
         }
@@ -462,7 +464,7 @@ const About = () => {
         .companies-list h3 {
           font-size: 1.25rem;
           font-weight: 600;
-          color: #0a0a0a;
+          color: #0a0a0a !important;
           margin-bottom: 16px;
         }
 
@@ -474,7 +476,7 @@ const About = () => {
 
         .companies-list li {
           font-size: 0.95rem;
-          color: #4a4a4a;
+          color: #4a4a4a !important;
           line-height: 1.8;
           margin-bottom: 12px;
           padding-left: 20px;
@@ -490,13 +492,13 @@ const About = () => {
         }
 
         .companies-list strong {
-          color: #0a0a0a;
+          color: #0a0a0a !important;
           font-weight: 600;
         }
 
         .cta-button {
           background: #d4f4dd;
-          color: #0a0a0a;
+          color: #0a0a0a !important;
           border: none;
           padding: 14px 32px;
           border-radius: 8px;
