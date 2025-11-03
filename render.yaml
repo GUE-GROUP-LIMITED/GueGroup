@@ -1,0 +1,21 @@
+# Render static site configuration for GUE Group
+# This config declares a static site that builds with npm and publishes the `dist` directory.
+#
+# To use:
+# 1. Create a Render account and connect your GitHub organization/repo (https://render.com).
+# 2. Either import this repo as a new static site, or Render will create resources from this file when you import the repo.
+# 3. The buildCommand below runs `npm install` then builds the Vite app into `dist`.
+
+static_sites:
+  - name: guegroup
+    repo: https://github.com/GUE-CYBER-LIMITED/GueGroup
+    branch: main
+    buildCommand: "npm ci && npm run build"
+    publishDirectory: dist
+    env: static
+    # You can set environment variables here if needed:
+    # envVars:
+    #   - key: EXAMPLE_KEY
+    #     value: example-value
+
+# Optional: if you need a web service instead (e.g., server-side API) add a web service block here.
