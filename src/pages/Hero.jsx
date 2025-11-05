@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import companies from '../data/companies'
 import '../css/Hero.css'
 
 const Hero = () => {
@@ -60,7 +59,7 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <div className="hero-cta-buttons">
-            <Link to="/services" className="btn-get-started" aria-label="Explore our companies">Explore our companies</Link>
+            <Link to="/subsidiaries" className="btn-get-started" aria-label="Explore our companies">Explore our companies</Link>
             <a href="#contact" className="btn-try-demo" aria-label="Contact GUE Group">Contact GUE Group</a>
           </div>
 
@@ -122,18 +121,6 @@ const Hero = () => {
               <p className="card-solution-text">Achieve Optimal<br />Efficiency and Boost<br />Production</p>
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* Subsidiary strip */}
-      <div className="subsidiary-strip">
-        <div className="subsidiary-container">
-          {companies.map((c) => (
-            <Link key={c.slug} to={`/companies/${c.slug}`} className="subsidiary-item" aria-label={`Learn more about ${c.name}`} title={c.short}>
-              <img src={c.logo} alt={`${c.name} logo`} className="subsidiary-logo" loading="lazy" />
-              <span className="subsidiary-name">{c.name}</span>
-            </Link>
-          ))}
         </div>
       </div>
     </section>

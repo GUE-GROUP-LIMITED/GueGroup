@@ -2,10 +2,9 @@ import React, { useEffect } from 'react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import companies from '../data/companies';
-import { Link } from 'react-router-dom';
-import '../css/services.css';
+import '../css/subsidiaries.css';
 
-const Services = () => {
+const Subsidiaries = () => {
   useEffect(() => {
     // Scroll animation observer
     const observerOptions = {
@@ -21,46 +20,46 @@ const Services = () => {
       });
     }, observerOptions);
 
-    // Observe all service cards
-    const cards = document.querySelectorAll('.service-card');
+    // Observe all subsidiary cards
+    const cards = document.querySelectorAll('.subsidiary-card');
     cards.forEach(card => observer.observe(card));
 
     // Observe header
-    const header = document.querySelector('.services-header');
+    const header = document.querySelector('.subsidiaries-header');
     if (header) observer.observe(header);
 
     return () => observer.disconnect();
   }, []);
 
   return (
-    <main className="services-main">
+    <main className="subsidiaries-main">
       <header>
         <Navbar />
       </header>
-      <section className="services-section" id="services">
-        <div className="services-container">
+      <section className="subsidiaries-section" id="subsidiaries">
+        <div className="subsidiaries-container">
           {/* Header */}
-          <div className="services-header">
-            <h2 className="services-title">GUE Group — Our Subsidiaries</h2>
-            <p className="services-subtitle">
+          <div className="subsidiaries-header">
+            <h2 className="subsidiaries-title">GUE Group — Our Subsidiaries</h2>
+            <p className="subsidiaries-subtitle">
               GUE Group is a holdings company managing subsidiaries delivering technology and professional services across cybersecurity, engineering,
               and real estate. Below are our portfolio companies and the specialized services they provide.
             </p>
           </div>
 
           {/* Subsidiary Cards Grid generated from companies registry */}
-          <div className="services-grid">
+          <div className="subsidiaries-grid">
             {companies.map((c) => (
-              <div key={c.slug} className="service-card service-card-standard">
-                <div className="service-card-header">
+              <div key={c.slug} className="subsidiary-card subsidiary-card-standard">
+                <div className="subsidiary-card-header">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                     <img src={c.logo} alt={`${c.name} logo`} style={{ width: 48, height: 48, borderRadius: 6 }} />
-                    <h3 className="service-card-title">{c.name}</h3>
+                    <h3 className="subsidiary-card-title">{c.name}</h3>
                   </div>
-                  <p className="service-card-description">Subsidiary of GUE Group</p>
+                  <p className="subsidiary-card-description">Subsidiary of GUE Group</p>
                 </div>
 
-                <div className="service-card-body">
+                <div className="subsidiary-card-body">
                   <div style={{ marginBottom: 12 }}>
                     <strong>Specialized Services:</strong>
                   </div>
@@ -90,9 +89,8 @@ const Services = () => {
                   )}
                 </div>
 
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
-                  <Link to={`/companies/${c.slug}`} className="service-card-button btn btn-primary" aria-label={`Learn more about ${c.name}`}>About {c.name}</Link>
-                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary" aria-label={`Visit ${c.name} website`}>
+                <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12 }}>
+                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn btn-primary" aria-label={`Visit ${c.name} website`}>
                     Visit Website <i className="bi bi-external-link"></i>
                   </a>
                 </div>
@@ -101,10 +99,10 @@ const Services = () => {
           </div>
 
           {/* CTA Section */}
-          <div className="services-cta">
+          <div className="subsidiaries-cta">
             <h3>Interested in Working with Our Subsidiaries?</h3>
             <p>Contact GUE Group to connect with the right subsidiary for your needs.</p>
-            <a href="/#contact" className="services-cta-button">
+            <a href="/#contact" className="subsidiaries-cta-button">
               Contact GUE Group
             </a>
           </div>
@@ -115,4 +113,4 @@ const Services = () => {
   )
 }
 
-export default Services;
+export default Subsidiaries;

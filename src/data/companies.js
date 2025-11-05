@@ -19,7 +19,7 @@ const companies = [
     suggestedCAC: 'GUE Engineering Limited — Engineering, systems integration, automation and professional IT training; provision of design, automation, software development and technical training services. (Register as an Engineering & Technical Services company)',
     contact: { name: 'Head, GUE Engineering', email: 'engineering@eng.gueplc.com', phone: '+234 800 000 0002' },
     templateDownload: '/downloads/gue-engineering-application-template.md',
-    logo: '/img/logomain.png',
+    logo: '/img/logo.png',
     url: 'https://eng.gueplc.com'
   },
   {
@@ -31,7 +31,7 @@ const companies = [
     suggestedCAC: 'GUE Realty Limited — Property development, asset & facilities management and leasing services; undertaking development, sale and management of commercial and residential estate projects. (Register as a Property Development and Management company)',
     contact: { name: 'Head, GUE Realty', email: 'realty@realty.gueplc.com', phone: '+234 800 000 0003' },
     templateDownload: '/downloads/gue-realty-application-template.md',
-    logo: '/img/logomain.png',
+    logo: '/img/logo.png',
     url: 'https://realty.gueplc.com'
   }
 ];

@@ -47,7 +47,7 @@ const Navbar = (props) => {
     <nav>
       <div className="nav-container">
         <Link to="/" className="brand" onClick={closeMenu}>
-          <img src="/img/logomain.png" alt="GUE Group Logo" />
+          <img src="/img/logo.png" alt="GUE Group Logo" />
           <span className="font-semibold">THE GUE GROUP</span>
         </Link>
 
@@ -91,7 +91,7 @@ const Navbar = (props) => {
           )}
 
           <Link
-            to="/services"
+            to="/subsidiaries"
             className="nav-item"
             onClick={closeMenu}
           >
