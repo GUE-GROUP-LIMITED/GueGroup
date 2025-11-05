@@ -20,97 +20,118 @@ const Subsidiaries = () => {
       });
     }, observerOptions);
 
-    // Observe all subsidiary cards
-    const cards = document.querySelectorAll('.subsidiary-card');
-    cards.forEach(card => observer.observe(card));
-
-    // Observe header
-    const header = document.querySelector('.subsidiaries-header');
-    if (header) observer.observe(header);
+    // Observe all animated elements
+    document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+      observer.observe(el);
+    });
 
     return () => observer.disconnect();
   }, []);
 
   return (
-    <main className="subsidiaries-main">
-      <header>
-        <Navbar />
-      </header>
-      <section className="subsidiaries-section" id="subsidiaries">
-        <div className="subsidiaries-container">
-          {/* Header */}
-          <div className="subsidiaries-header">
-            <h2 className="subsidiaries-title">GUE Group — Our Subsidiaries</h2>
-            <p className="subsidiaries-subtitle">
-              GUE Group is a holdings company managing subsidiaries delivering technology and professional services across cybersecurity, engineering,
-              and real estate. Below are our portfolio companies and the specialized services they provide.
+    <main className="subsidiaries-page">
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="subsidiaries-hero">
+        <div className="container">
+          <div className="subsidiaries-hero-content animate-on-scroll">
+            <h1>Our Subsidiaries</h1>
+            <p className="hero-description">
+              GUE Group operates through specialized subsidiaries, each focused on delivering excellence
+              in their respective sectors - from cybersecurity and engineering to sustainable real estate development.
             </p>
           </div>
+        </div>
+      </section>
 
-          {/* Subsidiary Cards Grid generated from companies registry */}
+      {/* Subsidiaries Grid */}
+      <section className="subsidiaries-content">
+        <div className="container">
           <div className="subsidiaries-grid">
-            {companies.map((c) => (
-              <div key={c.slug} className="subsidiary-card subsidiary-card-standard">
-                <div className="subsidiary-card-header">
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                    <img src={c.logo} alt={`${c.name} logo`} style={{ width: 48, height: 48, borderRadius: 6 }} />
-                    <h3 className="subsidiary-card-title">{c.name}</h3>
+            {companies.map((company, index) => (
+              <div key={company.slug} className={`subsidiary-card animate-on-scroll`} style={{ animationDelay: `${index * 0.2}s` }}>
+
+                {/* Company Header */}
+                <div className="subsidiary-header">
+                  <div className="company-identity">
+                    <img src={company.logo} alt={`${company.name} logo`} className="company-logo" />
+                    <div className="company-info">
+                      <h2 className="company-name">{company.name}</h2>
+                      <p className="company-tagline">{company.tagline}</p>
+                      <span className="specialization-badge">{company.specialization}</span>
+                    </div>
                   </div>
-                  <p className="subsidiary-card-description">Subsidiary of GUE Group</p>
                 </div>
 
-                <div className="subsidiary-card-body">
-                  <div style={{ marginBottom: 12 }}>
-                    <strong>Specialized Services:</strong>
+                {/* Company Description */}
+                <div className="subsidiary-description">
+                  <p>{company.description}</p>
+                </div>
+
+                {/* Key Statistics */}
+                <div className="key-stats">
+                  <h4>Key Achievements</h4>
+                  <div className="stats-grid">
+                    {company.keyStats.map((stat, idx) => (
+                      <div key={idx} className="stat-item">
+                        <span className="stat-value">{stat.value}</span>
+                        <span className="stat-label">{stat.label}</span>
+                      </div>
+                    ))}
                   </div>
-                  <ul className="feature-list">
-                    {c.services.map((s, idx) => (
-                      <li key={idx}><i className="bi bi-check-circle"></i> {s}</li>
+                </div>
+
+                {/* Services */}
+                <div className="services-section">
+                  <h4>Core Services</h4>
+                  <ul className="services-list">
+                    {company.services.map((service, idx) => (
+                      <li key={idx} className="service-item">
+                        <i className="bi bi-check-circle-fill"></i>
+                        {service}
+                      </li>
                     ))}
                   </ul>
-                  {/* Technical details: legacy services */}
-                  {c.legacyServices && (
-                    <div style={{ marginTop: 12 }}>
-                      <strong>Technical services (detailed)</strong>
-                      <ul>
-                        {c.legacyServices.map((ls, j) => <li key={j}>{ls}</li>)}
-                      </ul>
-                    </div>
-                  )}
-                  {/* Funding alignment badges */}
-                  {c.alignedPrograms && (
-                    <div className="alignment-row" style={{ marginTop: 12 }}>
-                      {c.alignedPrograms.map((ap, i) => (
-                        <span key={i} className="badge badge-info" style={{ marginRight: 8 }}>
-                          {ap.bank}: {ap.programs.join(', ')}
-                        </span>
-                      ))}
-                    </div>
-                  )}
                 </div>
 
-                <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 12 }}>
-                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn btn-primary" aria-label={`Visit ${c.name} website`}>
-                    Visit Website <i className="bi bi-external-link"></i>
+                {/* CTA */}
+                <div className="subsidiary-cta">
+                  <a
+                    href={company.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="visit-website-btn"
+                    aria-label={`Visit ${company.name} website`}
+                  >
+                    Explore {company.name}
+                    <i className="bi bi-arrow-right"></i>
                   </a>
                 </div>
               </div>
             ))}
           </div>
 
-          {/* CTA Section */}
-          <div className="subsidiaries-cta">
-            <h3>Interested in Working with Our Subsidiaries?</h3>
-            <p>Contact GUE Group to connect with the right subsidiary for your needs.</p>
-            <a href="/#contact" className="subsidiaries-cta-button">
-              Contact GUE Group
-            </a>
+          {/* Contact CTA Section */}
+          <div className="contact-cta animate-on-scroll">
+            <div className="cta-content">
+              <h3>Ready to Work with Our Subsidiaries?</h3>
+              <p>
+                Connect with GUE Group to find the right subsidiary for your specific needs.
+                Our integrated approach ensures seamless collaboration across all our companies.
+              </p>
+              <a href="/#contact" className="cta-button">
+                Contact GUE Group
+                <i className="bi bi-arrow-right"></i>
+              </a>
+            </div>
           </div>
         </div>
       </section>
+
       <Footer />
     </main>
-  )
-}
+  );
+};
 
 export default Subsidiaries;

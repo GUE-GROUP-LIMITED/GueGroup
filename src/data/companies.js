@@ -1,36 +1,67 @@
-// Simple data registry for GUE Group companies
+// GUE Group Subsidiaries Registry
 const companies = [
   {
     name: 'GUE Cyber Limited',
     slug: 'gue-cyber',
-    services: ['Digital Transformation', 'MSME Support', 'Infrastructure & Technology'],
-
-    suggestedCAC: 'GUE Cyber Limited — Information Technology and Cybersecurity services; provision of managed security services, penetration testing, incident response, security training and CBT centre security deployments. (Register as an IT/Cybersecurity services company)',
-    contact: { name: 'Head, GUE Cyber', email: 'cyber@guecyber.com', phone: '+234 800 000 0001' },
-    templateDownload: '/downloads/gue-cyber-application-template.md',
+    tagline: 'Cyber Security, Digital Transformation & Infrastructure',
+    description: 'Providing practical cyber security and digital transformation services that help MSMEs and enterprises protect data, secure infrastructure, and modernise operations.',
+    services: [
+      'Security Assessments & Penetration Testing',
+      'Infrastructure Hardening & Monitoring',
+      'Secure Migration & Training',
+      'Digital Transformation Consulting',
+      'Incident Response & Recovery'
+    ],
+    keyStats: [
+      { label: 'Projects Delivered', value: '20+' },
+      { label: 'Security Practitioners', value: 'Expert Team' },
+      { label: 'Training Programs', value: 'Comprehensive' }
+    ],
+    specialization: 'Cybersecurity & Digital Infrastructure',
     logo: '/img/logo.png',
     url: 'https://guecyber.com'
   },
   {
     name: 'GUE Engineering Limited',
     slug: 'gue-engineering',
-    services: ['Engineering & Technology', 'Manufacturing', 'MSME Support'],
-
-    suggestedCAC: 'GUE Engineering Limited — Engineering, systems integration, automation and professional IT training; provision of design, automation, software development and technical training services. (Register as an Engineering & Technical Services company)',
-    contact: { name: 'Head, GUE Engineering', email: 'engineering@eng.gueplc.com', phone: '+234 800 000 0002' },
-    templateDownload: '/downloads/gue-engineering-application-template.md',
+    tagline: 'Engineering, Systems Integration, Automation & Technical Training',
+    description: 'Delivering practical engineering and software solutions that help MSMEs and enterprises modernize operations, improve productivity, and meet ESG objectives.',
+    services: [
+      'Systems Integration & Automation',
+      'Engineering & Manufacturing Support',
+      'Software & Technical Training',
+      'PLC/SCADA Implementation',
+      'Industrial IoT Solutions'
+    ],
+    keyStats: [
+      { label: 'Projects Delivered', value: '20+' },
+      { label: 'Certified Engineers', value: 'Cross-disciplinary' },
+      { label: 'Training Programs', value: 'Hands-on Courses' }
+    ],
+    specialization: 'Industrial Engineering & Automation',
     logo: '/img/logo.png',
     url: 'https://eng.gueplc.com'
   },
   {
     name: 'GUE Realty Limited',
     slug: 'gue-realty',
-    services: ['Infrastructure & Project Finance', 'Real Estate Development', 'Leasing & Asset Finance'],
-    /* Funding alignment: real estate and infrastructure activity aligns with BOI infrastructure/large enterprise programs (project finance, leasing) */
-
-    suggestedCAC: 'GUE Realty Limited — Property development, asset & facilities management and leasing services; undertaking development, sale and management of commercial and residential estate projects. (Register as a Property Development and Management company)',
-    contact: { name: 'Head, GUE Realty', email: 'realty@realty.gueplc.com', phone: '+234 800 000 0003' },
-    templateDownload: '/downloads/gue-realty-application-template.md',
+    tagline: 'Infrastructure, Project Finance & ESG-Compliant Development',
+    description: 'Driving sustainable development through innovative infrastructure finance, real estate development, and asset management solutions that create lasting value for communities and investors across Africa.',
+    services: [
+      'Infrastructure Finance',
+      'Project Finance & Structuring',
+      'Real Estate Development',
+      'Asset Management',
+      'ESG Advisory & Compliance',
+      'Leasing & Asset Finance'
+    ],
+    keyStats: [
+      { label: 'Properties Sold', value: '500+' },
+      { label: 'Value Transacted', value: '₦5B+' },
+      { label: 'Happy Clients', value: '1000+' },
+      { label: 'Countries Served', value: '15+' }
+    ],
+    specialization: 'Sustainable Infrastructure & Development Finance',
     logo: '/img/logo.png',
     url: 'https://realty.gueplc.com'
   }
