@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 // Use public/ URLs for images (Vite serves public directory at root)
 const img1 = '/img/img (1).jpg'
@@ -34,7 +35,7 @@ const About = () => {
         {/* Header Section */}
         <div className="about-header">
           <h1 className="about-title">About GUE Group</h1>
-          <p className="about-subtitle">A diversified holdings company managing specialist subsidiaries in cybersecurity, engineering, and real estate. Each subsidiary is strategically positioned for development finance programs (BOI/BOA) to accelerate funding and project delivery.</p>
+          <p className="about-subtitle">A diversified holdings company managing specialist subsidiaries in cybersecurity, engineering, and real estate. Our portfolio companies deliver practical solutions to businesses and institutions across multiple sectors.</p>
         </div>
 
         {/* Group overview and subsidiaries */}
@@ -49,16 +50,10 @@ const About = () => {
                 while each company maintains deep expertise in its domain.
               </p>
 
-              <div className="companies-list">
-                <h3>Our companies and focus areas</h3>
-                <ul>
-                  <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
-                  <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
-                  <li><strong>GUE Realty Limited</strong> — property development, asset management, facilities services and lease administration.</li>
-                </ul>
+              <div className="cta-section">
+                <p>Explore our portfolio companies to discover specialized expertise across technology, engineering, and real estate sectors.</p>
+                <Link to="/services" className="cta-button">View Our Subsidiaries</Link>
               </div>
-
-              <button className="cta-button">Work With Us</button>
             </div>
 
             {/* Right Visual */}
@@ -492,6 +487,21 @@ const About = () => {
         .companies-list strong {
           color: #0a0a0a !important;
           font-weight: 600;
+        }
+
+        .cta-section {
+          margin-top: 32px;
+          padding: 24px;
+          background: #f8f9fa;
+          border-radius: 12px;
+          text-align: center;
+        }
+
+        .cta-section p {
+          color: #555;
+          margin-bottom: 20px;
+          font-size: 1rem;
+          line-height: 1.6;
         }
 
         .cta-button {

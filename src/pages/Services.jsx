@@ -41,14 +41,14 @@ const Services = () => {
         <div className="services-container">
           {/* Header */}
           <div className="services-header">
-            <h2 className="services-title">GUE Group — Our Companies & Services</h2>
+            <h2 className="services-title">GUE Group — Our Subsidiaries</h2>
             <p className="services-subtitle">
               GUE Group is a holdings company managing subsidiaries delivering technology and professional services across cybersecurity, engineering,
-              and real estate. Below are our portfolio companies and the services they provide.
+              and real estate. Below are our portfolio companies and the specialized services they provide.
             </p>
           </div>
 
-          {/* Service Cards Grid generated from companies registry */}
+          {/* Subsidiary Cards Grid generated from companies registry */}
           <div className="services-grid">
             {companies.map((c) => (
               <div key={c.slug} className="service-card service-card-standard">
@@ -57,10 +57,13 @@ const Services = () => {
                     <img src={c.logo} alt={`${c.name} logo`} style={{ width: 48, height: 48, borderRadius: 6 }} />
                     <h3 className="service-card-title">{c.name}</h3>
                   </div>
-                  <p className="service-card-description">{c.short}</p>
+                  <p className="service-card-description">Subsidiary of GUE Group</p>
                 </div>
 
                 <div className="service-card-body">
+                  <div style={{ marginBottom: 12 }}>
+                    <strong>Specialized Services:</strong>
+                  </div>
                   <ul className="feature-list">
                     {c.services.map((s, idx) => (
                       <li key={idx}><i className="bi bi-check-circle"></i> {s}</li>
@@ -87,8 +90,11 @@ const Services = () => {
                   )}
                 </div>
 
-                <div style={{ display: 'flex', justifyContent: 'flex-start', alignItems: 'center', gap: 12 }}>
-                  <Link to={`/companies/${c.slug}`} className="service-card-button btn btn-primary" aria-label={`Learn more about ${c.name}`}>Learn more about {c.name}</Link>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
+                  <Link to={`/companies/${c.slug}`} className="service-card-button btn btn-primary" aria-label={`Learn more about ${c.name}`}>About {c.name}</Link>
+                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary" aria-label={`Visit ${c.name} website`}>
+                    Visit Website <i className="bi bi-external-link"></i>
+                  </a>
                 </div>
               </div>
             ))}
@@ -96,8 +102,10 @@ const Services = () => {
 
           {/* CTA Section */}
           <div className="services-cta">
+            <h3>Interested in Working with Our Subsidiaries?</h3>
+            <p>Contact GUE Group to connect with the right subsidiary for your needs.</p>
             <a href="/#contact" className="services-cta-button">
-              Get Started Today
+              Contact GUE Group
             </a>
           </div>
         </div>

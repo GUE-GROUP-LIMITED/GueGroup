@@ -52,7 +52,7 @@ const Navbar = (props) => {
         </Link>
 
         {/* Hamburger Menu Button */}
-        <button 
+        <button
           className={`mobile-menu-toggle ${isMenuOpen ? 'active' : ''}`}
           onClick={toggleMenu}
           aria-label="Toggle menu"
@@ -64,25 +64,25 @@ const Navbar = (props) => {
 
         {/* Navigation Links */}
         <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
-          <Link 
-            to="/" 
+          <Link
+            to="/"
             className="nav-item"
             onClick={(e) => handleNavClick(e, 'hero')}
           >
             <span className="nav-text">Home</span>
           </Link>
-          
+
           {location.pathname === '/' ? (
-            <a 
-              href="#about" 
+            <a
+              href="#about"
               className="nav-item"
               onClick={(e) => handleNavClick(e, 'about')}
             >
               <span className="nav-text">About Us</span>
             </a>
           ) : (
-            <Link 
-              to="/#about" 
+            <Link
+              to="/#about"
               className="nav-item"
               onClick={closeMenu}
             >
@@ -90,27 +90,25 @@ const Navbar = (props) => {
             </Link>
           )}
 
-          <Link 
-            to="/services" 
+          <Link
+            to="/services"
             className="nav-item"
             onClick={closeMenu}
           >
-            <span className="nav-text">Services</span>
+            <span className="nav-text">Subsidiaries</span>
           </Link>
-          
-          {/* "For Funders" link removed from navbar per request */}
-          
+
           {location.pathname === '/' ? (
-            <a 
-              href="#contact" 
+            <a
+              href="#contact"
               className="nav-item"
               onClick={(e) => handleNavClick(e, 'contact')}
             >
               <span className="nav-text">Contact</span>
             </a>
           ) : (
-            <Link 
-              to="/#contact" 
+            <Link
+              to="/#contact"
               className="nav-item"
               onClick={closeMenu}
             >
@@ -122,8 +120,8 @@ const Navbar = (props) => {
 
       {/* Overlay for mobile menu */}
       {isMenuOpen && (
-        <div 
-          className="menu-overlay" 
+        <div
+          className="menu-overlay"
           onClick={closeMenu}
         ></div>
       )}

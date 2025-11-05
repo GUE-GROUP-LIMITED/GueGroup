@@ -62,7 +62,6 @@ const Hero = () => {
           <div className="hero-cta-buttons">
             <Link to="/services" className="btn-get-started" aria-label="Explore our companies">Explore our companies</Link>
             <a href="#contact" className="btn-try-demo" aria-label="Contact GUE Group">Contact GUE Group</a>
-            <Link to="/for-funders" className="btn-try-demo" aria-label="For Funders">For Funders</Link>
           </div>
 
           {/* Rating */}
