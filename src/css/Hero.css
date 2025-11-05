@@ -86,9 +86,12 @@
 }
 
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px);
   }
+
   50% {
     transform: translateY(-20px);
   }
@@ -127,6 +130,38 @@
   max-width: 700px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Hero Title Updates */
+.hero-subtitle-main {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--dark-teal);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Trust Indicators */
+.hero-trust-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.trust-item i {
+  color: var(--dark-teal);
+  font-size: 1.1rem;
 }
 
 /* CTA Buttons */
@@ -376,6 +411,40 @@
   margin: 0;
 }
 
+/* New Card Styles */
+.card-primary {
+  background: linear-gradient(135deg, #0066cc, #004499);
+  color: white;
+}
+
+.card-success {
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  color: white;
+}
+
+.card-info {
+  background: linear-gradient(135deg, #17a2b8, #138496);
+  color: white;
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, var(--dark-teal), #0d3d3d);
+  color: white;
+}
+
+/* Sector Icons */
+.sector-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.sector-icons i {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
 /* Responsive Design */
 
 /* Large Tablets */
@@ -517,7 +586,7 @@
 .subsidiary-strip {
   margin-top: 28px;
   padding: 18px 0 36px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
 }
 
 .subsidiary-container {
@@ -535,7 +604,7 @@
   gap: 10px;
   align-items: center;
   /* Use a darker semi-opaque background so text is readable on light hero backgrounds */
-  background: rgba(0,0,0,0.45);
+  background: rgba(0, 0, 0, 0.45);
   padding: 8px 12px;
   border-radius: 8px;
   text-decoration: none;
@@ -544,25 +613,38 @@
   transition: background 0.18s ease, transform 0.12s ease;
 }
 
-.subsidiary-logo { width: 40px; height: 40px; object-fit: contain; border-radius: 6px; }
-.subsidiary-name { font-size: 0.95rem; font-weight: 600; }
+.subsidiary-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.subsidiary-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
 
 @media (max-width: 900px) {
-  .subsidiary-item { min-width: 150px; }
+  .subsidiary-item {
+    min-width: 150px;
+  }
 }
 
 @media (max-width: 480px) {
-  .subsidiary-container { gap: 12px; }
+  .subsidiary-container {
+    gap: 12px;
+  }
 }
 
 /* Keyboard focus styles */
 .subsidiary-item:hover,
 .subsidiary-item:focus,
 .subsidiary-item:focus-visible {
-  background: rgba(0,0,0,0.58);
+  background: rgba(0, 0, 0, 0.58);
   transform: translateY(-2px);
   outline: none;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
 /* Tooltip support for subsidiary items */
@@ -571,7 +653,7 @@
   content: attr(data-tip);
   position: absolute;
   transform: translateY(-120%);
-  background: rgba(0,0,0,0.75);
+  background: rgba(0, 0, 0, 0.75);
   color: #fff;
   padding: 6px 10px;
   border-radius: 6px;
@@ -589,12 +671,27 @@
 }
 
 .team-card {
-  background: rgba(255,255,255,0.95);
+  background: rgba(255, 255, 255, 0.95);
   padding: 16px;
   border-radius: 10px;
   color: #0d2f32;
 }
 
-.team-photo img { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; }
-.team-role { font-weight: 600; color: #0d2f32; margin: 6px 0; }
-.team-bio { font-size: 0.95rem; color: #555; }
+.team-photo img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.team-role {
+  font-weight: 600;
+  color: #0d2f32;
+  margin: 6px 0;
+}
+
+.team-bio {
+  font-size: 0.95rem;
+  color: #555;
+}

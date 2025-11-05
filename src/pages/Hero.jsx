@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import companies from '../data/companies'
 import '../css/Hero.css'
 
 const Hero = () => {
@@ -29,96 +30,141 @@ const Hero = () => {
     return () => observer.disconnect();
   }, [])
 
+  // Calculate combined stats from all subsidiaries
+  const totalProjects = companies.reduce((total, company) => {
+    const projectCount = company.keyStats.find(stat => stat.label.includes('Projects'))?.value || '0';
+    const numValue = parseInt(projectCount.replace(/\D/g, '')) || 0;
+    return total + numValue;
+  }, 0);
+
+  const totalClients = companies.reduce((total, company) => {
+    const clientStat = company.keyStats.find(stat =>
+      stat.label.includes('Clients') || stat.label.includes('Happy')
+    );
+    if (clientStat) {
+      const numValue = parseInt(clientStat.value.replace(/\D/g, '')) || 0;
+      return total + numValue;
+    }
+    return total;
+  }, 0);
+
   return (
     <section className="hero-section">
-      {/* Decorative floating icons */}
+      {/* Decorative floating icons representing different sectors */}
       <div className="floating-icons">
-        <div className="floating-icon icon-1">
+        <div className="floating-icon icon-1" title="Cybersecurity">
           <i className="bi bi-shield-check"></i>
         </div>
-        <div className="floating-icon icon-2">
+        <div className="floating-icon icon-2" title="Engineering">
           <i className="bi bi-gear"></i>
         </div>
-        <div className="floating-icon icon-3">
-          <i className="bi bi-graph-up"></i>
+        <div className="floating-icon icon-3" title="Real Estate">
+          <i className="bi bi-building"></i>
         </div>
-        <div className="floating-icon icon-4">
-          <i className="bi bi-laptop"></i>
+        <div className="floating-icon icon-4" title="Growth">
+          <i className="bi bi-graph-up"></i>
         </div>
       </div>
 
       <div className="hero-container">
         {/* Main Hero Content */}
         <div className={`hero-main-content ${isVisible ? 'fade-in' : ''}`}>
-          <h1 className="hero-main-title">GUE Group — Diversified Holdings Company</h1>
+          <h1 className="hero-main-title">GUE Group</h1>
+          <h2 className="hero-subtitle-main">Diversified Holdings Company</h2>
 
           <p className="hero-subtitle">
-            GUE Group is a strategic holdings company managing specialist subsidiaries in cybersecurity, systems engineering, and
-            real-estate services. Explore our portfolio companies to find the right expertise for your organisation.
+            Strategic parent company managing specialist subsidiaries across cybersecurity, engineering, and sustainable real estate development.
+            Our portfolio companies deliver innovative solutions to businesses and institutions throughout Africa and beyond.
           </p>
 
           {/* CTA Buttons */}
           <div className="hero-cta-buttons">
-            <Link to="/subsidiaries" className="btn-get-started" aria-label="Explore our companies">Explore our companies</Link>
-            <a href="#contact" className="btn-try-demo" aria-label="Contact GUE Group">Contact GUE Group</a>
+            <Link to="/subsidiaries" className="btn-get-started" aria-label="Explore our subsidiaries">
+              Explore Our Subsidiaries
+            </Link>
+            <a href="#contact" className="btn-try-demo" aria-label="Contact GUE Group">
+              Partner With Us
+            </a>
           </div>
 
-          {/* Rating */}
-          <div className="hero-rating">
-            <div className="stars">
-              <i className="bi bi-star-fill"></i>
-              <i className="bi bi-star-fill"></i>
-              <i className="bi bi-star-fill"></i>
-              <i className="bi bi-star-fill"></i>
-              <i className="bi bi-star-fill"></i>
-              <span className="rating-score">5.0</span>
+          {/* Trust indicators */}
+          <div className="hero-trust-indicators">
+            <div className="trust-item">
+              <i className="bi bi-patch-check-fill"></i>
+              <span>ESG Compliant</span>
             </div>
-            <p className="rating-text">from 152+ reviews</p>
+            <div className="trust-item">
+              <i className="bi bi-award-fill"></i>
+              <span>Industry Leaders</span>
+            </div>
+            <div className="trust-item">
+              <i className="bi bi-globe2"></i>
+              <span>Multi-Sector Portfolio</span>
+            </div>
           </div>
         </div>
 
-        {/* Stats Cards */}
+        {/* Stats Cards showcasing real subsidiary achievements */}
         <div className={`hero-stats-cards ${isVisible ? 'slide-up' : ''}`}>
-          {/* Card 1 - Image Card */}
-          <div className="stat-card card-image">
-            <img src="/img/img (2).jpg" alt="project" />
-          </div>
-
-          {/* Card 2 - Dark Card with Clients */}
-          <div className="stat-card card-dark">
+          {/* Card 1 - Portfolio Overview */}
+          <div className="stat-card card-primary">
             <div className="card-content">
-              <h2 className="card-number">100+</h2>
-              <p className="card-label">Our Esteemed<br />Clients and<br />Partners</p>
+              <h2 className="card-number">3</h2>
+              <p className="card-label">Specialized<br />Portfolio<br />Companies</p>
             </div>
           </div>
 
-          {/* Card 3 - Light Card with Projects */}
+          {/* Card 2 - Combined Projects */}
+          <div className="stat-card card-dark">
+            <div className="card-icon">
+              <i className="bi bi-briefcase"></i>
+            </div>
+            <div className="card-content">
+              <h2 className="card-number">{totalProjects}+</h2>
+              <p className="card-label">Combined<br />Projects<br />Delivered</p>
+            </div>
+          </div>
+
+          {/* Card 3 - Real Estate Value */}
+          <div className="stat-card card-success">
+            <div className="card-content">
+              <h2 className="card-number-green">₦5B+</h2>
+              <p className="card-label-green">Real Estate<br />Value<br />Transacted</p>
+            </div>
+          </div>
+
+          {/* Card 4 - Client Base */}
           <div className="stat-card card-light">
             <div className="card-icon">
-              <i className="bi bi-folder"></i>
+              <i className="bi bi-people-fill"></i>
             </div>
             <div className="card-content">
-              <p className="card-small-label">Total Projects</p>
-              <h2 className="card-number-dark">1951+</h2>
-              <p className="card-sublabel">Completed Projects</p>
+              <p className="card-small-label">Happy Clients</p>
+              <h2 className="card-number-dark">{totalClients > 0 ? `${totalClients}+` : '1000+'}</h2>
+              <p className="card-sublabel">Satisfied Customers</p>
             </div>
           </div>
 
-          {/* Card 4 - Green Card with Years */}
-          <div className="stat-card card-green">
-            <div className="card-content">
-              <h2 className="card-number-green">15+</h2>
-              <p className="card-label-green">Years of<br />Dedicated<br />Service</p>
-            </div>
-          </div>
-
-          {/* Card 5 - Dark Card with Solution */}
-          <div className="stat-card card-dark-solution">
+          {/* Card 5 - Geographic Reach */}
+          <div className="stat-card card-info">
             <div className="card-icon-white">
-              <i className="bi bi-check-circle"></i>
+              <i className="bi bi-geo-alt-fill"></i>
             </div>
             <div className="card-content">
-              <p className="card-solution-text">Achieve Optimal<br />Efficiency and Boost<br />Production</p>
+              <h2 className="card-number">15+</h2>
+              <p className="card-solution-text">Countries<br />Served Across<br />Africa</p>
+            </div>
+          </div>
+
+          {/* Card 6 - Sector Coverage */}
+          <div className="stat-card card-gradient">
+            <div className="card-content">
+              <div className="sector-icons">
+                <i className="bi bi-shield-check" title="Cybersecurity"></i>
+                <i className="bi bi-gear-fill" title="Engineering"></i>
+                <i className="bi bi-building" title="Real Estate"></i>
+              </div>
+              <p className="card-solution-text">Multi-Sector<br />Excellence &<br />Innovation</p>
             </div>
           </div>
         </div>
