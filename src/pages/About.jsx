@@ -34,7 +34,7 @@ const About = () => {
         {/* Header Section */}
         <div className="about-header">
           <h1 className="about-title">About GUE Group</h1>
-          <p className="about-subtitle">A family of specialist companies bringing technology, engineering and property expertise to businesses and institutions. Each subsidiary is aligned to development finance programs (BOI/BOA) to accelerate funding and project delivery.</p>
+          <p className="about-subtitle">A diversified holdings company managing specialist subsidiaries in cybersecurity, engineering, and real estate. Each subsidiary is strategically positioned for development finance programs (BOI/BOA) to accelerate funding and project delivery.</p>
         </div>
 
         {/* Group overview and subsidiaries */}
@@ -44,9 +44,9 @@ const About = () => {
             <div className="overview-content">
               <h2 className="section-heading">About GUE Group</h2>
               <p className="section-description">
-                GUE Group is a purpose-driven corporate group that combines focused expertise across cybersecurity, systems engineering,
-                education and real estate. We operate as a set of specialist companies that collaborate when projects require multi-disciplinary skills,
-                while each company remains deeply expert in its domain.
+                GUE Group is a purpose-driven holdings company that manages specialist subsidiaries across cybersecurity, systems engineering,
+                and real estate. We operate as a strategic parent company overseeing focused subsidiaries that collaborate when projects require multi-disciplinary skills,
+                while each company maintains deep expertise in its domain.
               </p>
 
               <div className="companies-list">
@@ -55,7 +55,6 @@ const About = () => {
                   <li><strong>GUE Cyber Limited</strong> — managed cybersecurity, threat assessment, incident response, and secure CBT deployments.</li>
                   <li><strong>GUE Engineering Limited</strong> — systems design, automation, software engineering and professional IT training (formerly Code-Snippet Enterprise).</li>
                   <li><strong>GUE Realty Limited</strong> — property development, asset management, facilities services and lease administration.</li>
-                  <li><strong>Aliwe &amp; Gyuve-Ado Ltd</strong> — education platforms, workforce training, agro-manufacturing support and consultancy.</li>
                 </ul>
               </div>
 
@@ -66,49 +65,49 @@ const About = () => {
             <div className="overview-visual $animate-on-scroll">
               <div className="visual-container">
                 <div className="icon-grid">
-                  <div className="floating-icon" style={{top: '10%', left: '15%'}}>
+                  <div className="floating-icon" style={{ top: '10%', left: '15%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <circle cx="12" cy="12" r="10"/>
-                      <path d="M12 6v6l4 2"/>
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 6v6l4 2" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '15%', right: '20%'}}>
+                  <div className="floating-icon" style={{ top: '15%', right: '20%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <rect x="3" y="3" width="18" height="18" rx="2"/>
-                      <path d="M9 3v18"/>
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <path d="M9 3v18" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '35%', left: '10%'}}>
+                  <div className="floating-icon" style={{ top: '35%', left: '10%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                      <path d="M2 17l10 5 10-5"/>
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '40%', left: '45%'}}>
+                  <div className="floating-icon" style={{ top: '40%', left: '45%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{bottom: '25%', left: '20%'}}>
+                  <div className="floating-icon" style={{ bottom: '25%', left: '20%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{bottom: '20%', right: '15%'}}>
+                  <div className="floating-icon" style={{ bottom: '20%', right: '15%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                      <polyline points="22 4 12 14.01 9 11.01"/>
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                      <polyline points="22 4 12 14.01 9 11.01" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '60%', right: '25%'}}>
+                  <div className="floating-icon" style={{ top: '60%', right: '25%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{bottom: '35%', left: '55%'}}>
+                  <div className="floating-icon" style={{ bottom: '35%', left: '55%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
-                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
                     </svg>
                   </div>
                 </div>
@@ -124,41 +123,41 @@ const About = () => {
             <div className="what-we-do-visual $animate-on-scroll">
               <div className="visual-container">
                 <div className="icon-grid">
-                  <div className="floating-icon" style={{top: '10%', left: '15%'}}>
+                  <div className="floating-icon" style={{ top: '10%', left: '15%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                      <path d="M2 17l10 5 10-5"/>
-                      <path d="M2 12l10 5 10-5"/>
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
+                      <path d="M2 12l10 5 10-5" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '15%', right: '20%'}}>
+                  <div className="floating-icon" style={{ top: '15%', right: '20%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <circle cx="12" cy="12" r="3"/>
-                      <path d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24"/>
+                      <circle cx="12" cy="12" r="3" />
+                      <path d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '35%', left: '10%'}}>
+                  <div className="floating-icon" style={{ top: '35%', left: '10%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <rect x="3" y="3" width="7" height="7"/>
-                      <rect x="14" y="3" width="7" height="7"/>
-                      <rect x="14" y="14" width="7" height="7"/>
-                      <rect x="3" y="14" width="7" height="7"/>
+                      <rect x="3" y="3" width="7" height="7" />
+                      <rect x="14" y="3" width="7" height="7" />
+                      <rect x="14" y="14" width="7" height="7" />
+                      <rect x="3" y="14" width="7" height="7" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{top: '40%', right: '15%'}}>
+                  <div className="floating-icon" style={{ top: '40%', right: '15%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{bottom: '25%', left: '20%'}}>
+                  <div className="floating-icon" style={{ bottom: '25%', left: '20%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                      <polyline points="22 4 12 14.01 9 11.01"/>
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                      <polyline points="22 4 12 14.01 9 11.01" />
                     </svg>
                   </div>
-                  <div className="floating-icon" style={{bottom: '20%', right: '15%'}}>
+                  <div className="floating-icon" style={{ bottom: '20%', right: '15%' }}>
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
                     </svg>
                   </div>
                 </div>
@@ -200,14 +199,14 @@ const About = () => {
                   <span className="stat-value">10%</span>
                 </div>
               </div>
-              
+
               <div className="chart-visual">
                 <img src="/img/scale-squares-svgrepo-com.svg" alt="Growth Chart" className="chart-icon" />
                 <div className="chart-bars">
-                  <div className="bar" style={{height: '60%'}}></div>
-                  <div className="bar" style={{height: '80%'}}></div>
-                  <div className="bar" style={{height: '100%'}}></div>
-                  <div className="bar" style={{height: '70%'}}></div>
+                  <div className="bar" style={{ height: '60%' }}></div>
+                  <div className="bar" style={{ height: '80%' }}></div>
+                  <div className="bar" style={{ height: '100%' }}></div>
+                  <div className="bar" style={{ height: '70%' }}></div>
                 </div>
                 <div className="chart-label">
                   <h3>1951+</h3>
@@ -266,9 +265,9 @@ const About = () => {
               <div className="card-icon-row">
                 <div className="card-icon">
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                    <path d="M2 17l10 5 10-5"/>
-                    <path d="M2 12l10 5 10-5"/>
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 12l10 5 10-5" />
                   </svg>
                 </div>
                 <div className="card-arrow">↗</div>
@@ -281,9 +280,9 @@ const About = () => {
               <div className="card-icon-row">
                 <div className="card-icon">
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <path d="M9 3v18"/>
-                    <path d="M15 3v18"/>
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <path d="M9 3v18" />
+                    <path d="M15 3v18" />
                   </svg>
                 </div>
                 <div className="card-arrow">↗</div>
@@ -296,8 +295,8 @@ const About = () => {
               <div className="card-icon-row">
                 <div className="card-icon">
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                    <polyline points="22 4 12 14.01 9 11.01"/>
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
                   </svg>
                 </div>
                 <div className="card-arrow">↗</div>
@@ -331,7 +330,6 @@ const About = () => {
                 <ul>
                   <li>2010 — Founded as Gabbito ICT World (IT support & training)</li>
                   <li>2020 — Launched Code-Snippet Enterprise (software development)</li>
-                  <li>2024 — Registered Aliwe &amp; Gyuve-Ado Ltd (education & consultancy)</li>
                   <li>2025 — Formed GUE Engineering Limited and GUE Realty Limited to focus on engineering and property services</li>
                 </ul>
               </p>
@@ -347,7 +345,7 @@ const About = () => {
         </div>
 
         {/* Executive Team */}
-        <div className="executive-team $animate-on-scroll" style={{marginTop: 40}}>
+        <div className="executive-team $animate-on-scroll" style={{ marginTop: 40 }}>
           <h2>Executive Team</h2>
           <p className="$animate-on-scroll">Our leadership brings together operational experience and technical depth.</p>
           <div className="team-grid">
@@ -358,7 +356,7 @@ const About = () => {
                 return team.map((member, idx) => (
                   <div key={idx} className="team-card $animate-on-scroll">
                     <div className="team-photo">
-                      <img src={member.photo} alt={`${member.name} photo`} onError={(e)=>{e.target.style.display='none'}} />
+                      <img src={member.photo} alt={`${member.name} photo`} onError={(e) => { e.target.style.display = 'none' }} />
                     </div>
                     <h4>{member.name}</h4>
                     <p className="team-role">{member.role}</p>

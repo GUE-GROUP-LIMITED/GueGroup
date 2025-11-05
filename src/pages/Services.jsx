@@ -43,8 +43,8 @@ const Services = () => {
           <div className="services-header">
             <h2 className="services-title">GUE Group — Our Companies & Services</h2>
             <p className="services-subtitle">
-              GUE Group is a family of companies delivering technology and professional services across cybersecurity, engineering, education,
-              and realty. Below are the core companies and the services they provide.
+              GUE Group is a holdings company managing subsidiaries delivering technology and professional services across cybersecurity, engineering,
+              and real estate. Below are our portfolio companies and the services they provide.
             </p>
           </div>
 
@@ -53,8 +53,8 @@ const Services = () => {
             {companies.map((c) => (
               <div key={c.slug} className="service-card service-card-standard">
                 <div className="service-card-header">
-                  <div style={{display: 'flex', alignItems: 'center', gap: 12}}>
-                    <img src={c.logo} alt={`${c.name} logo`} style={{width:48,height:48,borderRadius:6}} />
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                    <img src={c.logo} alt={`${c.name} logo`} style={{ width: 48, height: 48, borderRadius: 6 }} />
                     <h3 className="service-card-title">{c.name}</h3>
                   </div>
                   <p className="service-card-description">{c.short}</p>
@@ -68,7 +68,7 @@ const Services = () => {
                   </ul>
                   {/* Technical details: legacy services */}
                   {c.legacyServices && (
-                    <div style={{marginTop:12}}>
+                    <div style={{ marginTop: 12 }}>
                       <strong>Technical services (detailed)</strong>
                       <ul>
                         {c.legacyServices.map((ls, j) => <li key={j}>{ls}</li>)}
@@ -77,9 +77,9 @@ const Services = () => {
                   )}
                   {/* Funding alignment badges */}
                   {c.alignedPrograms && (
-                    <div className="alignment-row" style={{marginTop:12}}>
+                    <div className="alignment-row" style={{ marginTop: 12 }}>
                       {c.alignedPrograms.map((ap, i) => (
-                        <span key={i} className="badge badge-info" style={{marginRight:8}}>
+                        <span key={i} className="badge badge-info" style={{ marginRight: 8 }}>
                           {ap.bank}: {ap.programs.join(', ')}
                         </span>
                       ))}
@@ -87,7 +87,7 @@ const Services = () => {
                   )}
                 </div>
 
-                <div style={{display:'flex',justifyContent:'flex-start',alignItems:'center',gap:12}}>
+                <div style={{ display: 'flex', justifyContent: 'flex-start', alignItems: 'center', gap: 12 }}>
                   <Link to={`/companies/${c.slug}`} className="service-card-button btn btn-primary" aria-label={`Learn more about ${c.name}`}>Learn more about {c.name}</Link>
                 </div>
               </div>

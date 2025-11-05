@@ -51,11 +51,11 @@ const Hero = () => {
       <div className="hero-container">
         {/* Main Hero Content */}
         <div className={`hero-main-content ${isVisible ? 'fade-in' : ''}`}>
-          <h1 className="hero-main-title">GUE Group — A family of specialist companies</h1>
+          <h1 className="hero-main-title">GUE Group — Diversified Holdings Company</h1>
 
           <p className="hero-subtitle">
-            GUE Group brings together focused companies delivering cybersecurity, systems engineering, education and
-            real-estate services. Explore our subsidiaries to find the right expertise for your organisation.
+            GUE Group is a strategic holdings company managing specialist subsidiaries in cybersecurity, systems engineering, and
+            real-estate services. Explore our portfolio companies to find the right expertise for your organisation.
           </p>
 
           {/* CTA Buttons */}
@@ -79,7 +79,7 @@ const Hero = () => {
           </div>
         </div>
 
-  {/* Stats Cards */}
+        {/* Stats Cards */}
         <div className={`hero-stats-cards ${isVisible ? 'slide-up' : ''}`}>
           {/* Card 1 - Image Card */}
           <div className="stat-card card-image">
@@ -128,7 +128,7 @@ const Hero = () => {
 
       {/* Subsidiary strip */}
       <div className="subsidiary-strip">
-          <div className="subsidiary-container">
+        <div className="subsidiary-container">
           {companies.map((c) => (
             <Link key={c.slug} to={`/companies/${c.slug}`} className="subsidiary-item" aria-label={`Learn more about ${c.name}`} title={c.short}>
               <img src={c.logo} alt={`${c.name} logo`} className="subsidiary-logo" loading="lazy" />
