@@ -6,6 +6,21 @@
     overflow: hidden;
 }
 
+/* Ensure all common text inside the footer remains visible on the dark background
+   (adds higher specificity so global styles don't accidentally make footer text invisible) */
+.footer,
+.footer h1,
+.footer h2,
+.footer h3,
+.footer h4,
+.footer h5,
+.footer p,
+.footer a,
+.footer li,
+.footer span {
+    color: #ffffff !important;
+}
+
 .footer::before {
     content: '';
     position: absolute;
