@@ -204,11 +204,11 @@ const Footer = () => {
           <div className="footer-legal">
             <p>&copy; 2025 GUE Group PLC. All rights reserved.</p>
             <div className="legal-links">
-              <a href="/privacy-policy" className="legal-link">Privacy Policy</a>
+              <Link to="/privacy-policy" className="legal-link">Privacy Policy</Link>
               <span className="separator">|</span>
-              <a href="/terms-of-service" className="legal-link">Terms of Service</a>
+              <Link to="/terms-of-service" className="legal-link">Terms of Service</Link>
               <span className="separator">|</span>
-              <a href="/cookie-policy" className="legal-link">Cookie Policy</a>
+              <Link to="/cookie-policy" className="legal-link">Cookie Policy</Link>
             </div>
           </div>
           <div className="footer-credits">
