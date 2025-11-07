@@ -555,7 +555,12 @@
 .performance-metrics-section a,
 .performance-metrics-section li,
 .performance-metrics-section small,
-.performance-metrics-section span {
+.performance-metrics-section span,
+/* Ensure stat elements inside the white performance card are dark */
+.performance-metrics-section .stat-value,
+.performance-metrics-section .stat-number,
+.performance-metrics-section .stat-label,
+.performance-metrics-section .stat-item {
     color: var(--text-dark) !important;
 }
 
