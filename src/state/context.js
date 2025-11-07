@@ -1,5 +1,5 @@
 import { createContext, useContext } from "react";
 
-export const context = createContext();
+export const Context = createContext();
 
-export const useStateContext = () => useContext(context);
+export const useStateContext = () => useContext(Context);

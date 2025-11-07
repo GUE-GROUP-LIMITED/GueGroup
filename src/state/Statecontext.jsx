@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { context } from "./context";
+import { Context } from "./context";
 
 const Statecontext = ({ children }) => {
   const [name, setName] = useState();
@@ -8,7 +8,7 @@ const Statecontext = ({ children }) => {
   }, []);
 
   return (
-    <context.Provider
+    <Context.Provider
       // This Variables will be available globally by destructuring them from a useStateContext instance
       value={{
         name,
@@ -16,7 +16,7 @@ const Statecontext = ({ children }) => {
       }}
     >
       {children}
-    </context.Provider>
+    </Context.Provider>
   );
 };
 
