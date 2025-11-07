@@ -6,8 +6,9 @@
     overflow: hidden;
 }
 
-/* Ensure all common text inside the footer remains visible on the dark background
-   (adds higher specificity so global styles don't accidentally make footer text invisible) */
+/* Ensure common text inside the footer remains visible on the dark background.
+   Use scoped, non-!important rules so other sections (white cards) can override when needed.
+*/
 .footer,
 .footer h1,
 .footer h2,
@@ -18,24 +19,29 @@
 .footer a,
 .footer li,
 .footer span {
-    color: #ffffff !important;
+    color: #ffffff;
 }
 
-/* Fix: some footer text was invisible until hover (likely overridden by global rules)
-   Force visible text and full opacity for key footer elements */
+/* Make key footer elements explicitly visible on dark backgrounds. These are scoped to
+   the footer so they don't affect stat-labels elsewhere (e.g. white performance cards).
+*/
 .footer .company-description,
-.footer .company-stats .stat-number,
-.footer .company-stats .stat-label,
 .footer .footer-link,
 .footer .contact-item,
 .footer .legal-link,
 .footer .footer-credits p,
 .footer .footer-legal p {
-    color: #ffffff !important;
-    opacity: 1 !important;
-    visibility: visible !important;
+    color: #ffffff;
+    opacity: 1;
+    visibility: visible;
 }
 
+.footer .company-stats .stat-number,
+.footer .company-stats .stat-label {
+    color: #6b7280;
+    opacity: 1;
+    visibility: visible;
+}
 .footer::before {
     content: '';
     position: absolute;
