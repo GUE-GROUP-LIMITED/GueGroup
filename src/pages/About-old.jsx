@@ -1,11 +1,10 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import companies from '../data/companies';
+import team from '../data/team';
 
 // Use public/ URLs for images (Vite serves public directory at root)
 const img1 = '/img/img (1).jpg'
-const img2 = '/img/img (2).jpg'
-const img3 = '/img/img (3).jpg'
 
 const About = () => {
   useEffect(() => {
@@ -542,23 +541,16 @@ export default About;
   <p className="$animate-on-scroll">Our leadership brings together operational experience and technical depth.</p>
   <div className="team-grid">
     {/* Render team from data */}
-    {(() => {
-      try {
-        const team = require('../data/team').default;
-        return team.map((member, idx) => (
-          <div key={idx} className="team-card $animate-on-scroll">
-            <div className="team-photo">
-              <img src={member.photo} alt={`${member.name} photo`} onError={(e) => { e.target.style.display = 'none' }} />
-            </div>
-            <h4>{member.name}</h4>
-            <p className="team-role">{member.role}</p>
-            <p className="team-bio">{member.bio}</p>
-          </div>
-        ));
-      } catch (err) {
-        return null;
-      }
-    })()}
+    {team.map((member, idx) => (
+      <div key={idx} className="team-card $animate-on-scroll">
+        <div className="team-photo">
+          <img src={member.photo} alt={`${member.name} photo`} onError={(e) => { e.target.style.display = 'none' }} />
+        </div>
+        <h4>{member.name}</h4>
+        <p className="team-role">{member.role}</p>
+        <p className="team-bio">{member.bio}</p>
+      </div>
+    ))}
   </div>
 </div>
       </div >

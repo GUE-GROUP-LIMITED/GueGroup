@@ -278,7 +278,8 @@ p {
 
 /* Hero Section Enhancement */
 .hero {
-    background: var(--gradient-hero), url('img/DALL·E\ 2024-12-16\ 17.17.35\ -\ A\ professional\ and\ futuristic\ cybersecurity-themed\ hero\ image\ for\ a\ website\,\ featuring\ abstract\ digital\ patterns\,\ glowing\ lines\,\ and\ a\ secure\ network\ .webp');
+    /* Use a safe, public image path to avoid build-time resolution warnings. */
+    background: var(--gradient-hero), url('/img/online-presentation_18804821.png');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
