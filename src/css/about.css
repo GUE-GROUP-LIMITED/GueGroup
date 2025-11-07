@@ -545,6 +545,20 @@
     color: var(--text-gray);
 }
 
+/* Ensure readable dark text inside the white performance card */
+.performance-metrics-section,
+.performance-metrics-section h1,
+.performance-metrics-section h2,
+.performance-metrics-section h3,
+.performance-metrics-section h4,
+.performance-metrics-section p,
+.performance-metrics-section a,
+.performance-metrics-section li,
+.performance-metrics-section small,
+.performance-metrics-section span {
+    color: var(--text-dark) !important;
+}
+
 /* ESG Commitment */
 .esg-commitment-section {
     background: rgba(255, 255, 255, 0.05);
