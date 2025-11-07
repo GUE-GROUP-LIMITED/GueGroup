@@ -83,6 +83,20 @@
     color: var(--text-dark);
 }
 
+/* Ensure all text inside the light group overview card is readable */
+.group-overview-section,
+.group-overview-section h1,
+.group-overview-section h2,
+.group-overview-section h3,
+.group-overview-section h4,
+.group-overview-section p,
+.group-overview-section a,
+.group-overview-section li,
+.group-overview-section small,
+.group-overview-section span {
+    color: var(--text-dark) !important;
+}
+
 .section-heading {
     font-size: 2.5rem;
     font-weight: 700;
