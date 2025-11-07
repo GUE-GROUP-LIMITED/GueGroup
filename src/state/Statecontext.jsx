@@ -1,6 +1,5 @@
-import React, { createContext, useContext, useEffect, useState } from "react";
-
-const context = createContext();
+import React, { useEffect, useState } from "react";
+import { context } from "./context";
 
 const Statecontext = ({ children }) => {
   const [name, setName] = useState();
@@ -22,4 +21,3 @@ const Statecontext = ({ children }) => {
 };
 
 export default Statecontext;
-export const useStateContext = () => useContext(context);

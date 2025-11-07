@@ -5,8 +5,6 @@ import '../css/about.css';
 
 // Use public/ URLs for images (Vite serves public directory at root)
 const img1 = '/img/img (1).jpg'
-const img2 = '/img/img (2).jpg'
-const img3 = '/img/img (3).jpg'
 
 const About = () => {
   useEffect(() => {
