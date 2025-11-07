@@ -21,6 +21,21 @@
     color: #ffffff !important;
 }
 
+/* Fix: some footer text was invisible until hover (likely overridden by global rules)
+   Force visible text and full opacity for key footer elements */
+.footer .company-description,
+.footer .company-stats .stat-number,
+.footer .company-stats .stat-label,
+.footer .footer-link,
+.footer .contact-item,
+.footer .legal-link,
+.footer .footer-credits p,
+.footer .footer-legal p {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
 .footer::before {
     content: '';
     position: absolute;
