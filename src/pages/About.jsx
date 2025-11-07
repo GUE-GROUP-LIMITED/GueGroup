@@ -197,9 +197,9 @@ const About = () => {
                 <i className="bi bi-briefcase-fill"></i>
               </div>
               <div className="metric-content">
-                <h3>40+</h3>
+                <h3>15+</h3>
                 <p>Combined Projects Delivered</p>
-                <small>Across all subsidiaries</small>
+                <small>Delivered by long-standing subsidiaries (since 2010)</small>
               </div>
             </div>
 
@@ -208,9 +208,9 @@ const About = () => {
                 <i className="bi bi-currency-exchange"></i>
               </div>
               <div className="metric-content">
-                <h3>₦5B+</h3>
+                <h3>—</h3>
                 <p>Real Estate Value Transacted</p>
-                <small>Through GUE Realty operations</small>
+                <small>GUE Realty launched 2025 — no transactions yet</small>
               </div>
             </div>
 
@@ -219,9 +219,9 @@ const About = () => {
                 <i className="bi bi-people-fill"></i>
               </div>
               <div className="metric-content">
-                <h3>1000+</h3>
+                <h3>50+</h3>
                 <p>Satisfied Clients</p>
-                <small>Across all portfolio companies</small>
+                <small>Majority local (Nigeria)</small>
               </div>
             </div>
 
@@ -230,9 +230,9 @@ const About = () => {
                 <i className="bi bi-geo-alt-fill"></i>
               </div>
               <div className="metric-content">
-                <h3>15+</h3>
+                <h3>1</h3>
                 <p>Countries Served</p>
-                <small>Africa and international markets</small>
+                <small>Primarily domestic operations (Nigeria)</small>
               </div>
             </div>
           </div>
