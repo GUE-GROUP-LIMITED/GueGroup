@@ -125,11 +125,11 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Card 3 - Real Estate Value */}
+          {/* Card 3 - Real Estate Value (GUE Realty is new) */}
           <div className="stat-card card-success">
             <div className="card-content">
-              <h2 className="card-number-green">₦5B+</h2>
-              <p className="card-label-green">Real Estate<br />Value<br />Transacted</p>
+              <h2 className="card-number-green">—</h2>
+              <p className="card-label-green">GUE Realty<br />(launched 2025)</p>
             </div>
           </div>
 
@@ -140,7 +140,7 @@ const Hero = () => {
             </div>
             <div className="card-content">
               <p className="card-small-label">Happy Clients</p>
-              <h2 className="card-number-dark">{totalClients > 0 ? `${totalClients}+` : '1000+'}</h2>
+              <h2 className="card-number-dark">{totalClients > 0 ? `${totalClients}+` : '50+'}</h2>
               <p className="card-sublabel">Satisfied Customers</p>
             </div>
           </div>
@@ -151,8 +151,8 @@ const Hero = () => {
               <i className="bi bi-geo-alt-fill"></i>
             </div>
             <div className="card-content">
-              <h2 className="card-number">15+</h2>
-              <p className="card-solution-text">Countries<br />Served Across<br />Africa</p>
+              <h2 className="card-number">1</h2>
+              <p className="card-solution-text">Countries<br />Served<br />(Primarily Nigeria)</p>
             </div>
           </div>
 

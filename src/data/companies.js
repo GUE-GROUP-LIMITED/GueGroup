@@ -13,9 +13,9 @@ const companies = [
       'Incident Response & Recovery'
     ],
     keyStats: [
-      { label: 'Projects Delivered', value: '20+' },
+      { label: 'Projects Delivered', value: '12+' },
       { label: 'Security Practitioners', value: 'Expert Team' },
-      { label: 'Training Programs', value: 'Comprehensive' }
+      { label: 'Happy Clients', value: '30+' }
     ],
     specialization: 'Cybersecurity & Digital Infrastructure',
     logo: '/img/logo.png',
@@ -34,9 +34,9 @@ const companies = [
       'Industrial IoT Solutions'
     ],
     keyStats: [
-      { label: 'Projects Delivered', value: '20+' },
+      { label: 'Projects Delivered', value: '8+' },
       { label: 'Certified Engineers', value: 'Cross-disciplinary' },
-      { label: 'Training Programs', value: 'Hands-on Courses' }
+      { label: 'Happy Clients', value: '20+' }
     ],
     specialization: 'Industrial Engineering & Automation',
     logo: '/img/logo.png',
@@ -56,10 +56,10 @@ const companies = [
       'Leasing & Asset Finance'
     ],
     keyStats: [
-      { label: 'Properties Sold', value: '500+' },
-      { label: 'Value Transacted', value: '₦5B+' },
-      { label: 'Happy Clients', value: '1000+' },
-      { label: 'Countries Served', value: '15+' }
+      { label: 'Properties Sold', value: '0' },
+      { label: 'Value Transacted', value: '—' },
+      { label: 'Happy Clients', value: '0' },
+      { label: 'Countries Served', value: '1' }
     ],
     specialization: 'Sustainable Infrastructure & Development Finance',
     logo: '/img/logo.png',
