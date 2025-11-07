@@ -41,10 +41,10 @@ const Footer = () => {
                 <span className="stat-number">50+</span>
                 <span className="stat-label">Projects</span>
               </div>
-              <div className="stat-item">
-                <span className="stat-number">2019</span>
-                <span className="stat-label">Founded</span>
-              </div>
+                  <div className="stat-item">
+                    <span className="stat-number">2025</span>
+                    <span className="stat-label">Group Founded</span>
+                  </div>
             </div>
           </div>
 
@@ -152,8 +152,9 @@ const Footer = () => {
               </div>
               <div className="contact-item">
                 <i className="bi bi-geo-alt-fill"></i>
-                <span>Lagos, Nigeria</span>
+                <span>HVCH+482, Wannune 981107, Benue, Nigeria<br/>6FVCHVCH+7J</span>
               </div>
+              <small className="stat-caption">Subsidiaries established earlier</small>
             </div>
 
             {/* Social Media Links */}

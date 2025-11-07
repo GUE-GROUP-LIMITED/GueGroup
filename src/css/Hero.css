@@ -426,6 +426,23 @@
   color: white;
 }
 
+/* Ensure labels and numbers on the primary (blue) stat card are highly readable. */
+.card-primary .card-content .card-number,
+.card-primary .card-content .card-number-dark,
+.card-primary .card-content .card-number-green {
+  color: #ffffff;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.25);
+}
+
+.card-primary .card-content .card-label,
+.card-primary .card-content .card-label-green,
+.card-primary .card-content .card-small-label,
+.card-primary .card-content .card-solution-text {
+  color: rgba(255,255,255,0.95);
+  text-shadow: 0 1px 0 rgba(0,0,0,0.18);
+  line-height: 1.1;
+}
+
 .card-success {
   background: linear-gradient(135deg, #28a745, #1e7e34);
   color: white;

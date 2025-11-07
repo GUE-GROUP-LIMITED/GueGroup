@@ -564,6 +564,31 @@
     color: var(--text-dark) !important;
 }
 
+/* Extra specificity to override broader rules (e.g. global .about-section p) that
+   may force light text. This targets the about page's performance section so
+   its stat numbers, card numbers and headings are always dark on the white
+   background. Using the `.about-section` prefix increases specificity above
+   generic selectors in other files. */
+.about-section .performance-metrics-section,
+.about-section .performance-metrics-section h1,
+.about-section .performance-metrics-section h2,
+.about-section .performance-metrics-section h3,
+.about-section .performance-metrics-section h4,
+.about-section .performance-metrics-section p,
+.about-section .performance-metrics-section a,
+.about-section .performance-metrics-section li,
+.about-section .performance-metrics-section small,
+.about-section .performance-metrics-section span,
+.about-section .performance-metrics-section .stat-value,
+.about-section .performance-metrics-section .stat-number,
+.about-section .performance-metrics-section .stat-label,
+.about-section .performance-metrics-section .stat-item,
+.about-section .performance-metrics-section .card-number,
+.about-section .performance-metrics-section .card-number-dark,
+.about-section .performance-metrics-section .card-number-green {
+    color: var(--text-dark) !important;
+}
+
 /* ESG Commitment */
 .esg-commitment-section {
     background: rgba(255, 255, 255, 0.05);

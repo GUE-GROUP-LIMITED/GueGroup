@@ -94,7 +94,7 @@ const Home = () => {
                     </div>
                     <div className="detail-content">
                       <label>Office</label>
-                      <p>Lagos, Nigeria</p>
+                      <p>HVCH+482, Wannune 981107, Benue, Nigeria<br/>6FVCHVCH+7J</p>
                     </div>
                   </div>
                 </div>
