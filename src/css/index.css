@@ -859,6 +859,22 @@ footer {
     position: relative;
 }
 
+/* Policy card placed on top of hero background for legal pages */
+.policy-card {
+    background: rgba(255,255,255,0.98);
+    padding: 48px 36px;
+    border-radius: 12px;
+    max-width: 1100px;
+    margin: 60px auto;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+    color: var(--text-primary);
+}
+
+.policy-card h1 {
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
 footer::before {
     content: '';
     position: absolute;
