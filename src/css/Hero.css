@@ -1,9 +1,9 @@
 :root {
-  --dark-teal: #0d2f32;
-  --light-green: #d4f5d4;
-  --bg-light: #f8f9fa;
-  --text-dark: #1a1a1a;
-  --text-gray: #666;
+  --dark-teal: #1e3a8a;
+  --light-green: #e6f9ee;
+  --bg-light: #f8fafc;
+  --text-dark: #1f2937;
+  --text-gray: #6b7280;
   --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
@@ -255,7 +255,7 @@
 /* Stats Cards */
 .hero-stats-cards {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 20px;
   max-width: 1400px;
   margin: 0 auto;
@@ -274,6 +274,11 @@
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   box-shadow: var(--card-shadow);
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
 }
 
 .stat-card:hover {
@@ -296,8 +301,8 @@
 /* Card 2 - Dark Card */
 .card-dark {
   grid-column: span 1;
-  background: var(--dark-teal);
-  padding: 40px 30px;
+  background: linear-gradient(135deg, #1e3a8a, #1e40af);
+  padding: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -323,22 +328,24 @@
 .card-light {
   grid-column: span 1;
   background: white;
-  padding: 30px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  align-items: center;
+  gap: 12px;
 }
 
 .card-icon {
   width: 40px;
   height: 40px;
-  background: var(--light-green);
+  background: #e6f9ee;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 20px;
-  color: var(--dark-teal);
+  color: #065f46;
+  margin-bottom: 8px;
 }
 
 .card-small-label {
@@ -366,8 +373,8 @@
 /* Card 4 - Green Card */
 .card-green {
   grid-column: span 1;
-  background: var(--light-green);
-  padding: 40px 30px;
+  background: linear-gradient(135deg, #10b981, #0f766e);
+  padding: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -378,15 +385,15 @@
   font-family: 'Manrope', sans-serif;
   font-size: 3rem;
   font-weight: 700;
-  color: var(--dark-teal);
+  color: #ffffff;
   margin-bottom: 10px;
 }
 
 .card-label-green {
   font-family: 'Poppins', sans-serif;
   font-size: 0.95rem;
-  color: var(--dark-teal);
-  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.4;
 }
 
 /* Card 5 - Dark Solution Card */
@@ -410,6 +417,7 @@
   justify-content: center;
   font-size: 20px;
   color: white;
+  margin-bottom: 8px;
 }
 
 .card-solution-text {
@@ -422,7 +430,7 @@
 
 /* New Card Styles */
 .card-primary {
-  background: linear-gradient(135deg, #0066cc, #004499);
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
   color: white;
 }
 
@@ -444,17 +452,17 @@
 }
 
 .card-success {
-  background: linear-gradient(135deg, #28a745, #1e7e34);
+  background: linear-gradient(135deg, #10b981, #0f766e);
   color: white;
 }
 
 .card-info {
-  background: linear-gradient(135deg, #17a2b8, #138496);
+  background: linear-gradient(135deg, #06b6d4, #0e7490);
   color: white;
 }
 
 .card-gradient {
-  background: linear-gradient(135deg, var(--dark-teal), #0d3d3d);
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
   color: white;
 }
 
