@@ -107,7 +107,7 @@
 
 .subscribe-btn:hover {
     background: #3b82f6;
-    color: #fff;
+    color: #fff !important;
 }
 
 /* Links Grid */
