@@ -124,8 +124,7 @@ a:hover {
 
 .footer .copyright {
   padding-top: 25px;
-  border-top: 1px solid
-    color-mix(in srgb, var(--default-color), transparent 90%);
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
 }
 
 .footer .credits {
@@ -448,7 +447,7 @@ a:hover {
 }
 
 @media (max-width: 780px) {
-  .custom-navbar > .container {
+  .custom-navbar>.container {
     padding-right: 0;
     padding-left: 0;
   }
@@ -796,7 +795,7 @@ path {
 
 .acbg:hover,
 .nav-links a:hover {
-  background-color: #3d8f1c !important;
+  background-color: #1a9a9a !important;
   color: #efefef !important;
   box-shadow: 0 20px 2rem rgba(0, 0, 0, 0.175) !important;
 }
@@ -893,8 +892,9 @@ path {
   background-size: cover;
   background-color: #80948973;
 }
+
 div a {
-  color: #3d8f1c;
+  color: #1a9a9a;
 }
 
 .small {

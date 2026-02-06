@@ -73,7 +73,7 @@ const Navbar = () => {
       <div className="nav-container">
         <Link to="/" className="brand" onClick={closeMenu}>
           <img src="/img/logo.png" alt="GUE Group Logo" />
-          <span>THE GUE GROUP</span>
+          <span>GUE Group</span>
         </Link>
 
         {/* Hamburger Menu Button */}
@@ -98,6 +98,28 @@ const Navbar = () => {
             <span className="nav-text">Home</span>
           </Link>
 
+          <Link
+            to="/subsidiaries"
+            className={`nav-item has-dropdown ${isActiveNavItem('/subsidiaries') ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Services</span>
+            <svg className="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </Link>
+
+          <Link
+            to="/subsidiaries"
+            className="nav-item has-dropdown"
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Categories</span>
+            <svg className="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </Link>
+
           {location.pathname === '/' ? (
             <a
               href="#about"
@@ -115,30 +137,25 @@ const Navbar = () => {
               <span className="nav-text">About Us</span>
             </Link>
           )}
+        </div>
 
-          <Link
-            to="/subsidiaries"
-            className={`nav-item ${isActiveNavItem('/subsidiaries') ? 'active' : ''}`}
-            onClick={closeMenu}
-          >
-            <span className="nav-text">Subsidiaries</span>
-          </Link>
-
+        {/* Contact Button */}
+        <div className="nav-cta">
           {location.pathname === '/' ? (
             <a
               href="#contact"
-              className={`nav-item ${isActiveNavItem('/', 'contact') ? 'active' : ''}`}
+              className="btn-contact"
               onClick={(e) => handleNavClick(e, 'contact')}
             >
-              <span className="nav-text">Contact</span>
+              Contact Us
             </a>
           ) : (
             <Link
               to="/#contact"
-              className="nav-item"
+              className="btn-contact"
               onClick={closeMenu}
             >
-              <span className="nav-text">Contact</span>
+              Contact Us
             </Link>
           )}
         </div>
