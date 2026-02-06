@@ -36,19 +36,25 @@ const About = () => {
       image: "/Team/Philip-Dzer.png",
       bio: "Strategic leader guiding the group's vision and driving sustainable growth across all subsidiaries."
     },
-   
+
     {
       name: "Anongo Mkende",
       role: "General/Operations Manager",
       image: "/Team/Anongo-Mkende.jpeg",
       bio: "Experienced operations leader driving efficiency and excellence across all subsidiaries."
     },
-    
+
     {
       name: "Priscilla Msuega",
       role: "Human Resources",
       image: "/Team/Priscilla-Msuega.jpeg",
       bio: "Dedicated HR professional fostering talent development and organizational culture."
+    },
+    {
+      name: "Ernest Msugh Chia",
+      role: "Full Stack Developer",
+      image: "/Team/Ernest Msugh Chia.png",
+      bio: "Skilled developer building robust applications and digital solutions across the stack."
     }
   ];
 
