@@ -1,11 +1,15 @@
-/* Modern Navbar Styles */
+/* Modern Navbar Styles - Light Theme */
 :root {
-    --nav-bg: rgba(10, 10, 10, 0.95);
-    --nav-text: #ffffff;
-    --nav-text-muted: #d1d5db;
-    --nav-hover: #3b82f6;
-    --nav-border: rgba(255, 255, 255, 0.1);
-    --nav-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    --nav-bg: #ffffff;
+    --nav-bg-scrolled: rgba(255, 255, 255, 0.98);
+    --nav-text: #1a1a2e;
+    --nav-text-muted: #6b7280;
+    --nav-hover: #1a9a9a;
+    --nav-border: #e5e7eb;
+    --nav-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    --nav-shadow-scrolled: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --teal-primary: #1a9a9a;
+    --teal-dark: #158585;
     --transition-smooth: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
@@ -13,8 +17,6 @@
 nav {
     font-family: "Inter", "Segoe UI", "Roboto", sans-serif;
     background: var(--nav-bg);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--nav-border);
     position: sticky;
     top: 0;
@@ -23,19 +25,20 @@ nav {
     transition: var(--transition-smooth);
 }
 
-/* Glassmorphism effect on scroll */
+/* Shadow effect on scroll */
 nav.scrolled {
-    background: rgba(10, 10, 10, 0.98);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: var(--nav-bg-scrolled);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: var(--nav-shadow-scrolled);
 }
 
 .nav-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 2rem;
-    max-width: 1200px;
+    padding: 0.875rem 2.5rem;
+    max-width: 1280px;
     margin: 0 auto;
     position: relative;
 }
@@ -44,94 +47,133 @@ nav.scrolled {
 .brand {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     z-index: 1001;
-    font-weight: 700;
+    font-weight: 600;
     font-size: 1.125rem;
     color: var(--nav-text);
     text-decoration: none;
     transition: var(--transition-smooth);
-    letter-spacing: -0.025em;
+    letter-spacing: -0.02em;
 }
 
 .brand:hover {
-    transform: translateY(-1px);
+    opacity: 0.85;
 }
 
 .brand img {
-    width: 48px;
-    height: 48px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     transition: var(--transition-smooth);
 }
 
-.brand:hover img {
-    transform: scale(1.05);
-}
-
-/* Navigation Links */
+/* Navigation Links - Center */
 .nav-links {
     display: flex;
-    gap: 2rem;
+    gap: 2.5rem;
     list-style: none;
     align-items: center;
     margin: 0;
     padding: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .nav-item {
     position: relative;
-    color: var(--nav-text-muted);
+    color: var(--nav-text);
     text-decoration: none;
     font-weight: 500;
     font-size: 0.95rem;
-    padding: 8px 16px;
-    border-radius: 8px;
+    padding: 8px 4px;
     transition: var(--transition-smooth);
     display: flex;
     align-items: center;
+    gap: 6px;
 }
 
-/* Active state indicator */
+/* Dropdown arrow */
+.dropdown-arrow {
+    transition: transform 0.2s ease;
+}
+
+.nav-item.has-dropdown:hover .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+/* Active state */
 .nav-item.active {
     color: var(--nav-text);
-    background: rgba(255, 255, 255, 0.1);
+    font-weight: 600;
 }
 
 /* Hover effect */
 .nav-item:hover {
-    color: var(--nav-text);
-    background: rgba(255, 255, 255, 0.1);
-    transform: translateY(-1px);
+    color: var(--nav-hover);
 }
 
 /* Subtle underline effect */
 .nav-item::after {
     content: '';
     position: absolute;
-    bottom: -2px;
-    left: 50%;
+    bottom: 0;
+    left: 0;
     width: 0;
     height: 2px;
     background: var(--nav-hover);
-    transform: translateX(-50%);
     transition: width 0.3s ease;
     border-radius: 1px;
 }
 
-.nav-item:hover::after {
-    width: 60%;
+.nav-item:hover::after,
+.nav-item.active::after {
+    width: 100%;
+}
+
+.nav-item.has-dropdown::after {
+    display: none;
 }
 
 .nav-text {
     transition: var(--transition-smooth);
 }
 
+/* Contact Button CTA */
+.nav-cta {
+    display: flex;
+    align-items: center;
+}
+
+.btn-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--teal-primary);
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-contact:hover {
+    background: var(--teal-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(26, 154, 154, 0.3);
+}
+
 /* Mobile Menu Toggle Button */
 .mobile-menu-toggle {
     display: none;
     flex-direction: column;
-    gap: 4px;
+    gap: 5px;
     background: transparent;
     border: none;
     cursor: pointer;
@@ -142,11 +184,11 @@ nav.scrolled {
 }
 
 .mobile-menu-toggle:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.05);
 }
 
 .mobile-menu-toggle span {
-    width: 24px;
+    width: 22px;
     height: 2px;
     background-color: var(--nav-text);
     transition: var(--transition-smooth);
@@ -165,7 +207,7 @@ nav.scrolled {
 }
 
 .mobile-menu-toggle.active span:nth-child(3) {
-    transform: rotate(-45deg) translate(7px, -6px);
+    transform: rotate(-45deg) translate(5px, -5px);
 }
 
 /* Menu Overlay */
@@ -175,7 +217,7 @@ nav.scrolled {
     left: 0;
     width: 100%;
     height: 100vh;
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(0, 0, 0, 0.4);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     z-index: 999;
@@ -189,34 +231,28 @@ nav.scrolled {
     visibility: visible;
 }
 
-/* Tablet Styles */
-@media screen and (max-width: 1024px) {
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Large Screens */
+@media screen and (max-width: 1100px) {
+    .nav-container {
+        padding: 0.875rem 2rem;
+    }
+
+    .nav-links {
+        gap: 2rem;
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 900px) {
     .nav-container {
         padding: 1rem 1.5rem;
     }
 
-    .nav-links {
-        gap: 1.5rem;
-    }
-
-    .brand {
-        font-size: 1rem;
-    }
-
-    .brand img {
-        width: 44px;
-        height: 44px;
-    }
-}
-
-/* Mobile Styles */
-@media screen and (max-width: 768px) {
-    .nav-container {
-        padding: 1rem;
-    }
-
     .mobile-menu-toggle {
         display: flex;
+        order: 3;
     }
 
     .nav-links {
@@ -225,10 +261,8 @@ nav.scrolled {
         right: -100%;
         height: 100vh;
         width: 320px;
-        max-width: 90vw;
-        background: rgba(10, 10, 10, 0.98);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
+        max-width: 85vw;
+        background: #ffffff;
         border-left: 1px solid var(--nav-border);
         flex-direction: column;
         justify-content: flex-start;
@@ -237,6 +271,8 @@ nav.scrolled {
         transition: right 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
         z-index: 1000;
         overflow-y: auto;
+        left: auto;
+        transform: none;
     }
 
     .nav-links.active {
@@ -247,7 +283,7 @@ nav.scrolled {
         width: 100%;
         padding: 1rem 1.5rem;
         border-radius: 12px;
-        font-size: 1.1rem;
+        font-size: 1.05rem;
         margin-bottom: 4px;
         justify-content: flex-start;
     }
@@ -257,47 +293,79 @@ nav.scrolled {
     }
 
     .nav-item:hover {
-        background: rgba(255, 255, 255, 0.15);
-        transform: translateX(4px);
+        background: rgba(26, 154, 154, 0.08);
+    }
+
+    .nav-cta {
+        order: 2;
+        margin-right: 1rem;
+    }
+
+    .btn-contact {
+        padding: 8px 20px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 768px) {
+    .nav-container {
+        padding: 0.875rem 1rem;
     }
 
     .brand {
-        font-size: 0.9rem;
+        font-size: 1rem;
+        gap: 8px;
     }
 
     .brand img {
-        width: 40px;
-        height: 40px;
+        width: 28px;
+        height: 28px;
     }
 
-    /* Hide brand text on very small screens */
-    .brand span {
+    .nav-links {
+        width: 100vw;
+        max-width: 100vw;
+        padding: 90px 1.5rem 2rem;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    /* Add contact as nav item on mobile */
+    .nav-links::after {
+        content: '';
         display: block;
+        width: 100%;
+        height: 1px;
+        background: var(--nav-border);
+        margin: 1rem 0;
     }
 }
 
 /* Small Mobile Styles */
 @media screen and (max-width: 480px) {
     .nav-container {
-        padding: 0.75rem 1rem;
+        padding: 0.75rem;
     }
 
     .brand img {
-        width: 36px;
-        height: 36px;
+        width: 26px;
+        height: 26px;
     }
 
     .brand span {
-        display: none;
-    }
-
-    .nav-links {
-        width: 100vw;
-        padding: 80px 1.5rem 2rem;
+        font-size: 0.95rem;
     }
 
     .mobile-menu-toggle span {
         width: 20px;
+    }
+
+    .nav-item {
+        padding: 0.875rem 1.25rem;
+        font-size: 1rem;
     }
 }
 
@@ -312,7 +380,8 @@ nav.scrolled {
 /* Focus states for accessibility */
 .nav-item:focus,
 .mobile-menu-toggle:focus,
-.brand:focus {
+.brand:focus,
+.btn-contact:focus {
     outline: 2px solid var(--nav-hover);
     outline-offset: 2px;
     border-radius: 4px;
