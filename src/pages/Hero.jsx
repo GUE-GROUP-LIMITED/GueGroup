@@ -27,15 +27,10 @@ const Hero = () => {
           {/* CTA Buttons */}
           <div className="hero-buttons">
             <Link to="/subsidiaries" className="btn-quote">
-              Get a Quote
+              Subsidiaries
             </Link>
-            <a href="#about" className="btn-video">
-              <span className="play-icon">
-                <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 7L0 14V0L12 7Z" fill="currentColor" />
-                </svg>
-              </span>
-              Watch Video
+            <a href="#contact" className="btn-video">
+              Contact Us
             </a>
           </div>
         </div>

@@ -1,0 +1,246 @@
+/* Policy Pages - Modern Clean Design */
+:root {
+    --teal-primary: #1a9a9a;
+    --teal-light: #e6f7f7;
+    --text-dark: #1a1a2e;
+    --text-gray: #64748b;
+    --text-light: #94a3b8;
+    --bg-white: #ffffff;
+    --bg-soft: #f8fafc;
+    --bg-dark: #0f172a;
+    --border-light: #e2e8f0;
+}
+
+/* Page Base */
+.policy-page {
+    min-height: 100vh;
+    background: var(--bg-white);
+}
+
+/* Hero Section */
+.policy-hero {
+    background: linear-gradient(135deg, var(--bg-dark) 0%, #1e293b 100%);
+    padding: 160px 40px 80px;
+    position: relative;
+}
+
+.policy-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 70% 30%, rgba(26, 154, 154, 0.15), transparent 50%);
+}
+
+.policy-hero-container {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.policy-badge {
+    display: inline-block;
+    background: var(--teal-light);
+    color: var(--teal-primary);
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.policy-hero h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+    font-weight: 700;
+    color: white;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+}
+
+.policy-hero p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Content Section */
+.policy-content {
+    padding: 60px 40px 100px;
+    background: var(--bg-white);
+}
+
+.policy-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Content Card */
+.policy-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 48px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    margin-top: -60px;
+    position: relative;
+    z-index: 10;
+}
+
+.policy-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.policy-meta svg {
+    color: var(--teal-primary);
+}
+
+.policy-meta span {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+/* Typography */
+.policy-card h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 40px 0 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.policy-card h2:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+.policy-card p {
+    font-size: 1rem;
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.policy-card ul,
+.policy-card ol {
+    margin: 16px 0;
+    padding-left: 24px;
+}
+
+.policy-card li {
+    font-size: 1rem;
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.policy-card a {
+    color: var(--teal-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.policy-card a:hover {
+    color: var(--text-dark);
+    text-decoration: underline;
+}
+
+.policy-card address {
+    font-style: normal;
+    font-size: 1rem;
+    color: var(--text-gray);
+    line-height: 1.8;
+    background: var(--bg-soft);
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--teal-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    margin-top: 40px;
+    padding: 12px 20px;
+    background: var(--teal-light);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    background: var(--teal-primary);
+    color: white;
+}
+
+.back-link svg {
+    transition: transform 0.3s ease;
+}
+
+.back-link:hover svg {
+    transform: translateX(-4px);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media screen and (max-width: 768px) {
+    .policy-hero {
+        padding: 140px 20px 60px;
+    }
+
+    .policy-content {
+        padding: 60px 20px 80px;
+    }
+
+    .policy-card {
+        padding: 32px 24px;
+        margin-top: -40px;
+    }
+
+    .policy-hero h1 {
+        font-size: 2rem;
+    }
+
+    .policy-card h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .policy-hero {
+        padding: 130px 16px 50px;
+    }
+
+    .policy-content {
+        padding: 50px 16px 60px;
+    }
+
+    .policy-card {
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+
+    .policy-badge {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+    }
+
+    .policy-hero h1 {
+        font-size: 1.75rem;
+    }
+}
