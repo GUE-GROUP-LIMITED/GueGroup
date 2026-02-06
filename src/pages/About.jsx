@@ -31,22 +31,24 @@ const About = () => {
   // Team members data
   const teamMembers = [
     {
-      name: "Godwin Terna",
-      role: "Chief Executive Officer",
-      image: "/img/img (4).jpg",
-      bio: "Visionary leader with 10+ years experience in technology and business development."
+      name: "Philip Dzer",
+      role: "Group Managing Director",
+      image: "/Team/Philip-Dzer.png",
+      bio: "Strategic leader guiding the group's vision and driving sustainable growth across all subsidiaries."
     },
+   
     {
-      name: "Emmanuel Ugwu",
-      role: "Chief Technology Officer",
-      image: "/img/img (5).jpg",
-      bio: "Expert in cybersecurity and digital transformation strategies."
+      name: "Anongo Mkende",
+      role: "General/Operations Manager",
+      image: "/Team/Anongo-Mkende.jpeg",
+      bio: "Experienced operations leader driving efficiency and excellence across all subsidiaries."
     },
+    
     {
-      name: "Chioma Okafor",
-      role: "Chief Operations Officer",
-      image: "/img/img (1).jpg",
-      bio: "Operations specialist focused on scaling sustainable business solutions."
+      name: "Priscilla Msuega",
+      role: "Human Resources",
+      image: "/Team/Priscilla-Msuega.jpeg",
+      bio: "Dedicated HR professional fostering talent development and organizational culture."
     }
   ];
 
