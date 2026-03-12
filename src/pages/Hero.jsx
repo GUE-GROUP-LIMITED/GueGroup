@@ -15,23 +15,23 @@ const Hero = () => {
         {/* Left Content */}
         <div className={`hero-content ${isVisible ? 'fade-in' : ''}`}>
           <h1 className="hero-headline">
-            Helping businesses grow through smart <span className="italic">strategy.</span>
+            Engineering Africa's digital and <span className="italic">industrial future.</span>
           </h1>
 
           <p className="hero-description">
-            Driven by purpose and powered by creativity, we help brands
-            connect with their audience through meaningful storytelling and
-            design that inspires action.
+            GUE Group is a technology, engineering, and infrastructure group
+            building scalable solutions for Africa and global markets through
+            digital systems, industrial engineering, and strategic infrastructure.
           </p>
 
           {/* CTA Buttons */}
           <div className="hero-buttons">
-            <Link to="/subsidiaries" className="btn-quote">
-              Subsidiaries
+            <Link to="/businesses" className="btn-quote">
+              Businesses
             </Link>
-            <a href="#contact" className="btn-video">
+            <Link to="/contact" className="btn-video">
               Contact Us
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -40,19 +40,16 @@ const Hero = () => {
           {/* Top Image with Badge */}
           <div className="image-card image-top">
             <img
-              src="/img/img (1).jpg"
-              alt="Team collaboration meeting"
+              src="https://images.pexels.com/photos/8487399/pexels-photo-8487399.jpeg?auto=compress&cs=tinysrgb&w=1600"
+              alt="African women engineers in safety gear at a project site"
             />
-            <div className="badge-9k">
-              <span className="badge-number">9k</span>
-            </div>
           </div>
 
           {/* Bottom Rotated Image */}
           <div className="image-card image-bottom">
             <img
-              src="/img/img (2).jpg"
-              alt="Strategic planning with business elements"
+              src="https://images.pexels.com/photos/9162010/pexels-photo-9162010.jpeg?auto=compress&cs=tinysrgb&w=1600"
+              alt="Construction professional at an African infrastructure site"
             />
             {/* Arrow Button */}
             <div className="arrow-button">

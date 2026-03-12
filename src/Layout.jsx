@@ -3,7 +3,12 @@ import Statecontext from "./state/Statecontext";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppBody from "./components/layout/AppBody";
 import Home from "./pages/Home";
-import Subsidiaries from "./pages/Subsidiaries";
+import About from "./pages/About";
+import Businesses from "./pages/Subsidiaries";
+import Sustainability from "./pages/Sustainability";
+import InvestorRelations from "./pages/InvestorRelations";
+import Careers from "./pages/Careers";
+import Contact from "./pages/Contact";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import CookiePolicy from "./pages/CookiePolicy";
@@ -18,7 +23,17 @@ const UILayout = () => {
         <Route path="/" element={<AppBody />}>
           <Route index element={<Home />} />
         </Route>
-        <Route path="subsidiaries" element={<Subsidiaries />} />
+        <Route path="about" element={<About />} />
+        <Route path="businesses" element={<Businesses />} />
+        <Route path="subsidiaries" element={<Businesses />} />
+        <Route path="platforms" element={<Businesses />} />
+        <Route path="capabilities" element={<Businesses />} />
+        <Route path="projects" element={<Businesses />} />
+        <Route path="sustainability" element={<Sustainability />} />
+        <Route path="insights" element={<Sustainability />} />
+        <Route path="investor-relations" element={<InvestorRelations />} />
+        <Route path="careers" element={<Careers />} />
+        <Route path="contact" element={<Contact />} />
         <Route path="privacy-policy" element={<PrivacyPolicy />} />
         <Route path="terms-of-service" element={<TermsOfService />} />
         <Route path="cookie-policy" element={<CookiePolicy />} />

@@ -26,25 +26,21 @@ const Footer = () => {
             <span>GUE<span className="logo-accent">GROUP</span></span>
           </Link>
           <div className="footer-tagline">
-            <span>The Future of Business</span>
-            <span>Excellence Starts Here</span>
+            <span>Engineering Africa's Digital and Industrial Future</span>
+            <span>Technology, Engineering and Infrastructure at Scale</span>
           </div>
         </div>
 
         {/* Main Content */}
         <div className="footer-content">
 
-          {/* Left - Stay Connected */}
+          {/* Left - Headquarters */}
           <div className="footer-subscribe">
-            <h4>Stay Connected</h4>
-            <p>Join our community to receive the latest updates on projects and business insights across our subsidiaries.</p>
-            {location.pathname === '/' ? (
-              <a href="#contact" className="subscribe-btn" onClick={(e) => handleSectionClick(e, 'contact')}>
-                Get in Touch
-              </a>
-            ) : (
-              <Link to="/#contact" className="subscribe-btn">Get in Touch</Link>
-            )}
+            <h4>GUE Group Headquarters</h4>
+            <p>HVCH+482, Wannune 981107<br />Benue, Nigeria</p>
+            <a href="tel:+2347046952003" className="hq-link">+234 704 695 2003</a>
+            <a href="mailto:info@guegroup.com" className="hq-link">info@guegroup.com</a>
+            <Link to="/contact" className="subscribe-btn">Contact Page</Link>
           </div>
 
           {/* Right - Link Columns */}
@@ -59,29 +55,28 @@ const Footer = () => {
               ) : (
                 <Link to="/#about">About</Link>
               )}
-              <Link to="/subsidiaries">Subsidiaries</Link>
-              {location.pathname === '/' ? (
-                <a href="#contact" onClick={(e) => handleSectionClick(e, 'contact')}>Contact</a>
-              ) : (
-                <Link to="/#contact">Contact</Link>
-              )}
+              <Link to="/businesses">Businesses</Link>
+              <Link to="/sustainability">Sustainability</Link>
+              <Link to="/investor-relations">Investor Relations</Link>
+              <Link to="/contact">Contact</Link>
             </div>
 
             {/* Support */}
             <div className="link-column">
               <h5>Support</h5>
-              <a href="mailto:info@gueplc.com">FAQ</a>
-              <a href="mailto:support@gueplc.com">Customer Support</a>
+              <a href="mailto:info@guegroup.com">FAQ</a>
+              <a href="mailto:support@guegroup.com">Customer Support</a>
               <a href="tel:+2347046952003">Hotline</a>
-              <a href="mailto:info@gueplc.com">Inquiries</a>
+              <a href="mailto:info@guegroup.com">Inquiries</a>
             </div>
 
-            {/* Service/Subsidiaries */}
+            {/* Businesses */}
             <div className="link-column">
-              <h5>Subsidiaries</h5>
+              <h5>Businesses</h5>
               <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">GUE Cyber</a>
-              <a href="https://eng.gueplc.com" target="_blank" rel="noopener noreferrer">GUE Engineering</a>
-              <a href="https://realty.gueplc.com" target="_blank" rel="noopener noreferrer">GUE Realty</a>
+              <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering</a>
+              <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty</a>
+              <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">GUE Industries</a>
             </div>
 
           </div>
@@ -109,7 +104,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="bottom-copyright">
-            <span>©2026 GUE Group PLC. All rights reserved.</span>
+            <span>©2026 GUE Group Limited. All rights reserved.</span>
           </div>
         </div>
 

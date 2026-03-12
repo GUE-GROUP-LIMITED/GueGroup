@@ -69,7 +69,7 @@ const CookiePolicy = () => {
             <h2>Contact</h2>
             <p>
               If you have questions about our use of cookies or privacy practices, please contact us
-              at <a href="mailto:info@gueplc.com">info@gueplc.com</a>.
+              at <a href="mailto:info@guegroup.com">info@guegroup.com</a>.
             </p>
 
             <Link to="/" className="back-link">

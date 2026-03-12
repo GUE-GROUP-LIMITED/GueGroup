@@ -1,11 +1,104 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import companies from '../data/companies';
 import '../css/subsidiaries.css';
+import '../css/platforms.css';
 
-const Subsidiaries = () => {
+const sectors = [
+  {
+    id: 'digital',
+    heading: 'Cybersecurity & Digital Systems',
+    summary: 'Building secure, intelligent digital infrastructure for enterprise organisations.',
+    services: [
+      'Artificial Intelligence Systems',
+      'Cybersecurity Solutions',
+      'DevOps and Cloud Engineering',
+      'Enterprise IT Consulting',
+      'Technical Training and Capacity Development'
+    ]
+  },
+  {
+    id: 'engineering',
+    heading: 'Engineering & Mobility',
+    summary: 'Industrial engineering, vehicle refurbishment and technical services for mobility and production.',
+    services: [
+      'Automotive Engineering',
+      'Vehicle Refurbishment and Upgrading',
+      'Industrial Engineering Services',
+      'Equipment and Technical Procurement',
+      'Mobility and Transport Solutions'
+    ]
+  },
+  {
+    id: 'realty',
+    heading: 'Real Estate & Infrastructure',
+    summary: 'Development and management of industrial real estate, logistics hubs and strategic assets.',
+    services: [
+      'Industrial Real Estate Development',
+      'Property Investment and Asset Management',
+      'Logistics and Commercial Infrastructure',
+      'Strategic Land Development for Industry'
+    ]
+  },
+  {
+    id: 'manufacturing',
+    heading: 'Industrial Manufacturing',
+    summary: 'Manufacturing operations, process engineering and plant support for industrial value chains.',
+    services: [
+      'Industrial Manufacturing Operations',
+      'Process Engineering and Optimization',
+      'Plant Setup and Technical Support',
+      'Industrial Supply and Distribution'
+    ]
+  }
+];
+
+const capabilities = [
+  {
+    title: 'Artificial Intelligence Systems',
+    description: 'Advanced AI and machine learning solutions for enterprise automation and decision support.'
+  },
+  {
+    title: 'Enterprise Technology Infrastructure',
+    description: 'Secure, scalable cloud and infrastructure solutions for digital transformation.'
+  },
+  {
+    title: 'Automotive Engineering',
+    description: 'Vehicle design, refurbishment, and engineering solutions for mobility.'
+  },
+  {
+    title: 'Industrial Manufacturing',
+    description: 'Production systems, equipment fabrication, and manufacturing support.'
+  },
+  {
+    title: 'Engineering Procurement',
+    description: 'Technical procurement services and equipment supply for industrial operations.'
+  },
+  {
+    title: 'Infrastructure Development',
+    description: 'Industrial real estate, parks, and logistics infrastructure solutions.'
+  }
+];
+
+const Businesses = () => {
+  const [heroIndex, setHeroIndex] = useState(0);
+  const heroImages = [
+    'https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/3862627/pexels-photo-3862627.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/2833037/pexels-photo-2833037.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600'
+  ];
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setHeroIndex((prev) => (prev + 1) % heroImages.length);
+    }, 5000);
+
+    return () => clearInterval(timer);
+  }, [heroImages.length]);
+
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,
@@ -33,135 +126,253 @@ const Subsidiaries = () => {
 
       {/* Hero Section */}
       <section className="subs-hero">
+        <div className="subs-hero-slides" aria-hidden="true">
+          {heroImages.map((image, index) => (
+            <div
+              key={image}
+              className={`subs-hero-slide ${index === heroIndex ? 'active' : ''}`}
+              style={{ backgroundImage: `url(${image})` }}
+            />
+          ))}
+        </div>
+        <div className="subs-hero-overlay"></div>
         <div className="subs-hero-container">
           <div className="subs-hero-content animate-on-scroll">
-            <span className="subs-badge">Our Portfolio</span>
-            <h1>Our <span className="highlight">Subsidiaries</span></h1>
+            <span className="subs-badge">What We Do</span>
+            <h1>Our <span className="highlight">Businesses</span></h1>
             <p className="subs-hero-desc">
-              GUE Group operates through specialized subsidiaries, each focused on delivering excellence
-              in their respective sectors - from cybersecurity and engineering to sustainable real estate development.
+              GUE Group is a technology, engineering, and infrastructure holding company with
+              focused operating businesses across digital systems, engineering and mobility,
+              real estate, and industrial manufacturing.
             </p>
-            <div className="hero-stats">
-              <div className="hero-stat">
-                <span className="stat-val">3</span>
-                <span className="stat-lbl">Companies</span>
-              </div>
-              <div className="hero-stat">
-                <span className="stat-val">50+</span>
-                <span className="stat-lbl">Projects</span>
-              </div>
-              <div className="hero-stat">
-                <span className="stat-val">15+</span>
-                <span className="stat-lbl">Years Exp.</span>
-              </div>
+            <div className="subs-hero-dots" aria-label="Hero image controls">
+              {heroImages.map((_, index) => (
+                <button
+                  key={index}
+                  type="button"
+                  className={`subs-dot ${index === heroIndex ? 'active' : ''}`}
+                  onClick={() => setHeroIndex(index)}
+                  aria-label={`Show hero image ${index + 1}`}
+                />
+              ))}
             </div>
           </div>
         </div>
       </section>
 
-      {/* Subsidiaries Content */}
       <section className="subs-content">
         <div className="subs-container">
 
-          {/* Cards Grid */}
-          <div className="subs-grid">
+          <div className="sectors-intro animate-on-scroll">
+            <p>
+              Through our operating businesses, GUE Group delivers integrated solutions
+              across four core sectors — combining digital capability, engineering execution,
+              infrastructure development, and industrial production.
+            </p>
+          </div>
+
+          <div className="sectors-grid">
             {companies.map((company, index) => (
-              <div key={company.slug} className="sub-card animate-on-scroll" style={{ animationDelay: `${index * 0.15}s` }}>
-
-                {/* Card Header */}
-                <div className="sub-card-header">
-                  <div className="sub-identity">
-                    <div className={`sub-icon ${company.slug}`}>
-                      {company.slug === 'gue-cyber' && (
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-                          <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" strokeWidth="2" />
-                          <path d="M9 12L11 14L15 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      )}
-                      {company.slug === 'gue-engineering' && (
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-                          <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="2" />
-                          <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                        </svg>
-                      )}
-                      {company.slug === 'gue-realty' && (
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-                          <path d="M3 21H21M5 21V7L13 3V21M13 21H19V11L13 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      )}
-                    </div>
-                    <div className="sub-name-info">
-                      <h2>{company.name}</h2>
-                      <span className="sub-tagline">{company.tagline}</span>
-                    </div>
-                  </div>
-                  <span className="sub-year">{company.slug === 'gue-realty' ? 'Est. 2025' : 'Est. 2010'}</span>
+              <article key={index} className={`sector-card sector-company animate-on-scroll`}>
+                <div className="sector-image">
+                  <img src={company.image} alt={company.imageAlt} />
+                  <div className="sector-image-overlay"></div>
                 </div>
-
-                {/* Specialization Badge */}
-                <div className="specialization">
-                  <span className={`spec-badge ${company.slug}`}>{company.specialization}</span>
-                </div>
-
-                {/* Description */}
-                <p className="sub-description">{company.description}</p>
-
-                {/* Key Stats */}
-                <div className="sub-stats">
-                  {company.keyStats.map((stat, idx) => (
-                    <div key={idx} className="sub-stat-item">
-                      <span className="ss-value">{stat.value}</span>
-                      <span className="ss-label">{stat.label}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Services */}
-                <div className="sub-services">
-                  <h4>Core Services</h4>
-                  <ul className="services-list">
-                    {company.services.map((service, idx) => (
-                      <li key={idx}>
+                <div className="sector-content">
+                  <h2>{company.name}</h2>
+                  <p className="sector-tagline">{company.tagline}</p>
+                  <p className="sector-summary">{company.description}</p>
+                  <ul className="sector-services">
+                    {company.services.slice(0, 4).map((s, i) => (
+                      <li key={i}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                           <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
-                        {service}
+                        {s}
                       </li>
                     ))}
                   </ul>
+                  <Link to={`/contact?inquiry=${company.slug}`} className="sector-cta">
+                    Learn More
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                      <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </Link>
                 </div>
-
-                {/* CTA */}
-                <a
-                  href={company.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="sub-cta"
-                  aria-label={`Visit ${company.name} website`}
-                >
-                  Explore {company.name}
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                    <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </a>
-              </div>
+              </article>
             ))}
           </div>
 
-          {/* Contact CTA */}
+          <div className="platforms-intro animate-on-scroll">
+            <h2>Future Strategic Platforms</h2>
+            <p>
+              Alongside our current business sectors, GUE Group is building long-term platforms
+              in mobility, manufacturing, energy, and industrial infrastructure.
+            </p>
+          </div>
+
+          <div className="platforms-grid">
+            <article className="platform-card animate-on-scroll">
+              <div className="platform-icon mobility">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path d="M2 7H22V13C22 16.3137 20.9483 19 18 19M2 7L4 19C4 20.1046 4.89543 21 6 21H18M2 7L6 2H18L22 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+              <h3>GUE Mobility</h3>
+              <p className="platform-subtitle">Transportation and Fleet Solutions</p>
+              <ul className="platform-services">
+                <li>Fleet management platforms</li>
+                <li>Vehicle refurbishment programs</li>
+                <li>Commercial transport solutions</li>
+                <li>Smart mobility systems</li>
+              </ul>
+              <p className="platform-desc">
+                Development of mobility systems and transport solutions that enhance logistics,
+                commercial operations, and public transportation across Africa.
+              </p>
+            </article>
+
+            <article className="platform-card animate-on-scroll">
+              <div className="platform-icon manufacturing">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 12H21M3 9H21M3 15H21M6 5H18C19.1046 5 20 5.89543 20 7V17C20 18.1046 19.1046 19 18 19H6C4.89543 19 4 18.1046 4 17V7C4 5.89543 4.89543 5 6 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+              <h3>GUE Manufacturing</h3>
+              <p className="platform-subtitle">Industrial Production</p>
+              <ul className="platform-services">
+                <li>Vehicle assembly</li>
+                <li>Industrial equipment fabrication</li>
+                <li>Mechanical and industrial manufacturing</li>
+                <li>Engineering production systems</li>
+              </ul>
+              <p className="platform-desc">
+                Development of manufacturing capabilities to support local industrial production,
+                vehicle assembly, and engineering fabrication across the region.
+              </p>
+            </article>
+
+            <article className="platform-card animate-on-scroll">
+              <div className="platform-icon energy">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+              <h3>GUE Energy</h3>
+              <p className="platform-subtitle">Energy Technologies</p>
+              <ul className="platform-services">
+                <li>Electric mobility infrastructure</li>
+                <li>Battery systems</li>
+                <li>Clean energy technology platforms</li>
+              </ul>
+              <p className="platform-desc">
+                Future development of energy technologies including electric mobility infrastructure,
+                battery systems, and clean energy platforms.
+              </p>
+            </article>
+
+            <article className="platform-card animate-on-scroll">
+              <div className="platform-icon industrial">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 21H21M5 21V5L9 2L13 5V21M13 21H19V8L13 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+              <h3>GUE Industrial Park</h3>
+              <p className="platform-subtitle">Infrastructure Development</p>
+              <ul className="platform-services">
+                <li>Industrial parks</li>
+                <li>Manufacturing clusters</li>
+                <li>Logistics hubs</li>
+                <li>Production and warehousing facilities</li>
+              </ul>
+              <p className="platform-desc">
+                Development of industrial infrastructure including parks, manufacturing clusters,
+                and logistics hubs to support regional manufacturing and commerce.
+              </p>
+            </article>
+          </div>
+
+          <div className="platform-capabilities-intro animate-on-scroll">
+            <h2>Core Capabilities</h2>
+            <p>
+              GUE Group combines digital technology, engineering execution, and infrastructure delivery
+              to build integrated solutions for industrial growth.
+            </p>
+          </div>
+
+          <div className="platform-capabilities-grid">
+            {capabilities.map((capability, idx) => (
+              <article key={idx} className="platform-capability-card animate-on-scroll">
+                <h3>{capability.title}</h3>
+                <p>{capability.description}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="platform-projects-intro animate-on-scroll">
+            <h2>Completed and Ongoing Projects</h2>
+            <p>
+              Alongside platform development, GUE Group delivers active engineering, technology,
+              and infrastructure projects that create measurable outcomes for clients and partners.
+            </p>
+          </div>
+
+          <div className="platform-projects-categories">
+            <div className="platform-category-section animate-on-scroll">
+              <h3>Engineering Projects</h3>
+              <div className="platform-project-list">
+                <div className="platform-project-item">
+                  <h4>Industrial Systems Integration</h4>
+                  <p>Automation and technical solutions for manufacturing operations across multiple facilities.</p>
+                </div>
+                <div className="platform-project-item">
+                  <h4>Vehicle Refurbishment Programs</h4>
+                  <p>Fleet modernization and technical upgrade initiatives for commercial transport.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="platform-category-section animate-on-scroll">
+              <h3>Technology Deployments</h3>
+              <div className="platform-project-list">
+                <div className="platform-project-item">
+                  <h4>Enterprise Digital Transformation</h4>
+                  <p>Cloud infrastructure, cybersecurity, and IT modernization implementations.</p>
+                </div>
+                <div className="platform-project-item">
+                  <h4>Enterprise AI Integration</h4>
+                  <p>Artificial intelligence systems and machine learning solutions for operations.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="platform-category-section animate-on-scroll">
+              <h3>Infrastructure Development</h3>
+              <div className="platform-project-list">
+                <div className="platform-project-item">
+                  <h4>Industrial Real Estate Development</h4>
+                  <p>Strategic property development and industrial park initiatives.</p>
+                </div>
+                <div className="platform-project-item">
+                  <h4>Logistics Infrastructure</h4>
+                  <p>Commercial infrastructure and warehousing facility development.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
           <div className="page-cta animate-on-scroll">
             <div className="page-cta-inner">
-              <h3>Ready to work with our <span className="highlight">subsidiaries?</span></h3>
+              <h3>Ready to work with our <span className="highlight">businesses?</span></h3>
               <p>
-                Connect with GUE Group to find the right subsidiary for your specific needs.
-                Our integrated approach ensures seamless collaboration across all our companies.
+                Connect with GUE Group to find the right business for your specific needs.
               </p>
               <div className="cta-buttons">
-                <Link to="/#contact" className="cta-primary">
-                  Contact GUE Group
-                </Link>
-                <Link to="/" className="cta-outline">
-                  Back to Home
+                <Link to="/contact" className="cta-primary">Contact GUE Group</Link>
+                <Link to="/investor-relations" className="cta-outline">
+                  Corporate Structure
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                     <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -177,4 +388,4 @@ const Subsidiaries = () => {
   );
 };
 
-export default Subsidiaries;
+export default Businesses;

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import companies from '../data/companies';
+import Navbar from '../components/layout/Navbar';
+import Footer from '../components/layout/Footer';
 import '../css/about.css';
 
 const About = () => {
@@ -34,14 +35,14 @@ const About = () => {
       name: "Philip Dzer",
       role: "Group Managing Director",
       image: "/Team/Philip-Dzer.png",
-      bio: "Strategic leader guiding the group's vision and driving sustainable growth across all subsidiaries."
+      bio: "Strategic leader guiding the group's vision and driving sustainable growth across all businesses."
     },
 
     {
       name: "Anongo Mkende",
       role: "General/Operations Manager",
       image: "/Team/Anongo-Mkende.jpeg",
-      bio: "Experienced operations leader driving efficiency and excellence across all subsidiaries."
+      bio: "Experienced operations leader driving efficiency and excellence across all businesses."
     },
 
     {
@@ -59,7 +60,9 @@ const About = () => {
   ];
 
   return (
-    <section className="about-section" id="about">
+    <main className="about-page">
+      <Navbar />
+      <section className="about-section" id="who-we-are">
       <div className="about-container">
 
         {/* About Hero - Reversed Layout */}
@@ -67,33 +70,35 @@ const About = () => {
           <div className="about-hero-images">
             <div className="hero-image-stack">
               <div className="stack-image main-image">
-                <img src="/img/img (3).jpg" alt="GUE Group team" />
+                <img
+                  src="https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  alt="Industrial manufacturing and engineering operations in Africa"
+                />
               </div>
               <div className="stack-image overlay-image">
-                <img src="/img/img (2).jpg" alt="Business strategy" />
-                <div className="floating-stat">
-                  <span className="stat-num">15+</span>
-                  <span className="stat-txt">Years Combined Experience</span>
-                </div>
+                <img
+                  src="https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  alt="Digital infrastructure and technology systems in industrial setting"
+                />
               </div>
             </div>
           </div>
 
           <div className="about-hero-text">
             <div className="badge-line">
-              <span className="about-badge">About GUE Group</span>
+              <span className="about-badge">About Us</span>
             </div>
             <h1 className="about-main-title">
-              Building the future through <br /><span className="highlight">strategic vision.</span>
+              Building Africa's future through <br /><span className="highlight">technology and industry.</span>
             </h1>
             <p className="about-lead">
-              A diversified holdings company strategically managing specialist subsidiaries across cybersecurity,
-              engineering, and sustainable real estate development.
+              GUE Group is a technology, engineering, and infrastructure group operating across Africa
+              and serving global markets through specialist businesses.
             </p>
             <p className="about-secondary">
-              Our portfolio companies deliver innovative solutions that drive growth and create lasting value
-              across Africa and beyond. With a commitment to excellence and ESG principles, we're shaping
-              industries for a sustainable future.
+              Our operating companies deliver digital systems, industrial engineering, and infrastructure
+              capabilities while we build long-term platforms in mobility, manufacturing, energy, and
+              industrial park development.
             </p>
             <div className="about-features">
               <div className="feature-item">
@@ -125,129 +130,72 @@ const About = () => {
         </div>
 
         {/* Value Propositions - Horizontal Cards */}
-        <div className="values-section animate-on-scroll">
+        <div id="mission" className="values-section animate-on-scroll">
           <div className="values-header">
-            <span className="section-badge">Our Approach</span>
-            <h2 className="section-heading">What sets us apart</h2>
+            <span className="section-badge">Our Mission & Vision</span>
+            <h2 className="section-heading">Nurturing a long-term industrial vision</h2>
           </div>
 
           <div className="values-grid">
             <div className="value-box">
               <div className="value-number">01</div>
               <div className="value-info">
-                <h3>Specialized Excellence</h3>
-                <p>Each subsidiary focuses on their core competencies, ensuring deep expertise and market leadership in their respective sectors.</p>
+                <h3>Mission</h3>
+                <p>To provide technology, engineering, and infrastructure solutions that meet practical development needs and improve quality of life.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">02</div>
               <div className="value-info">
-                <h3>Integrated Solutions</h3>
-                <p>Cross-subsidiary collaboration enables comprehensive solutions for complex challenges that require multi-disciplinary expertise.</p>
+                <h3>Vision</h3>
+                <p>To build a world-class African group recognized for industrial capability, digital innovation, and long-term stakeholder value.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">03</div>
               <div className="value-info">
-                <h3>Sustainable Impact</h3>
-                <p>Environmental, Social, and Governance principles guide all our investment and operational decisions for lasting positive impact.</p>
+                <h3>Operating Strategy</h3>
+                <p>Scale through focused businesses, integrated execution, and responsible governance across all sectors where we operate.</p>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Portfolio Companies - Modern Cards */}
-        <div className="portfolio-section animate-on-scroll">
-          <div className="portfolio-header">
-            <span className="section-badge">Our Portfolio</span>
-            <h2 className="section-heading">Specialized subsidiaries</h2>
-            <p className="section-subtitle">Three focused companies delivering excellence across high-growth sectors</p>
+        <div className="values-section animate-on-scroll">
+          <div className="values-header">
+            <span className="section-badge">History & Strategy</span>
+            <h2 className="section-heading">In pursuit of self-reliance and scale</h2>
           </div>
-
-          <div className="portfolio-cards">
-            {companies.map((company, index) => (
-              <div key={company.slug} className="portfolio-item" style={{ animationDelay: `${index * 0.15}s` }}>
-                <div className="portfolio-item-header">
-                  <div className={`company-badge ${company.slug}`}>
-                    {company.slug === 'gue-cyber' && (
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" strokeWidth="2" />
-                        <path d="M9 12L11 14L15 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                    )}
-                    {company.slug === 'gue-engineering' && (
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="2" />
-                        <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                      </svg>
-                    )}
-                    {company.slug === 'gue-realty' && (
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M3 21H21M5 21V7L13 3V21M13 21H19V11L13 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                    )}
-                  </div>
-                  <span className="company-year">{company.slug === 'gue-realty' ? 'Est. 2025' : 'Est. 2010'}</span>
-                </div>
-
-                <h3 className="company-title">{company.name}</h3>
-                <p className="company-tagline-text">{company.tagline}</p>
-                <p className="company-desc">{company.description}</p>
-
-                <div className="company-services-list">
-                  {company.services.slice(0, 3).map((service, idx) => (
-                    <span key={idx} className="service-pill">{service}</span>
-                  ))}
-                </div>
-
-                <div className="company-metrics">
-                  {company.keyStats.slice(0, 2).map((stat, idx) => (
-                    <div key={idx} className="metric">
-                      <span className="metric-num">{stat.value}</span>
-                      <span className="metric-txt">{stat.label}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <a href={company.url} target="_blank" rel="noopener noreferrer" className="portfolio-link">
-                  Explore Website
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </a>
+          <div className="values-grid">
+            <div className="value-box">
+              <div className="value-number">01</div>
+              <div className="value-info">
+                <h3>Foundational Growth</h3>
+                <p>We began by building specialist capabilities in digital systems, engineering operations, and infrastructure development.</p>
               </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Stats Bar */}
-        <div className="stats-bar animate-on-scroll">
-          <div className="stat-box">
-            <span className="stat-big">15+</span>
-            <span className="stat-label">Projects Delivered</span>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-box">
-            <span className="stat-big">50+</span>
-            <span className="stat-label">Satisfied Clients</span>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-box">
-            <span className="stat-big">3</span>
-            <span className="stat-label">Portfolio Companies</span>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-box">
-            <span className="stat-big">ESG</span>
-            <span className="stat-label">Compliant</span>
+            </div>
+            <div className="value-box">
+              <div className="value-number">02</div>
+              <div className="value-info">
+                <h3>Strategic Integration</h3>
+                <p>Our group model integrates business units to deliver complex, multi-disciplinary solutions with execution speed.</p>
+              </div>
+            </div>
+            <div className="value-box">
+              <div className="value-number">03</div>
+              <div className="value-info">
+                <h3>Expansion Agenda</h3>
+                <p>We are scaling into mobility, manufacturing, energy, and industrial park platforms to strengthen long-term industrial capacity.</p>
+              </div>
+            </div>
           </div>
         </div>
 
         {/* Team Section */}
-        <div className="team-section animate-on-scroll">
+        <div id="leadership" className="team-section animate-on-scroll">
           <div className="team-header">
-            <span className="section-badge">Our Team</span>
-            <h2 className="section-heading">Meet the leadership</h2>
+            <span className="section-badge">Executive Leadership</span>
+            <h2 className="section-heading">Meet the executive leadership team</h2>
             <p className="section-subtitle">Experienced professionals driving innovation and excellence</p>
           </div>
 
@@ -337,7 +285,10 @@ const About = () => {
 
           <div className="esg-visual">
             <div className="esg-image-container">
-              <img src="/img/img (1).jpg" alt="Sustainability practices" />
+              <img
+                src="https://images.pexels.com/photos/4442490/pexels-photo-4442490.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                alt="African construction professional at work on a development site"
+              />
             </div>
           </div>
         </div>
@@ -351,11 +302,11 @@ const About = () => {
               our portfolio companies are ready to deliver exceptional results.
             </p>
             <div className="cta-actions">
-              <a href="#contact" className="cta-primary">
+              <Link to="/contact" className="cta-primary">
                 Contact Us Today
-              </a>
-              <Link to="/subsidiaries" className="cta-secondary">
-                View All Subsidiaries
+              </Link>
+              <Link to="/businesses" className="cta-secondary">
+                View All Businesses
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                   <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -365,7 +316,9 @@ const About = () => {
         </div>
 
       </div>
-    </section>
+      </section>
+      <Footer />
+    </main>
   );
 };
 

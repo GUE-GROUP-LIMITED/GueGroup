@@ -127,7 +127,7 @@ const PrivacyPolicy = () => {
               <li>request a copy of your personal data in a structured, commonly used format.</li>
             </ul>
             <p>
-              To exercise these rights please contact us at <a href="mailto:info@gueplc.com">info@gueplc.com</a>.
+              To exercise these rights please contact us at <a href="mailto:info@guegroup.com">info@guegroup.com</a>.
             </p>
 
             <h2>Security</h2>
@@ -153,7 +153,7 @@ const PrivacyPolicy = () => {
             <h2>Contact</h2>
             <p>
               If you have questions about this Privacy Policy or our processing practices, please
-              contact us at <a href="mailto:info@gueplc.com">info@gueplc.com</a> or write to:
+              contact us at <a href="mailto:info@guegroup.com">info@guegroup.com</a> or write to:
             </p>
             <address>
               GUE Group<br />

@@ -5,6 +5,7 @@ import { Link, useLocation } from "react-router-dom";
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isAboutOpen, setIsAboutOpen] = useState(false);
   const location = useLocation();
 
   const toggleMenu = () => {
@@ -59,7 +60,17 @@ const Navbar = () => {
     if (path === '/' && location.pathname === '/') {
       return true;
     }
-    if (path === '/subsidiaries' && location.pathname === '/subsidiaries') {
+    if (
+      path === '/businesses' &&
+      (location.pathname === '/businesses' ||
+        location.pathname === '/subsidiaries' ||
+        location.pathname === '/platforms' ||
+        location.pathname === '/projects' ||
+        location.pathname === '/capabilities')
+    ) {
+      return true;
+    }
+    if (path === '/about' && location.pathname.startsWith('/about')) {
       return true;
     }
     if (section && location.pathname === '/' && location.hash === `#${section}`) {
@@ -98,66 +109,83 @@ const Navbar = () => {
             <span className="nav-text">Home</span>
           </Link>
 
-          <Link
-            to="/subsidiaries"
-            className={`nav-item has-dropdown ${isActiveNavItem('/subsidiaries') ? 'active' : ''}`}
-            onClick={closeMenu}
+          {/* About Dropdown */}
+          <div
+            className={`nav-dropdown-wrapper ${isAboutOpen ? 'open' : ''}`}
+            onMouseEnter={() => setIsAboutOpen(true)}
+            onMouseLeave={() => setIsAboutOpen(false)}
           >
-            <span className="nav-text">Services</span>
-            <svg className="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </Link>
-
-          <Link
-            to="/subsidiaries"
-            className="nav-item has-dropdown"
-            onClick={closeMenu}
-          >
-            <span className="nav-text">Categories</span>
-            <svg className="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </Link>
-
-          {location.pathname === '/' ? (
-            <a
-              href="#about"
-              className={`nav-item ${isActiveNavItem('/', 'about') ? 'active' : ''}`}
-              onClick={(e) => handleNavClick(e, 'about')}
-            >
-              <span className="nav-text">About Us</span>
-            </a>
-          ) : (
             <Link
-              to="/#about"
-              className="nav-item"
+              to="/about"
+              className={`nav-item has-dropdown ${isActiveNavItem('/about') ? 'active' : ''}`}
               onClick={closeMenu}
             >
-              <span className="nav-text">About Us</span>
+              <span className="nav-text">About</span>
+              <span
+                className="dropdown-arrow-btn"
+                aria-label="Toggle About submenu"
+                onClick={(e) => { e.preventDefault(); e.stopPropagation(); setIsAboutOpen(v => !v); }}
+              >
+                <svg className="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </span>
             </Link>
-          )}
+            <div className="dropdown-panel">
+              <Link to="/about" className="dropdown-link" onClick={closeMenu}>
+                <span className="dropdown-dot"></span>Who We Are
+              </Link>
+              <Link to="/about#mission" className="dropdown-link" onClick={closeMenu}>
+                <span className="dropdown-dot"></span>Mission &amp; Vision
+              </Link>
+              <Link to="/about#leadership" className="dropdown-link" onClick={closeMenu}>
+                <span className="dropdown-dot"></span>Leadership
+              </Link>
+            </div>
+          </div>
+
+          <Link
+            to="/businesses"
+            className={`nav-item ${isActiveNavItem('/businesses') ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Businesses</span>
+          </Link>
+
+          <Link
+            to="/sustainability"
+            className={`nav-item ${(location.pathname === '/sustainability' || location.pathname === '/insights') ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Sustainability</span>
+          </Link>
+
+          <Link
+            to="/investor-relations"
+            className={`nav-item ${location.pathname === '/investor-relations' ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Investor Relations</span>
+          </Link>
+
+          <Link
+            to="/careers"
+            className={`nav-item ${location.pathname === '/careers' ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
+            <span className="nav-text">Careers</span>
+          </Link>
         </div>
 
         {/* Contact Button */}
         <div className="nav-cta">
-          {location.pathname === '/' ? (
-            <a
-              href="#contact"
-              className="btn-contact"
-              onClick={(e) => handleNavClick(e, 'contact')}
-            >
-              Contact Us
-            </a>
-          ) : (
-            <Link
-              to="/#contact"
-              className="btn-contact"
-              onClick={closeMenu}
-            >
-              Contact Us
-            </Link>
-          )}
+          <Link
+            to="/contact"
+            className="btn-contact"
+            onClick={closeMenu}
+          >
+            Contact
+          </Link>
         </div>
       </div>
 

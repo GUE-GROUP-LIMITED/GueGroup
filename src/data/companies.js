@@ -1,59 +1,72 @@
-// GUE Group Subsidiaries Registry
+// GUE Group Subsidiaries Registry with Industry Images
 const companies = [
   {
     name: 'GUE Cyber Limited',
     slug: 'gue-cyber',
-    tagline: 'Cyber Security, Digital Transformation & Infrastructure',
-    description: 'Providing practical cyber security and digital transformation services that help MSMEs and enterprises protect data, secure infrastructure, and modernise operations.',
+    founded: 'Est. 2010',
+    category: 'Digital',
+    stage: 'Established',
+    tagline: 'Artificial Intelligence, Cybersecurity, Cloud and Enterprise IT',
+    description: 'Provides advanced digital infrastructure and intelligence services that help organizations secure systems, modernize operations, and build resilient digital capabilities for growth.',
+    image: 'https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Digital infrastructure and cybersecurity operations center with servers and monitoring',
     services: [
-      'Security Assessments & Penetration Testing',
-      'Infrastructure Hardening & Monitoring',
-      'Secure Migration & Training',
-      'Digital Transformation Consulting',
-      'Incident Response & Recovery'
+      'Artificial Intelligence Systems',
+      'Cybersecurity Solutions',
+      'DevOps and Cloud Engineering',
+      'Enterprise IT Consulting',
+      'Technical Training and Capacity Development'
     ],
     keyStats: [
       { label: 'Projects Delivered', value: '12+' },
       { label: 'Security Practitioners', value: 'Expert Team' },
       { label: 'Happy Clients', value: '30+' }
     ],
-    specialization: 'Cybersecurity & Digital Infrastructure',
+    specialization: 'Digital Systems and Cyber Infrastructure',
     logo: '/img/logo.png',
     url: 'https://guecyber.com'
   },
   {
     name: 'GUE Engineering Limited',
     slug: 'gue-engineering',
-    tagline: 'Engineering, Systems Integration, Automation & Technical Training',
-    description: 'Delivering practical engineering and software solutions that help MSMEs and enterprises modernize operations, improve productivity, and meet ESG objectives.',
+    founded: 'Est. 2010',
+    category: 'Engineering',
+    stage: 'Established',
+    tagline: 'Engineering, Mobility and Industrial Technical Services',
+    description: 'Focuses on engineering and mobility capabilities that improve industrial reliability, modernize transport assets, and support production and technical operations.',
+    image: 'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Professional engineers working on automotive and mobility solutions at manufacturing facility',
     services: [
-      'Systems Integration & Automation',
-      'Engineering & Manufacturing Support',
-      'Software & Technical Training',
-      'PLC/SCADA Implementation',
-      'Industrial IoT Solutions'
+      'Automotive Engineering',
+      'Vehicle Refurbishment and Upgrading',
+      'Industrial Engineering Services',
+      'Equipment and Technical Procurement',
+      'Mobility and Transport Solutions'
     ],
     keyStats: [
       { label: 'Projects Delivered', value: '8+' },
       { label: 'Certified Engineers', value: 'Cross-disciplinary' },
       { label: 'Happy Clients', value: '20+' }
     ],
-    specialization: 'Industrial Engineering & Automation',
+    specialization: 'Engineering and Mobility Solutions',
     logo: '/img/logo.png',
-    url: 'https://eng.gueplc.com'
+    url: 'https://www.gueengineering.com/'
   },
   {
     name: 'GUE Realty Limited',
     slug: 'gue-realty',
-    tagline: 'Infrastructure, Project Finance & ESG-Compliant Development',
-    description: 'Driving sustainable development through innovative infrastructure finance, real estate development, and asset management solutions that create lasting value for communities and investors across Africa.',
+    founded: 'Est. 2025',
+    category: 'Real Estate',
+    stage: 'Growing',
+    tagline: 'Infrastructure, Real Estate and Industrial Development',
+    description: 'Provides infrastructure and real estate services that support long-term industrial growth, logistics readiness, and strategic land and asset development across key markets.',
+    image: 'https://images.pexels.com/photos/3944441/pexels-photo-3944441.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Modern industrial park and real estate development with infrastructure and logistics facilities',
     services: [
-      'Infrastructure Finance',
-      'Project Finance & Structuring',
-      'Real Estate Development',
-      'Asset Management',
-      'ESG Advisory & Compliance',
-      'Leasing & Asset Finance'
+      'Industrial Real Estate Development',
+      'Property Investment and Asset Management',
+      'Logistics and Commercial Infrastructure',
+      'Strategic Land Development for Industry'
     ],
     keyStats: [
       { label: 'Properties Sold', value: '0' },
@@ -61,9 +74,34 @@ const companies = [
       { label: 'Happy Clients', value: '0' },
       { label: 'Countries Served', value: '1' }
     ],
-    specialization: 'Sustainable Infrastructure & Development Finance',
+    specialization: 'Infrastructure and Industrial Real Estate',
     logo: '/img/logo.png',
-    url: 'https://realty.gueplc.com'
+    url: 'https://www.guerealty.com/'
+  },
+  {
+    name: 'GUE Industries Limited',
+    slug: 'gue-industries',
+    founded: 'Est. 2026',
+    category: 'Manufacturing',
+    stage: 'Scaling',
+    tagline: 'Industrial Manufacturing and Process Operations',
+    description: 'Builds and operates industrial production capabilities that support manufacturing value chains, process reliability, and long-term supply resilience.',
+    image: 'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Manufacturing floor with industrial machinery, assembly production, and process operations',
+    services: [
+      'Industrial Manufacturing Operations',
+      'Process Engineering and Optimization',
+      'Plant Setup and Technical Support',
+      'Industrial Supply and Distribution'
+    ],
+    keyStats: [
+      { label: 'Projects Delivered', value: '3+' },
+      { label: 'Operational Focus', value: 'Manufacturing' },
+      { label: 'Growth Stage', value: 'Scaling' }
+    ],
+    specialization: 'Industrial Manufacturing and Production Systems',
+    logo: '/img/logo.png',
+    url: 'https://www.gueindustries.com/'
   }
 ];
 

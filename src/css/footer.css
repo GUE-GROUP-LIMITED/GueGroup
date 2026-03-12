@@ -92,6 +92,18 @@
     margin-bottom: 20px;
 }
 
+.hq-link {
+    display: block;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.hq-link:hover {
+    color: #ffffff;
+}
+
 .subscribe-btn {
     display: inline-block;
     padding: 9px 22px;

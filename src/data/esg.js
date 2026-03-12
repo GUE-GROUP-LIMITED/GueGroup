@@ -45,7 +45,7 @@ const esg = {
   downloads: [
   { id: 'baseline', label: 'Group ESG baseline (draft)', href: '/downloads/esg-baseline-draft.html', date: 'Nov 2025' }
   ],
-  contact: { name: 'ESG Lead (TBD)', email: 'esg@gueplc.com' }
+  contact: { name: 'ESG Lead (TBD)', email: 'esg@guegroup.com' }
 };
 
 export default esg;

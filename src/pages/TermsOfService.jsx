@@ -116,7 +116,7 @@ const TermsOfService = () => {
 
             <h2>Contact</h2>
             <p>
-              For questions about these Terms, contact us at <a href="mailto:info@gueplc.com">info@gueplc.com</a>.
+              For questions about these Terms, contact us at <a href="mailto:info@guegroup.com">info@guegroup.com</a>.
             </p>
 
             <Link to="/" className="back-link">
