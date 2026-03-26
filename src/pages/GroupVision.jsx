@@ -11,18 +11,15 @@ const GroupVision = () => {
       <section className="vision-hero">
         <div className="vision-container">
           <span className="vision-badge">About • Group Vision</span>
-          <h1>Building a technology, engineering, and infrastructure ecosystem</h1>
+          <h1>Building Africa’s Integrated Industrial & Mobility Ecosystem</h1>
           <p>
-            GUE Group is building a technology, engineering, and infrastructure ecosystem
-            designed to support Africa's industrial growth and global competitiveness.
+            GUE Group Limited is a multi-sector industrial platform integrating technology, engineering, manufacturing, mobility, and infrastructure to deliver scalable solutions for Africa’s growth.
           </p>
           <p>
-            The group integrates digital intelligence, industrial engineering, and infrastructure
-            development to deliver scalable solutions across multiple sectors.
+            Our end-to-end ecosystem provides full value chain control from production to distribution across Africa, leveraging strong assets and diversified operations.
           </p>
           <p>
-            Our long-term goal is to develop platforms that support innovation, manufacturing,
-            mobility, and logistics across Africa and international markets.
+            Pan-African expansion is enabled by AfCFTA, giving us access to a 1.3B+ population and cross-border manufacturing and distribution advantages.
           </p>
         </div>
       </section>

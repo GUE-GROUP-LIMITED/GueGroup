@@ -29,105 +29,149 @@ const About = () => {
     return () => observer.disconnect();
   }, []);
 
-  // Team members data
+  // Team members data (restored and expanded with placeholders)
   const teamMembers = [
+    // Governance Level
+    {
+      name: "Gabriel Aloho",
+      role: "Group Chairman",
+      image: "https://www.gabrielaloho.com/gabriel-big.png",
+      bio: "Fullstack Developer and technology leader based in Belgium. MSc Information Security & Digital Forensics. Experienced in building mobile, web, desktop, and cross-platform software products. Passionate about secure, scalable solutions and global partnerships.",
+      linkedin: "https://www.linkedin.com/in/gabriel-aloho/",
+      level: "Governance"
+    },
+    {
+      name: "Oglaya Jensen",
+      role: "Founding Partner & Non-Executive Director",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Founding partner of GUE Group with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective and a passion for building sustainable, people-focused businesses.",
+      linkedin: "https://www.linkedin.com/in/oglaya-jensen-1a8578151/",
+      level: "Governance"
+    },
+    {
+      name: "Peter Aloho",
+      role: "Group Company Secretary",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Business Administration and Management graduate with extensive experience managing startups and businesses since 2014.",
+      level: "Governance"
+    },
+    // Executive Level
     {
       name: "Philip Dzer",
-      role: "Group Managing Director",
+      role: "Group Managing Director (GMD)",
       image: "/Team/Philip-Dzer.png",
-      bio: "Strategic leader guiding the group's vision and driving sustainable growth across all businesses."
+      bio: "Veteran engineer with over 35 years of experience spanning the Benue Ministry of Works, non-profit organizations, and multiple sectors. Brings deep technical and leadership expertise to the group.",
+      level: "Executive"
     },
-
+    {
+      name: "To be appointed",
+      role: "Group CFO",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Manages consolidated accounting, group tax strategy, and financial reporting",
+      level: "Executive"
+    },
+    // Operational Level (Subsidiaries)
     {
       name: "Anongo Mkende",
-      role: "General/Operations Manager",
+      role: "Managing Director / Head of Cyber",
       image: "/Team/Anongo-Mkende.jpeg",
-      bio: "Experienced operations leader driving efficiency and excellence across all businesses."
-    },
-
-    {
-      name: "Priscilla Msuega",
-      role: "Human Resources",
-      image: "/Team/Priscilla-Msuega.jpeg",
-      bio: "Dedicated HR professional fostering talent development and organizational culture."
+      bio: "ICT, Software, and Cybersecurity — Gue Cyber Limited",
+      level: "Operational"
     },
     {
-      name: "Ernest Msugh Chia",
-      role: "Full Stack Developer",
-      image: "/Team/Ernest Msugh Chia.png",
-      bio: "Skilled developer building robust applications and digital solutions across the stack."
+      name: "To be appointed",
+      role: "Managing Director / Head of Mobility",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Mobility Solutions and Transport — Gue Mobility Limited",
+      level: "Operational"
+    },
+    {
+      name: "To be appointed",
+      role: "Managing Director / Head of Engineering",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Technical Support and Infrastructure — Gue Engineering Limited",
+      level: "Operational"
+    },
+    {
+      name: "To be appointed",
+      role: "Managing Director / Head of Realty",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Real Estate and Consultancy — Gue Realty Ltd",
+      level: "Operational"
+    },
+    {
+      name: "To be appointed",
+      role: "General Manager",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "General Trade and Group Services — Gue Industries (Core)",
+      level: "Operational"
     }
   ];
 
   return (
-    <main className="about-page">
-      <Navbar />
-      <section className="about-section" id="who-we-are">
-      <div className="about-container">
-
-        {/* About Hero - Reversed Layout */}
-        <div className={`about-hero-alt ${isVisible ? 'fade-in' : ''}`}>
-          <div className="about-hero-images">
-            <div className="hero-image-stack">
-              <div className="stack-image main-image">
-                <img
-                  src="https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600"
-                  alt="Industrial manufacturing and engineering operations in Africa"
-                />
+      <main className="about-page">
+        <Navbar />
+        <section className="about-section" id="who-we-are">
+          <div className="about-container">
+            {/* About Hero - Deck-Aligned Layout */}
+            <div className={`about-hero-alt ${isVisible ? 'fade-in' : ''}`}>
+              <div className="about-hero-images">
+                <div className="hero-image-stack">
+                  <div className="stack-image main-image">
+                    <img
+                      src="https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                      alt="Industrial manufacturing and engineering operations in Africa"
+                    />
+                  </div>
+                  <div className="stack-image overlay-image">
+                    <img
+                      src="https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                      alt="Digital infrastructure and technology systems in industrial setting"
+                    />
+                  </div>
+                </div>
               </div>
-              <div className="stack-image overlay-image">
-                <img
-                  src="https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600"
-                  alt="Digital infrastructure and technology systems in industrial setting"
-                />
+              <div className="about-hero-text">
+                <div className="badge-line">
+                  <span className="about-badge">About Us</span>
+                </div>
+                <h1 className="about-main-title">
+                  Building Africa’s Integrated Industrial & Mobility Ecosystem
+                </h1>
+                <p className="about-lead">
+                  <strong>Technology • Engineering • Manufacturing • Mobility • Infrastructure</strong>
+                </p>
+                <p className="about-secondary">
+                  GUE Group Limited is a multi-sector industrial platform with a strong asset base—land, infrastructure, and operating companies—delivering scalable solutions for Africa’s industrial growth and global competitiveness.
+                </p>
+                <div className="about-features">
+                  <div className="feature-item">
+                    <div className="feature-check">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </div>
+                    <span>Multi-sector platform: Cybersecurity, Mobility, Engineering, Real Estate, Education</span>
+                  </div>
+                  <div className="feature-item">
+                    <div className="feature-check">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </div>
+                    <span>Immediate & scalable revenue streams from diversified operations</span>
+                  </div>
+                  <div className="feature-item">
+                    <div className="feature-check">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </div>
+                    <span>Pan-African expansion opportunity via AfCFTA</span>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-
-          <div className="about-hero-text">
-            <div className="badge-line">
-              <span className="about-badge">About Us</span>
-            </div>
-            <h1 className="about-main-title">
-              Building Africa's future through <br /><span className="highlight">technology and industry.</span>
-            </h1>
-            <p className="about-lead">
-              GUE Group is a technology, engineering, and infrastructure group operating across Africa
-              and serving global markets through specialist businesses.
-            </p>
-            <p className="about-secondary">
-              Our operating companies deliver digital systems, industrial engineering, and infrastructure
-              capabilities while we build long-term platforms in mobility, manufacturing, energy, and
-              industrial park development.
-            </p>
-            <div className="about-features">
-              <div className="feature-item">
-                <div className="feature-check">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
-                <span>ESG Compliant Operations</span>
-              </div>
-              <div className="feature-item">
-                <div className="feature-check">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
-                <span>Multi-Sector Expertise</span>
-              </div>
-              <div className="feature-item">
-                <div className="feature-check">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
-                <span>Innovation-Driven Growth</span>
-              </div>
-            </div>
-          </div>
-        </div>
 
         {/* Value Propositions - Horizontal Cards */}
         <div id="mission" className="values-section animate-on-scroll">
@@ -191,38 +235,80 @@ const About = () => {
           </div>
         </div>
 
-        {/* Team Section */}
+        {/* Management Structure Section */}
         <div id="leadership" className="team-section animate-on-scroll">
           <div className="team-header">
-            <span className="section-badge">Executive Leadership</span>
-            <h2 className="section-heading">Meet the executive leadership team</h2>
-            <p className="section-subtitle">Experienced professionals driving innovation and excellence</p>
+            <span className="section-badge">Management & Governance</span>
+            <h2 className="section-heading">Group Board, Executives & Subsidiary Leads</h2>
           </div>
 
+          {/* Governance Level */}
+          <h3>Governance Level (Group Board)</h3>
           <div className="team-grid">
-            {teamMembers.map((member, index) => (
+            {teamMembers.filter(m => m.level === "Governance").map((member, index) => (
               <div key={index} className="team-card">
                 <div className="team-image">
                   <img src={member.image} alt={member.name} />
-                  <div className="team-overlay">
-                    <div className="team-socials">
-                      <a href="#" aria-label="LinkedIn">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                        </svg>
-                      </a>
-                      <a href="#" aria-label="Twitter">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
                 </div>
                 <div className="team-info">
                   <h3>{member.name}</h3>
                   <span className="team-role">{member.role}</span>
                   <p>{member.bio}</p>
+                  {member.linkedin && (
+                    <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="linkedin-icon" title="LinkedIn">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style={{verticalAlign: 'middle'}}>
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.002 3.6 4.604v5.592z"/>
+                      </svg>
+                    </a>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Executive Level */}
+          <h3>Executive Level (Group HQ)</h3>
+          <div className="team-grid">
+            {teamMembers.filter(m => m.level === "Executive").map((member, index) => (
+              <div key={index} className="team-card">
+                <div className="team-image">
+                  <img src={member.image} alt={member.name} />
+                </div>
+                <div className="team-info">
+                  <h3>{member.name}</h3>
+                  <span className="team-role">{member.role}</span>
+                  <p>{member.bio}</p>
+                  {member.linkedin && (
+                    <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="linkedin-icon" title="LinkedIn">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style={{verticalAlign: 'middle'}}>
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.002 3.6 4.604v5.592z"/>
+                      </svg>
+                    </a>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Operational Level */}
+          <h3>Operational Level (Subsidiaries)</h3>
+          <div className="team-grid">
+            {teamMembers.filter(m => m.level === "Operational").map((member, index) => (
+              <div key={index} className="team-card">
+                <div className="team-image">
+                  <img src={member.image} alt={member.name} />
+                </div>
+                <div className="team-info">
+                  <h3>{member.name}</h3>
+                  <span className="team-role">{member.role}</span>
+                  <p>{member.bio}</p>
+                  {member.linkedin && (
+                    <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="linkedin-icon" title="LinkedIn">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style={{verticalAlign: 'middle'}}>
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.002 3.6 4.604v5.592z"/>
+                      </svg>
+                    </a>
+                  )}
                 </div>
               </div>
             ))}

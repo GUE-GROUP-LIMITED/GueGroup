@@ -45,28 +45,39 @@ const Home = () => {
 
 
   return (
+
     <main>
       <header>
         <Navbar />
       </header>
 
-      <Hero />
+      {/* Hero Section - Deck-Aligned */}
+      <section className="hero-section">
+        <div className="hero-container">
+          <h1 className="hero-headline">
+            Building Africa’s Integrated Industrial & Mobility Ecosystem
+          </h1>
+          <p className="hero-description">
+            <strong>Technology • Engineering • Manufacturing • Mobility • Infrastructure</strong>
+          </p>
+          <p className="hero-lead">
+            GUE Group Limited is a multi-sector industrial platform with a strong asset base—land, infrastructure, and operating companies—delivering scalable solutions for Africa’s industrial growth and global competitiveness.
+          </p>
+        </div>
+      </section>
 
-      {/* Who We Are Section */}
+      {/* Who We Are Section - Deck-Aligned */}
       <section className="who-we-are-section">
         <div className="who-we-are-container">
           <div className="who-we-are-content animate-on-scroll">
             <span className="section-badge">Who We Are</span>
-            <h2>Africa's Integrated Technology and Industrial Group</h2>
-            <p>
-              GUE Group is a holding company operating across digital systems, industrial engineering, 
-              infrastructure development, and manufacturing. We build scalable solutions that support 
-              Africa's industrial growth and global competitiveness.
-            </p>
-            <p>
-              Our four core operating businesses and future strategic platforms integrate technology, 
-              engineering expertise, and infrastructure to deliver transformative solutions across multiple sectors.
-            </p>
+            <h2>Multi-Sector Platform for Africa’s Growth</h2>
+            <ul>
+              <li>Multi-sector industrial platform across key African growth sectors</li>
+              <li>Strong asset base: Land, infrastructure & operating companies</li>
+              <li>Immediate & scalable revenue streams from diversified operations</li>
+              <li>Pan-African expansion opportunity via AfCFTA</li>
+            </ul>
             <Link to="/about" className="learn-more-btn">
               Learn More About Us
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none">

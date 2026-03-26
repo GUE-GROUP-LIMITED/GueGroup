@@ -8,49 +8,62 @@ import '../css/platforms.css';
 
 const sectors = [
   {
-    id: 'digital',
-    heading: 'Cybersecurity & Digital Systems',
-    summary: 'Building secure, intelligent digital infrastructure for enterprise organisations.',
+    id: 'cyber',
+    heading: 'GUE Cyber',
+    summary: 'IT, Cybersecurity, and Printing — delivering secure, intelligent digital infrastructure and managed services.',
     services: [
       'Artificial Intelligence Systems',
       'Cybersecurity Solutions',
       'DevOps and Cloud Engineering',
       'Enterprise IT Consulting',
-      'Technical Training and Capacity Development'
+      'Technical Training and Capacity Development',
+      'Printing & CBT Services'
     ]
   },
   {
-    id: 'engineering',
-    heading: 'Engineering & Mobility',
-    summary: 'Industrial engineering, vehicle refurbishment and technical services for mobility and production.',
+    id: 'mobility',
+    heading: 'GUE Mobility',
+    summary: 'Vehicles, EVs, and Fleet — vehicle refurbishment, resale, and future electric mobility platforms.',
     services: [
       'Automotive Engineering',
       'Vehicle Refurbishment and Upgrading',
-      'Industrial Engineering Services',
-      'Equipment and Technical Procurement',
+      'Fleet Management',
       'Mobility and Transport Solutions'
     ]
   },
   {
+    id: 'engineering',
+    heading: 'GUE Engineering & Manufacturing',
+    summary: 'Engineering, manufacturing, and industrial services for Africa’s value chains.',
+    services: [
+      'Industrial Engineering Services',
+      'Manufacturing Operations',
+      'Process Engineering and Optimization',
+      'Plant Setup and Technical Support',
+      'Industrial Supply and Distribution'
+    ]
+  },
+  {
     id: 'realty',
-    heading: 'Real Estate & Infrastructure',
-    summary: 'Development and management of industrial real estate, logistics hubs and strategic assets.',
+    heading: 'GUE Realty',
+    summary: 'Housing & Industrial Parks — development, management, and strategic asset growth.',
     services: [
       'Industrial Real Estate Development',
       'Property Investment and Asset Management',
       'Logistics and Commercial Infrastructure',
-      'Strategic Land Development for Industry'
+      'Strategic Land Development for Industry',
+      'Affordable Housing Projects'
     ]
   },
   {
-    id: 'manufacturing',
-    heading: 'Industrial Manufacturing',
-    summary: 'Manufacturing operations, process engineering and plant support for industrial value chains.',
+    id: 'education',
+    heading: 'GUE Education',
+    summary: 'Workforce development and technical training for Africa’s next generation.',
     services: [
-      'Industrial Manufacturing Operations',
-      'Process Engineering and Optimization',
-      'Plant Setup and Technical Support',
-      'Industrial Supply and Distribution'
+      'Technical Training',
+      'Capacity Development',
+      'Workforce Upskilling',
+      'STEM Education Initiatives'
     ]
   }
 ];
