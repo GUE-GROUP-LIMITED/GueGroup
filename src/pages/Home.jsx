@@ -2,7 +2,6 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
-import Hero from "../pages/Hero";
 import companies from "../data/companies";
 import "../css/strategy.css";
 
@@ -52,7 +51,7 @@ const Home = () => {
       </header>
 
       {/* Hero Section - Deck-Aligned */}
-      <section className="hero-section">
+      <section className="hero-section home-hero-section">
         <div className="hero-container">
           <h1 className="hero-headline">
             Building an Integrated Multi-Sector Ecosystem
