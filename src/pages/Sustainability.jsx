@@ -44,7 +44,7 @@ const Sustainability = () => {
     {
       category: 'Environmental',
       title: 'Responsible Industrial Development',
-      excerpt: 'We integrate sustainable engineering practices and resource-efficient operations across our businesses.',
+      excerpt: 'We integrate sustainable engineering practices and resource-efficient operations across our sectors and operating companies.',
       date: '2026'
     },
     {
@@ -80,8 +80,8 @@ const Sustainability = () => {
           <span className="hero-badge">Sustainability</span>
           <h1>Building Responsibly for the Long Term</h1>
           <p>
-            Sustainability is embedded in how GUE Group builds technology, engineering,
-            and infrastructure solutions for Africa and global markets.
+            Sustainability is embedded in how we deliver solutions across technology, mobility,
+            engineering, real estate, manufacturing, education, and smart agriculture.
           </p>
           <div className="insights-hero-dots" aria-label="Sustainability hero image controls">
             {sustainabilityHeroImages.map((_, index) => (
@@ -150,3 +150,4 @@ const Sustainability = () => {
 };
 
 export default Sustainability;
+

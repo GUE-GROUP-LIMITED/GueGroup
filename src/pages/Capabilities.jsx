@@ -67,8 +67,8 @@ const Capabilities = () => {
           <span className="hero-badge">Our Capabilities</span>
           <h1>Delivering Integrated Solutions</h1>
           <p>
-            GUE Group brings together expertise across digital technology, industrial engineering,
-            and infrastructure to deliver comprehensive solutions for industrial development.
+            GUE GROUP LIMITED brings together expertise across technology, mobility, engineering,
+            infrastructure, education, and smart agriculture to deliver integrated solutions.
           </p>
         </div>
       </section>
@@ -78,8 +78,8 @@ const Capabilities = () => {
           <div className="capabilities-intro animate-on-scroll">
             <h2>What We Build</h2>
             <p>
-              GUE Group's core capabilities enable organizations to modernize operations, accelerate
-              growth, and build competitive advantage through technology and engineering excellence.
+              GUE GROUP LIMITED's core capabilities enable organizations to modernize operations, accelerate
+              growth, and build competitive advantage through cross-sector integration and execution excellence.
             </p>
           </div>
 
@@ -123,3 +123,4 @@ const Capabilities = () => {
 };
 
 export default Capabilities;
+

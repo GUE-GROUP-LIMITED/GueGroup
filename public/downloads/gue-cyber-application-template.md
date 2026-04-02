@@ -1,7 +1,7 @@
 # GUE Cyber Limited — Funding Application Template
 
 Company: GUE Cyber Limited
-Contact: Head, GUE Cyber — cyber@guegroup.example | +234 800 000 0001
+Contact: Head, GUE Cyber Limited — cyber@guegroup.example | +234 800 000 0001
 
 Suggested CAC description:
 GUE Cyber Limited — Information Technology and Cybersecurity services; provision of managed security services, penetration testing, incident response, security training and CBT centre security deployments.

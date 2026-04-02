@@ -1,7 +1,7 @@
 # GUE Realty Limited — Funding Application Template
 
 Company: GUE Realty Limited
-Contact: Head, GUE Realty — realty@guegroup.example | +234 800 000 0003
+Contact: Head, GUE Realty Limited — realty@guegroup.example | +234 800 000 0003
 
 Suggested CAC description:
 GUE Realty Limited — Property development, asset & facilities management and leasing services; undertaking development, sale and management of commercial and residential estate projects.

@@ -22,25 +22,29 @@ const Footer = () => {
         {/* Header Row - Logo and Tagline */}
         <div className="footer-header">
           <Link to="/" className="footer-logo">
-            <img src="/img/logo.png" alt="GUE Group" />
-            <span>GUE<span className="logo-accent">GROUP</span></span>
+            <img src="/img/logo.png" alt="GUE GROUP LIMITED" />
+            <span>GUE GROUP LIMITED</span>
           </Link>
           <div className="footer-tagline">
-            <span>Engineering Africa's Digital and Industrial Future</span>
-            <span>Technology, Engineering and Infrastructure at Scale</span>
+            <span>Building Africa's Integrated Production-to-Distribution Ecosystem</span>
           </div>
         </div>
 
         {/* Main Content */}
         <div className="footer-content">
 
-          {/* Left - Headquarters */}
+          {/* Left - Address and Registration */}
           <div className="footer-subscribe">
-            <h4>GUE Group Headquarters</h4>
-            <p>HVCH+482, Wannune 981107<br />Benue, Nigeria</p>
-            <a href="tel:+2347046952003" className="hq-link">+234 704 695 2003</a>
-            <a href="mailto:info@guegroup.com" className="hq-link">info@guegroup.com</a>
-            <Link to="/contact" className="subscribe-btn">Contact Page</Link>
+            <p>
+              HVCH+482, Wannune 981107, Benue, Nigeria<br />
+              <br />
+              +234 704 695 2003<br />
+              info@guegroup.com<br />
+              <br />
+              GUE GROUP LIMITED<br />
+              RC - 7501599<br />
+              Tax ID - 2520774824861
+            </p>
           </div>
 
           {/* Right - Link Columns */}
@@ -55,7 +59,7 @@ const Footer = () => {
               ) : (
                 <Link to="/#about">About</Link>
               )}
-              <Link to="/businesses">Businesses</Link>
+              <Link to="/sectors">Sectors</Link>
               <Link to="/sustainability">Sustainability</Link>
               <Link to="/investor-relations">Investor Relations</Link>
               <Link to="/contact">Contact</Link>
@@ -70,13 +74,16 @@ const Footer = () => {
               <a href="mailto:info@guegroup.com">Inquiries</a>
             </div>
 
-            {/* Businesses */}
+            {/* Subsidiary Websites */}
             <div className="link-column">
-              <h5>Businesses</h5>
-              <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">GUE Cyber</a>
-              <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering</a>
-              <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty</a>
-              <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">GUE Industries</a>
+              <h5>Subsidiary Websites</h5>
+              <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">GUE Cyber Limited</a>
+              <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering Limited</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Mobility Limited</a>
+              <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty Limited</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Educational Limited</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Smart Farming Ltd</a>
             </div>
 
           </div>
@@ -104,7 +111,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="bottom-copyright">
-            <span>©2026 GUE Group Limited. All rights reserved.</span>
+            <span>©2026 GUE GROUP LIMITED. All rights reserved.</span>
           </div>
         </div>
 

@@ -55,13 +55,13 @@ const Home = () => {
       <section className="hero-section">
         <div className="hero-container">
           <h1 className="hero-headline">
-            Building Africa’s Integrated Industrial & Mobility Ecosystem
+            Building an Integrated Multi-Sector Ecosystem
           </h1>
           <p className="hero-description">
-            <strong>Technology • Engineering • Manufacturing • Mobility • Infrastructure</strong>
+            <strong>Technology • Engineering • Manufacturing • Mobility • Real Estate • Education • Smart Agriculture</strong>
           </p>
           <p className="hero-lead">
-            GUE Group Limited is a multi-sector industrial platform with a strong asset base—land, infrastructure, and operating companies—delivering scalable solutions for Africa’s industrial growth and global competitiveness.
+            We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
           </p>
         </div>
       </section>
@@ -71,12 +71,12 @@ const Home = () => {
         <div className="who-we-are-container">
           <div className="who-we-are-content animate-on-scroll">
             <span className="section-badge">Who We Are</span>
-            <h2>Multi-Sector Platform for Africa’s Growth</h2>
+            <h2>Multi-Sector Platform for Growth</h2>
             <ul>
-              <li>Multi-sector industrial platform across key African growth sectors</li>
+              <li>Multi-sector holding company with fully structured subsidiaries</li>
               <li>Strong asset base: Land, infrastructure & operating companies</li>
               <li>Immediate & scalable revenue streams from diversified operations</li>
-              <li>Pan-African expansion opportunity via AfCFTA</li>
+              <li>Integrated ecosystem from production to distribution across Africa</li>
             </ul>
             <Link to="/about" className="learn-more-btn">
               Learn More About Us
@@ -116,12 +116,12 @@ const Home = () => {
       </section>
 
       {/* Our Businesses / Industries Section */}
-      <section className="businesses-showcase-section">
+      <section className="businesses-showcase-section" id="sectors">
         <div className="businesses-showcase-container">
           <div className="showcase-header animate-on-scroll">
             <span className="section-badge">What We Do</span>
-            <h2>Four Core Operating Businesses</h2>
-            <p>Integrated capabilities across technology, engineering, real estate, and manufacturing</p>
+            <h2>Seven Structured Operating Subsidiaries</h2>
+            <p>Integrated capabilities across technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture</p>
           </div>
 
           <div className="businesses-grid">
@@ -159,7 +159,7 @@ const Home = () => {
           <div className="timeline-header animate-on-scroll">
             <span className="section-badge">Our Journey</span>
             <h2>Building Africa's Future, One Platform at a Time</h2>
-            <p>From our founding in 2010 through today, GUE Group has grown from specialized expertise to an integrated industrial and technology ecosystem</p>
+            <p>From our founding in 2010 through today, GUE GROUP LIMITED has grown from specialized expertise to an integrated industrial and technology ecosystem</p>
           </div>
 
           <div className="timeline-track">
@@ -177,7 +177,7 @@ const Home = () => {
               <div className="timeline-content">
                 <h3>2020</h3>
                 <p className="timeline-business">GUE Engineering Limited</p>
-                <p>Launch of automotive engineering and industrial services division</p>
+                <p>Expansion into engineering services and mobility-linked technical operations</p>
               </div>
             </div>
 
@@ -193,9 +193,9 @@ const Home = () => {
             <div className="timeline-item animate-on-scroll">
               <div className="timeline-dot"></div>
               <div className="timeline-content">
-                <h3>2024</h3>
-                <p className="timeline-business">GUE Industries Limited</p>
-                <p>Launch of integrated manufacturing and industrial operations platform</p>
+                <h3>2026</h3>
+                <p className="timeline-business">GUE Mobility Limited, GUE Industrial Parks Ltd, GUE Educational Limited, GUE Smart Farming Ltd</p>
+                <p>Launch of mobility, industrial infrastructure, education, and smart agriculture subsidiaries</p>
               </div>
             </div>
 
@@ -215,10 +215,10 @@ const Home = () => {
         <div className="strategy-container">
           <div className="strategy-intro animate-on-scroll">
             <span className="strategy-badge">Our Strategic Platforms</span>
-            <h2>Technology, Engineering, and Infrastructure for the Next African Economy</h2>
+            <h2>Integrated Multi-Sector Platforms for the Next African Economy</h2>
             <p>
-              Our mission is to combine innovation, engineering expertise, and strategic infrastructure to
-              build sustainable solutions that power Africa's next generation of industry.
+              Our mission is to combine innovation, engineering expertise, and strategic sector integration
+              to build sustainable solutions that power Africa's next generation of industry.
             </p>
           </div>
 
@@ -229,6 +229,8 @@ const Home = () => {
               <span>Automotive engineering and vehicle refurbishment</span>
               <span>Industrial manufacturing systems</span>
               <span>Mobility and transportation platforms</span>
+              <span>Technical education and workforce development</span>
+              <span>Smart agriculture and agro-industrial systems</span>
               <span>Logistics and industrial infrastructure</span>
               <span>Energy and technology innovation</span>
             </div>
@@ -240,14 +242,14 @@ const Home = () => {
         <div className="strategy-container">
           <div className="strategy-intro animate-on-scroll">
             <span className="strategy-badge">Group Vision</span>
-            <h2>Building a technology, engineering, and infrastructure ecosystem</h2>
+            <h2>Building an integrated multi-sector ecosystem</h2>
             <p>
-              GUE Group is building a technology, engineering, and infrastructure ecosystem
-              designed to support Africa's industrial growth and global competitiveness.
+              GUE GROUP LIMITED is building an integrated multi-sector ecosystem designed to support
+              Africa's industrial growth and global competitiveness.
             </p>
             <p>
-              The group integrates digital intelligence, industrial engineering, and infrastructure
-              development to deliver scalable solutions across multiple sectors.
+              The group integrates technology, mobility, engineering, real estate, manufacturing,
+              education, and smart agriculture to deliver scalable solutions across multiple sectors.
             </p>
             <p>
               Our long-term goal is to develop platforms that support innovation, manufacturing,
@@ -263,3 +265,4 @@ const Home = () => {
 };
 
 export default Home;
+

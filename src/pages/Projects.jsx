@@ -52,7 +52,7 @@ const Projects = () => {
           <span className="hero-badge">Our Projects</span>
           <h1>Delivered Solutions</h1>
           <p>
-            GUE Group delivers integrated solutions across engineering, technology, and infrastructure
+            GUE GROUP LIMITED delivers integrated solutions across engineering, technology, and infrastructure
             that drive growth and industrial development.
           </p>
         </div>
@@ -116,7 +116,8 @@ const Projects = () => {
             <h3>Partnership Opportunities</h3>
             <p>
               Interested in collaborating on projects? We welcome partnerships with organizations
-              seeking technology, engineering, and infrastructure solutions.
+              seeking integrated solutions across technology, mobility, engineering, infrastructure,
+              education, and smart agriculture.
             </p>
             <a href="/#contact" className="cta-button">
               Discuss Your Project
@@ -131,3 +132,4 @@ const Projects = () => {
 };
 
 export default Projects;
+

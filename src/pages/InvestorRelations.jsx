@@ -27,10 +27,10 @@ const InvestorRelations = () => {
   }, []);
 
   const financialHighlights = [
-    { label: 'Operating Businesses', value: '4', trend: 'Growing' },
+    { label: 'Operating Subsidiaries', value: '7', trend: 'Growing' },
     { label: 'Years in Operation', value: '15+', trend: 'Stable' },
     { label: 'Regional Presence', value: 'Africa & Global', trend: 'Expanding' },
-    { label: 'Strategic Platforms', value: '3+', trend: 'Scaling' }
+    { label: 'Strategic Integration Themes', value: '4', trend: 'Scaling' }
   ];
 
   const reports = [
@@ -40,9 +40,10 @@ const InvestorRelations = () => {
   ];
 
   const newsItems = [
-    { title: 'GUE Industries Launches Manufacturing Operations', date: 'March 2026', category: 'Corporate News' },
+    { title: 'GUE Industrial Parks Launches New Infrastructure Program', date: 'March 2026', category: 'Corporate News' },
     { title: 'GUE Realty Completes First Industrial Park Project', date: 'February 2026', category: 'Corporate News' },
-    { title: 'GUE Group Commits to ESG Excellence', date: 'January 2026', category: 'Sustainability' },
+    { title: 'GUE Educational Begins Workforce Upskilling Cohort', date: 'January 2026', category: 'Corporate News' },
+    { title: 'GUE GROUP LIMITED Commits to ESG Excellence', date: 'January 2026', category: 'Sustainability' },
     { title: 'GUE Cyber Expands AI and Cybersecurity Services', date: 'December 2025', category: 'Business News' }
   ];
 
@@ -60,16 +61,34 @@ const InvestorRelations = () => {
       url: 'https://www.gueengineering.com/'
     },
     {
+      name: 'GUE Mobility Limited',
+      sector: 'Mobility & Transport',
+      focus: 'Fleet Platforms, Commercial Transport, Smart Mobility Solutions',
+      url: 'https://www.guegroup.com/'
+    },
+    {
       name: 'GUE Realty Limited',
       sector: 'Real Estate & Infrastructure',
       focus: 'Industrial Real Estate, Property Investment, Logistics Infrastructure',
       url: 'https://www.guerealty.com/'
     },
     {
-      name: 'GUE Industries Limited',
-      sector: 'Industrial Manufacturing',
-      focus: 'Manufacturing Operations, Process Engineering, Plant Setup',
-      url: 'https://www.gueindustries.com/'
+      name: 'GUE Industrial Parks Ltd',
+      sector: 'Industrial Infrastructure',
+      focus: 'Industrial Parks, Manufacturing Clusters, Distribution Infrastructure',
+      url: 'https://www.guegroup.com/'
+    },
+    {
+      name: 'GUE Educational Limited',
+      sector: 'Education & Workforce Development',
+      focus: 'Technical Training, Workforce Upskilling, STEM Initiatives',
+      url: 'https://www.guegroup.com/'
+    },
+    {
+      name: 'GUE Smart Farming Ltd',
+      sector: 'Smart Agriculture',
+      focus: 'Smart Farming Systems, Agro-Industrial Support, Farm Infrastructure',
+      url: 'https://www.guegroup.com/'
     }
   ];
 
@@ -77,13 +96,12 @@ const InvestorRelations = () => {
     <main className="ir-page">
       <Navbar />
 
-      {/* Hero Section */}
       <section className="ir-hero">
         <div className="ir-hero-container">
-          <span className="ir-badge">Investor Relations</span>
+          <span className="section-badge">Investor Relations</span>
           <h1>Building Long-Term Shareholder Value</h1>
           <p>
-            Transparent information about GUE Group's financial performance, corporate governance,
+            Transparent information about GUE GROUP LIMITED's financial performance, corporate governance,
             and strategic direction for investors and stakeholders.
           </p>
         </div>
@@ -94,7 +112,7 @@ const InvestorRelations = () => {
 
           {/* Financial Highlights */}
           <div className="highlights-section animate-on-scroll">
-            <div className="highlights-header">
+            <div className="ir-section-header">
               <span className="section-badge">Key Metrics</span>
               <h2>Financial Highlights</h2>
             </div>
@@ -111,13 +129,13 @@ const InvestorRelations = () => {
 
           {/* Corporate Structure */}
           <div className="structure-section animate-on-scroll">
-            <div className="structure-header">
+            <div className="ir-section-header">
               <span className="section-badge">Portfolio</span>
               <h2>Group Corporate Structure</h2>
             </div>
             <div className="structure-node">
               <span className="node-label">Holding Company</span>
-              <strong>GUE Group Limited</strong>
+              <strong>GUE GROUP LIMITED</strong>
             </div>
             <div className="businesses-grid">
               {businesses.map((business, idx) => (
@@ -135,36 +153,25 @@ const InvestorRelations = () => {
 
           {/* Financial Reports */}
           <div className="reports-section animate-on-scroll">
-            <div className="reports-header">
+            <div className="ir-section-header">
               <span className="section-badge">Financial Reports</span>
               <h2>Annual & Interim Reports</h2>
-              <p>Download our latest financial reports and corporate disclosures</p>
+              <p>Financial reports are available upon request</p>
             </div>
-            <div className="reports-list">
-              {reports.map((report, idx) => (
-                <div key={idx} className="report-item">
-                  <div className="report-info">
-                    <span className="report-year">{report.year}</span>
-                    <h3>{report.title}</h3>
-                    <div className="report-meta">
-                      <span className="report-type">{report.type}</span>
-                      <span className="report-date">{report.date}</span>
-                    </div>
-                  </div>
-                  <a href="#" className="report-download">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                      <path d="M12 2V14M12 14L7 9M12 14L17 9M2 16V20C2 21.1046 2.89543 22 4 22H20C21.1046 22 22 21.1046 22 20V16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                    Download
-                  </a>
-                </div>
-              ))}
+            <div className="reports-coming-soon">
+              <p>
+                For access to financial reports, quarterly statements, and investor documentation,
+                please contact our Investor Relations team.
+              </p>
+              <Link to="/contact" className="reports-request-btn">
+                Request Financial Reports
+              </Link>
             </div>
           </div>
 
           {/* Corporate Governance */}
           <div className="governance-section animate-on-scroll">
-            <div className="governance-header">
+            <div className="ir-section-header">
               <span className="section-badge">Corporate Governance</span>
               <h2>Board & Governance</h2>
             </div>
@@ -192,24 +199,15 @@ const InvestorRelations = () => {
             </div>
           </div>
 
-          {/* News & Events */}
+          {/* News & Events - Coming Soon */}
           <div className="news-section animate-on-scroll">
-            <div className="news-header">
+            <div className="ir-section-header">
               <span className="section-badge">News & Events</span>
               <h2>Latest Updates</h2>
-              <p>Stay informed about GUE Group announcements and corporate milestones</p>
+              <p>Coming Soon</p>
             </div>
-            <div className="news-list">
-              {newsItems.map((news, idx) => (
-                <div key={idx} className="news-item">
-                  <div className="news-date">{news.date}</div>
-                  <div className="news-content">
-                    <span className="news-category">{news.category}</span>
-                    <h3>{news.title}</h3>
-                  </div>
-                  <div className="news-arrow">→</div>
-                </div>
-              ))}
+            <div className="coming-soon-placeholder">
+              <p>Latest updates and announcements will be available here soon.</p>
             </div>
           </div>
 
@@ -247,3 +245,4 @@ const InvestorRelations = () => {
 };
 
 export default InvestorRelations;
+

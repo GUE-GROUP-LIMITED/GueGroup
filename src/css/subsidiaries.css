@@ -560,6 +560,23 @@
     text-align: center;
 }
 
+.sectors-cta {
+    background: linear-gradient(135deg, #0f172a 0%, #1f2937 52%, #0f766e 100%);
+}
+
+.sectors-cta .cta-primary {
+    color: #0f172a;
+}
+
+.sectors-cta .cta-outline {
+    border-color: rgba(255, 255, 255, 0.42);
+}
+
+.sectors-cta .cta-outline:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.62);
+}
+
 .page-cta-inner h3 {
     font-size: clamp(1.75rem, 3vw, 2.25rem);
     font-weight: 700;

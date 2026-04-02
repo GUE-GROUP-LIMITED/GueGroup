@@ -1,11 +1,11 @@
-# GUE Group — ESG Baseline (Draft)
+# GUE GROUP LIMITED — ESG Baseline (Draft)
 
 Date: 12 November 2025
 Version: 0.1 (Draft)
 
 ## Executive summary
 
-GUE Group is a newly formed diversified holding company supporting specialist subsidiaries with established operating histories. This draft baseline sets out a concise starting point for our environmental, social and governance (ESG) work across the Group. It documents current measurable indicators where available, identifies immediate priority pilots, and establishes a short public reporting cadence.
+GUE GROUP LIMITED is a registered multi-sector holding company supporting structured subsidiaries with established and scaling operating activities. This draft baseline sets out a concise starting point for our environmental, social and governance (ESG) work across the Group. It documents current measurable indicators where available, identifies immediate priority pilots, and establishes a short public reporting cadence.
 
 ### One-paragraph commitment (hero)
 
@@ -19,7 +19,7 @@ We commit to practical, measurable ESG action across our subsidiaries — priori
 
 ## Scope and approach
 
-Scope: Group-level baseline using subsidiary records where available (GUE Cyber, GUE Engineering, GUE Realty). The baseline covers:
+Scope: Group-level baseline using subsidiary records where available (GUE Cyber Limited, GUE Engineering Limited, GUE Realty Limited, GUE Mobility Limited, GUE Industrial Parks Ltd, GUE Educational Limited, GUE Smart Farming Ltd). The baseline covers:
 
 - Environmental: energy use proxies (electricity bills, number of sites, LED retrofit potential), materials and waste where available.
 - Social: employees trained, community engagement activities, employment practices.
@@ -37,9 +37,9 @@ Approach: compile subsidiary data, perform light audits for each pilot site, and
 
 ## Planned pilots (next 90 days)
 
-1. GUE Cyber — Secure & Green Hosting: audit hosting, enable energy-efficient configuration, provide a security checklist to two client sites. (Budget: USD 3–5k)
-2. GUE Engineering — Energy Efficiency Retrofit: LED retrofit + simple controls on a small site; measure energy savings and ROI. (Budget: USD 5–20k)
-3. GUE Realty — Green Site Feasibility: feasibility study for sustainable site design and community benefits. (Budget: USD 5–15k)
+1. GUE Cyber Limited — Secure & Green Hosting: audit hosting, enable energy-efficient configuration, provide a security checklist to two client sites. (Budget: USD 3–5k)
+2. GUE Engineering Limited — Energy Efficiency Retrofit: LED retrofit + simple controls on a small site; measure energy savings and ROI. (Budget: USD 5–20k)
+3. GUE Realty Limited — Green Site Feasibility: feasibility study for sustainable site design and community benefits. (Budget: USD 5–15k)
 
 ## Next steps and timeline
 

@@ -4,7 +4,8 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppBody from "./components/layout/AppBody";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Businesses from "./pages/Subsidiaries";
+import Sectors from "./pages/Sectors";
+import Subsidiaries from "./pages/Subsidiaries";
 import Sustainability from "./pages/Sustainability";
 import InvestorRelations from "./pages/InvestorRelations";
 import Careers from "./pages/Careers";
@@ -24,11 +25,12 @@ const UILayout = () => {
           <Route index element={<Home />} />
         </Route>
         <Route path="about" element={<About />} />
-        <Route path="businesses" element={<Businesses />} />
-        <Route path="subsidiaries" element={<Businesses />} />
-        <Route path="platforms" element={<Businesses />} />
-        <Route path="capabilities" element={<Businesses />} />
-        <Route path="projects" element={<Businesses />} />
+        <Route path="sectors" element={<Sectors />} />
+        <Route path="businesses" element={<Sectors />} />
+        <Route path="subsidiaries" element={<Sectors />} />
+        <Route path="platforms" element={<Subsidiaries />} />
+        <Route path="capabilities" element={<Subsidiaries />} />
+        <Route path="projects" element={<Subsidiaries />} />
         <Route path="sustainability" element={<Sustainability />} />
         <Route path="insights" element={<Sustainability />} />
         <Route path="investor-relations" element={<InvestorRelations />} />

@@ -43,49 +43,19 @@ const Contact = () => {
       <section className="contact-content">
         <div className="contact-container">
           <div className="contact-grid">
-            {/* Left Side - Contact Info */}
+            {/* Left Side - Map */}
             <div className="contact-info-section animate-on-scroll">
-              <h2>Get in Touch</h2>
-
-              <div className="contact-card">
-                <h3>Corporate Office</h3>
-                <div className="contact-detail">
-                  <span className="label">Address</span>
-                  <p>HVCH+482, Wannune 981107<br />Benue, Nigeria</p>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Phone</span>
-                  <a href="tel:+2347046952003">+234 704 695 2003</a>
-                  <span className="note">Mon-Fri, 9AM - 6PM WAT</span>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Email</span>
-                  <a href="mailto:info@guegroup.com">info@guegroup.com</a>
-                </div>
-              </div>
-
-              <div className="contact-card">
-                <h3>Specific Inquiries</h3>
-                <div className="contact-detail">
-                  <span className="label">Partnerships</span>
-                  <a href="mailto:partnerships@guegroup.com">partnerships@guegroup.com</a>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Investment</span>
-                  <a href="mailto:investment@guegroup.com">investment@guegroup.com</a>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Investor Relations</span>
-                  <a href="mailto:investorrelations@guegroup.com">investorrelations@guegroup.com</a>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Careers</span>
-                  <a href="mailto:careers@guegroup.com">careers@guegroup.com</a>
-                </div>
-                <div className="contact-detail">
-                  <span className="label">Support</span>
-                  <a href="mailto:support@guegroup.com">support@guegroup.com</a>
-                </div>
+              <h2>Our Location</h2>
+              <div className="contact-map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.4370000000002!2d8.8791214!3d7.5706547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105a0d00562206df%3A0xb7d16a7cb60abbf7!2sChief%20Magistrate%20Court!5e0!3m2!1sen!2sgb!4v1234567890"
+                  width="100%"
+                  height="400"
+                  style={{ border: 0 }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
 

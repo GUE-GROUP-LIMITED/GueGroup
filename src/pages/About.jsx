@@ -44,7 +44,7 @@ const About = () => {
       name: "Oglaya Jensen",
       role: "Founding Partner & Non-Executive Director",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Founding partner of GUE Group with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective and a passion for building sustainable, people-focused businesses.",
+      bio: "Founding partner of GUE GROUP LIMITED with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective and a passion for building sustainable, people-focused businesses.",
       linkedin: "https://www.linkedin.com/in/oglaya-jensen-1a8578151/",
       level: "Governance"
     },
@@ -75,35 +75,49 @@ const About = () => {
       name: "Anongo Mkende",
       role: "Managing Director / Head of Cyber",
       image: "/Team/Anongo-Mkende.jpeg",
-      bio: "ICT, Software, and Cybersecurity — Gue Cyber Limited",
+      bio: "ICT, Software, and Cybersecurity — GUE Cyber Limited",
       level: "Operational"
     },
     {
       name: "To be appointed",
       role: "Managing Director / Head of Mobility",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Mobility Solutions and Transport — Gue Mobility Limited",
+      bio: "Mobility Solutions and Transport — GUE Mobility Limited",
       level: "Operational"
     },
     {
       name: "To be appointed",
       role: "Managing Director / Head of Engineering",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Technical Support and Infrastructure — Gue Engineering Limited",
+      bio: "Technical Support and Infrastructure — GUE Engineering Limited",
       level: "Operational"
     },
     {
       name: "To be appointed",
       role: "Managing Director / Head of Realty",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Real Estate and Consultancy — Gue Realty Ltd",
+      bio: "Real Estate and Consultancy — GUE Realty Limited",
       level: "Operational"
     },
     {
       name: "To be appointed",
       role: "General Manager",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "General Trade and Group Services — Gue Industries (Core)",
+      bio: "Industrial Infrastructure and Manufacturing Clusters — GUE Industrial Parks Ltd",
+      level: "Operational"
+    },
+    {
+      name: "To be appointed",
+      role: "Managing Director / Head of Education",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Education and Workforce Development — GUE Educational Limited",
+      level: "Operational"
+    },
+    {
+      name: "To be appointed",
+      role: "Managing Director / Head of Smart Agriculture",
+      image: "/img/blank-profile-picture-973460_960_720.webp",
+      bio: "Smart Agriculture and Agro-Industrial Platforms — GUE Smart Farming Ltd",
       level: "Operational"
     }
   ];
@@ -136,13 +150,13 @@ const About = () => {
                   <span className="about-badge">About Us</span>
                 </div>
                 <h1 className="about-main-title">
-                  Building Africa’s Integrated Industrial & Mobility Ecosystem
+                  Building an Integrated Multi-Sector Ecosystem
                 </h1>
                 <p className="about-lead">
-                  <strong>Technology • Engineering • Manufacturing • Mobility • Infrastructure</strong>
+                  <strong>Technology • Engineering • Manufacturing • Mobility • Real Estate • Education • Smart Agriculture</strong>
                 </p>
                 <p className="about-secondary">
-                  GUE Group Limited is a multi-sector industrial platform with a strong asset base—land, infrastructure, and operating companies—delivering scalable solutions for Africa’s industrial growth and global competitiveness.
+                  We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
                 </p>
                 <div className="about-features">
                   <div className="feature-item">
@@ -151,7 +165,7 @@ const About = () => {
                         <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </div>
-                    <span>Multi-sector platform: Cybersecurity, Mobility, Engineering, Real Estate, Education</span>
+                    <span>Structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture</span>
                   </div>
                   <div className="feature-item">
                     <div className="feature-check">
@@ -185,7 +199,7 @@ const About = () => {
               <div className="value-number">01</div>
               <div className="value-info">
                 <h3>Mission</h3>
-                <p>To provide technology, engineering, and infrastructure solutions that meet practical development needs and improve quality of life.</p>
+                <p>To provide integrated multi-sector solutions across technology, mobility, engineering, infrastructure, education, and smart agriculture that meet practical development needs and improve quality of life.</p>
               </div>
             </div>
             <div className="value-box">
@@ -382,7 +396,7 @@ const About = () => {
         {/* CTA Section */}
         <div className="about-cta animate-on-scroll">
           <div className="cta-inner">
-            <h2>Ready to partner with <span className="highlight">GUE Group?</span></h2>
+            <h2>Ready to partner with <span className="highlight">GUE GROUP LIMITED?</span></h2>
             <p>
               Whether you need cybersecurity expertise, engineering solutions, or sustainable real estate development,
               our portfolio companies are ready to deliver exceptional results.
@@ -391,8 +405,8 @@ const About = () => {
               <Link to="/contact" className="cta-primary">
                 Contact Us Today
               </Link>
-              <Link to="/businesses" className="cta-secondary">
-                View All Businesses
+              <Link to="/sectors" className="cta-secondary">
+                View All Sectors
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                   <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -409,3 +423,4 @@ const About = () => {
 };
 
 export default About;
+

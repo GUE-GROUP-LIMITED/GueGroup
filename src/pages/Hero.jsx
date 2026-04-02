@@ -19,15 +19,16 @@ const Hero = () => {
           </h1>
 
           <p className="hero-description">
-            GUE Group is a technology, engineering, and infrastructure group
+            GUE GROUP LIMITED is a multi-sector holding company
             building scalable solutions for Africa and global markets through
-            digital systems, industrial engineering, and strategic infrastructure.
+            digital systems, mobility, engineering, industrial infrastructure,
+            education, and smart agriculture.
           </p>
 
           {/* CTA Buttons */}
           <div className="hero-buttons">
-            <Link to="/businesses" className="btn-quote">
-              Businesses
+            <Link to="/sectors" className="btn-quote">
+              Sectors
             </Link>
             <Link to="/contact" className="btn-video">
               Contact Us

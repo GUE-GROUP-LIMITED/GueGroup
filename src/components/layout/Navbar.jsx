@@ -83,8 +83,8 @@ const Navbar = () => {
     <nav className={isScrolled ? 'scrolled' : ''}>
       <div className="nav-container">
         <Link to="/" className="brand" onClick={closeMenu}>
-          <img src="/img/logo.png" alt="GUE Group Logo" />
-          <span>GUE Group</span>
+          <img src="/img/logo.png" alt="GUE GROUP" />
+          <span>GUE GROUP</span>
         </Link>
 
         {/* Hamburger Menu Button */}
@@ -124,7 +124,7 @@ const Navbar = () => {
               <span
                 className="dropdown-arrow-btn"
                 aria-label="Toggle About submenu"
-                onClick={(e) => { e.preventDefault(); e.stopPropagation(); setIsAboutOpen(v => !v); }}
+                onClick={(e) => { e.preventDefault(); e.stopPropagation(); setIsAboutOpen((value) => !value); }}
               >
                 <svg className="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -145,11 +145,11 @@ const Navbar = () => {
           </div>
 
           <Link
-            to="/businesses"
-            className={`nav-item ${isActiveNavItem('/businesses') ? 'active' : ''}`}
+            to="/sectors"
+            className={`nav-item ${location.pathname === '/sectors' ? 'active' : ''}`}
             onClick={closeMenu}
           >
-            <span className="nav-text">Businesses</span>
+            <span className="nav-text">Sectors</span>
           </Link>
 
           <Link
@@ -165,7 +165,7 @@ const Navbar = () => {
             className={`nav-item ${location.pathname === '/investor-relations' ? 'active' : ''}`}
             onClick={closeMenu}
           >
-            <span className="nav-text">Investor Relations</span>
+            <span className="nav-text">Investors</span>
           </Link>
 
           <Link

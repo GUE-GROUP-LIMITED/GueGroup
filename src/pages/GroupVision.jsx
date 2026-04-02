@@ -11,9 +11,9 @@ const GroupVision = () => {
       <section className="vision-hero">
         <div className="vision-container">
           <span className="vision-badge">About • Group Vision</span>
-          <h1>Building Africa’s Integrated Industrial & Mobility Ecosystem</h1>
+          <h1>Building an Integrated Multi-Sector Ecosystem</h1>
           <p>
-            GUE Group Limited is a multi-sector industrial platform integrating technology, engineering, manufacturing, mobility, and infrastructure to deliver scalable solutions for Africa’s growth.
+            We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
           </p>
           <p>
             Our end-to-end ecosystem provides full value chain control from production to distribution across Africa, leveraging strong assets and diversified operations.
@@ -27,16 +27,15 @@ const GroupVision = () => {
       <section className="vision-content">
         <div className="vision-container">
           <div className="vision-section">
-            <h2>Future Strategic Platforms</h2>
+            <h2>Strategic Platforms</h2>
             <p>
-              The following strategic platforms represent the long-term expansion initiatives of
-              GUE Group. These platforms will drive innovation, industrial development, and
-              infrastructure growth.
+              These strategic platforms represent the group's scale agenda across talent,
+              production, logistics, and sector integration.
             </p>
 
             <div className="platform-grid">
               <article className="platform-card">
-                <h3>GUE Mobility</h3>
+                <h3>GUE Mobility Limited</h3>
                 <p>Development of mobility systems and transport solutions including:</p>
                 <ul>
                   <li>Fleet management platforms</li>
@@ -47,28 +46,28 @@ const GroupVision = () => {
               </article>
 
               <article className="platform-card">
-                <h3>GUE Manufacturing</h3>
-                <p>Development of manufacturing capabilities including:</p>
+                <h3>GUE Smart Farming Ltd</h3>
+                <p>Smart agriculture development including:</p>
                 <ul>
-                  <li>Vehicle assembly</li>
-                  <li>Industrial equipment fabrication</li>
-                  <li>Mechanical and industrial manufacturing</li>
-                  <li>Engineering production systems</li>
+                  <li>Smart cultivation systems</li>
+                  <li>Agro-processing support</li>
+                  <li>Farm infrastructure modernization</li>
+                  <li>Agri-distribution integration</li>
                 </ul>
               </article>
 
               <article className="platform-card">
-                <h3>GUE Energy</h3>
-                <p>Future development of energy technologies including:</p>
+                <h3>GUE Educational Limited</h3>
+                <p>Education and workforce platforms including:</p>
                 <ul>
-                  <li>Electric mobility infrastructure</li>
-                  <li>Battery systems</li>
-                  <li>Clean energy technology platforms</li>
+                  <li>Technical and vocational training</li>
+                  <li>Workforce upskilling programs</li>
+                  <li>STEM and digital education pathways</li>
                 </ul>
               </article>
 
               <article className="platform-card">
-                <h3>GUE Industrial Park</h3>
+                <h3>GUE Industrial Parks Ltd</h3>
                 <p>Development of industrial infrastructure including:</p>
                 <ul>
                   <li>Industrial parks</li>
@@ -80,8 +79,7 @@ const GroupVision = () => {
             </div>
 
             <p className="platform-note">
-              These platforms are currently under development and represent the long-term strategic
-              direction of the group.
+              These platforms represent core engines of the group's long-term strategic direction.
             </p>
           </div>
 
@@ -97,17 +95,20 @@ const GroupVision = () => {
                 <ul>
                   <li>GUE Cyber Limited (Digital Systems)</li>
                   <li>GUE Engineering Limited (Engineering and Mobility)</li>
-                  <li>GUE Realty Ltd (Infrastructure and Real Estate)</li>
-                  <li>GUE Industries Limited (Manufacturing and Process Operations)</li>
+                  <li>GUE Realty Limited (Infrastructure and Real Estate)</li>
+                  <li>GUE Mobility Limited (Fleet and Transport Solutions)</li>
+                  <li>GUE Industrial Parks Ltd (Industrial Infrastructure)</li>
+                  <li>GUE Educational Limited (Education and Workforce Development)</li>
+                  <li>GUE Smart Farming Ltd (Smart Agriculture)</li>
                 </ul>
               </div>
               <div>
-                <h3>Future Strategic Platforms</h3>
+                <h3>Strategic Integration Themes</h3>
                 <ul>
-                  <li>GUE Mobility</li>
-                  <li>GUE Manufacturing</li>
-                  <li>GUE Energy</li>
-                  <li>GUE Industrial Park</li>
+                  <li>Production-to-distribution integration</li>
+                  <li>Industrial talent and education pipelines</li>
+                  <li>Mobility-enabled commerce and logistics</li>
+                  <li>Smart agriculture and food systems</li>
                 </ul>
               </div>
             </div>
@@ -121,3 +122,4 @@ const GroupVision = () => {
 };
 
 export default GroupVision;
+

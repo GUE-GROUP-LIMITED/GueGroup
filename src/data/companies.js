@@ -1,4 +1,4 @@
-// GUE Group Subsidiaries Registry with Industry Images
+// GUE Group Subsidiaries Registry
 const companies = [
   {
     name: 'GUE Cyber Limited',
@@ -53,6 +53,32 @@ const companies = [
     url: 'https://www.gueengineering.com/'
   },
   {
+    name: 'GUE Mobility Limited',
+    slug: 'gue-mobility',
+    founded: 'Est. 2026',
+    category: 'Mobility',
+    stage: 'Scaling',
+    tagline: 'Fleet, Transport and Smart Mobility Platforms',
+    description: 'Delivers mobility systems, fleet optimization, and transport solutions that improve logistics performance, asset utilization, and movement of goods and people.',
+    image: 'https://images.pexels.com/photos/2226458/pexels-photo-2226458.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Modern fleet and transport corridor supporting mobility and logistics operations',
+    services: [
+      'Fleet Management Solutions',
+      'Vehicle Refurbishment Programs',
+      'Commercial Transport Operations',
+      'Smart Mobility Systems',
+      'Mobility Infrastructure Advisory'
+    ],
+    keyStats: [
+      { label: 'Operational Focus', value: 'Mobility' },
+      { label: 'Growth Stage', value: 'Scaling' },
+      { label: 'Coverage', value: 'Regional' }
+    ],
+    specialization: 'Mobility Systems and Transport Operations',
+    logo: '/img/logo.png',
+    url: 'https://www.guegroup.com/'
+  },
+  {
     name: 'GUE Realty Limited',
     slug: 'gue-realty',
     founded: 'Est. 2025',
@@ -60,7 +86,7 @@ const companies = [
     stage: 'Growing',
     tagline: 'Infrastructure, Real Estate and Industrial Development',
     description: 'Provides infrastructure and real estate services that support long-term industrial growth, logistics readiness, and strategic land and asset development across key markets.',
-    image: 'https://images.pexels.com/photos/3944441/pexels-photo-3944441.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600&q=80',
     imageAlt: 'Modern industrial park and real estate development with infrastructure and logistics facilities',
     services: [
       'Industrial Real Estate Development',
@@ -79,29 +105,82 @@ const companies = [
     url: 'https://www.guerealty.com/'
   },
   {
-    name: 'GUE Industries Limited',
-    slug: 'gue-industries',
+    name: 'GUE Industrial Parks Ltd',
+    slug: 'gue-industrial-parks',
     founded: 'Est. 2026',
-    category: 'Manufacturing',
+    category: 'Infrastructure',
     stage: 'Scaling',
-    tagline: 'Industrial Manufacturing and Process Operations',
-    description: 'Builds and operates industrial production capabilities that support manufacturing value chains, process reliability, and long-term supply resilience.',
+    tagline: 'Industrial Parks, Clusters and Production Infrastructure',
+    description: 'Develops industrial parks and production infrastructure that connect manufacturing, warehousing, and distribution capabilities across strategic growth corridors.',
     image: 'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Manufacturing floor with industrial machinery, assembly production, and process operations',
+    imageAlt: 'Industrial park infrastructure with logistics, warehousing, and production facilities',
     services: [
-      'Industrial Manufacturing Operations',
-      'Process Engineering and Optimization',
-      'Plant Setup and Technical Support',
-      'Industrial Supply and Distribution'
+      'Industrial Park Development',
+      'Manufacturing Cluster Planning',
+      'Logistics and Warehousing Infrastructure',
+      'Production and Utility Infrastructure',
+      'Industrial Land and Asset Management'
     ],
     keyStats: [
       { label: 'Projects Delivered', value: '3+' },
-      { label: 'Operational Focus', value: 'Manufacturing' },
+      { label: 'Operational Focus', value: 'Industrial Infrastructure' },
       { label: 'Growth Stage', value: 'Scaling' }
     ],
-    specialization: 'Industrial Manufacturing and Production Systems',
+    specialization: 'Industrial Infrastructure and Distribution Networks',
     logo: '/img/logo.png',
-    url: 'https://www.gueindustries.com/'
+    url: 'https://www.guegroup.com/'
+  },
+  {
+    name: 'GUE Educational Limited',
+    slug: 'gue-educational',
+    founded: 'Est. 2026',
+    category: 'Education',
+    stage: 'Growing',
+    tagline: 'Technical Education and Workforce Development',
+    description: 'Builds education and training systems that develop technical talent, accelerate workforce readiness, and support long-term industrial competitiveness.',
+    image: 'https://images.pexels.com/photos/5427659/pexels-photo-5427659.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Students and technical educators in a modern learning and training environment',
+    services: [
+      'Technical and Vocational Education',
+      'Workforce Upskilling Programs',
+      'STEM Curriculum Partnerships',
+      'Digital Skills Development',
+      'Industry Readiness Certification'
+    ],
+    keyStats: [
+      { label: 'Operational Focus', value: 'Education' },
+      { label: 'Growth Stage', value: 'Growing' },
+      { label: 'Coverage', value: 'Regional' }
+    ],
+    specialization: 'Education Systems and Capacity Development',
+    logo: '/img/logo.png',
+    url: 'https://www.guegroup.com/'
+  },
+  {
+    name: 'GUE Smart Farming Ltd',
+    slug: 'gue-smart-farming',
+    founded: 'Est. 2026',
+    category: 'Agriculture',
+    stage: 'Growing',
+    tagline: 'Smart Agriculture and Agro-Industrial Value Chains',
+    description: 'Advances smart farming through modern cultivation systems, agro-processing enablement, and data-driven agricultural operations for food and industrial supply chains.',
+    image: 'https://images.pexels.com/photos/2286895/pexels-photo-2286895.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    imageAlt: 'Smart agriculture operations with modern farming systems and food production',
+    services: [
+      'Smart Farming Systems',
+      'Agro-Industrial Production Support',
+      'Agricultural Data and Monitoring',
+      'Irrigation and Farm Infrastructure',
+      'Farm-to-Market Distribution Enablement'
+    ],
+    keyStats: [
+      { label: 'Operational Focus', value: 'Smart Agriculture' },
+      { label: 'Growth Stage', value: 'Growing' },
+      { label: 'Coverage', value: 'Regional' }
+    ],
+    specialization: 'Smart Agriculture and Agro-Industrial Systems',
+    logo: '/img/logo.png',
+    url: 'https://www.guegroup.com/'
   }
 ];
 

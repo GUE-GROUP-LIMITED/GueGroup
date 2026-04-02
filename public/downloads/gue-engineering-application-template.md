@@ -1,7 +1,7 @@
 # GUE Engineering Limited — Funding Application Template
 
 Company: GUE Engineering Limited
-Contact: Head, GUE Engineering — engineering@guegroup.example | +234 800 000 0002
+Contact: Head, GUE Engineering Limited — engineering@guegroup.example | +234 800 000 0002
 
 Suggested CAC description:
 GUE Engineering Limited — Engineering, systems integration, automation and professional IT training; provision of design, automation, software development and technical training services.

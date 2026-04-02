@@ -81,6 +81,13 @@
   font-size: 1.5rem;
 }
 
+.contact-map {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  height: 400px;
+}
+
 .contact-card {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
@@ -243,6 +250,10 @@
   .contact-form-section,
   .contact-card {
     padding: 18px;
+  }
+
+  .contact-map {
+    height: 300px;
   }
 
   .submit-button {
