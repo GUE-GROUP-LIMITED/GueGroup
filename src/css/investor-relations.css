@@ -1,9 +1,9 @@
 /* ===== INVESTOR RELATIONS PAGE ===== */
 
 :root {
-    --primary-accent: #7c3aed;
-    --primary-dark: #6d28d9;
-    --primary-light: #ede9fe;
+    --primary-accent: #0f766e;
+    --primary-dark: #0b1f3a;
+    --primary-light: #e6f7f5;
     --teal-accent: #14b8a6;
     --orange-accent: #f59e0b;
     --text-dark: #1a1a2e;
@@ -46,7 +46,7 @@
 
 .ir-hero .section-badge {
     display: inline-block;
-    background: rgba(20, 184, 166, 0.15);
+    background: rgba(15, 118, 110, 0.14);
     color: var(--teal-accent);
     padding: 8px 16px;
     border-radius: 50px;
@@ -135,7 +135,7 @@
 
 .highlight-card:hover {
     border-color: var(--primary-accent);
-    box-shadow: 0 12px 32px rgba(124, 58, 237, 0.12);
+    box-shadow: 0 12px 32px rgba(15, 118, 110, 0.12);
 }
 
 .highlight-value {
@@ -178,7 +178,7 @@
 }
 
 .highlight-trend.scaling {
-    background: rgba(124, 58, 237, 0.15);
+    background: rgba(15, 118, 110, 0.14);
     color: var(--primary-accent);
 }
 
@@ -214,13 +214,13 @@
     font-weight: 700;
 }
 
-.businesses-grid {
+.subsidiaries-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 24px;
 }
 
-.business-card {
+.subsidiary-card {
     background: var(--bg-white);
     border: 2px solid var(--border-light);
     border-radius: 16px;
@@ -228,13 +228,13 @@
     transition: all 0.3s ease;
 }
 
-.business-card:hover {
+.subsidiary-card:hover {
     border-color: var(--primary-accent);
     transform: translateY(-4px);
-    box-shadow: 0 16px 40px rgba(124, 58, 237, 0.12);
+    box-shadow: 0 16px 40px rgba(15, 118, 110, 0.12);
 }
 
-.business-sector {
+.subsidiary-sector {
     display: inline-block;
     font-size: 0.75rem;
     font-weight: 700;
@@ -245,21 +245,21 @@
     margin-bottom: 12px;
 }
 
-.business-card h3 {
+.subsidiary-card h3 {
     font-size: 1.2rem;
     font-weight: 700;
     color: var(--text-dark);
     margin: 12px 0 8px;
 }
 
-.business-card p {
+.subsidiary-card p {
     font-size: 0.95rem;
     color: var(--text-gray);
     line-height: 1.6;
     margin: 0 0 16px;
 }
 
-.business-link {
+.subsidiary-link {
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -270,7 +270,7 @@
     transition: gap 0.2s ease;
 }
 
-.business-link:hover {
+.subsidiary-link:hover {
     gap: 10px;
 }
 
@@ -298,7 +298,7 @@
 
 .report-item:hover {
     border-color: var(--primary-accent);
-    box-shadow: 0 8px 24px rgba(124, 58, 237, 0.08);
+    box-shadow: 0 8px 24px rgba(15, 118, 110, 0.08);
 }
 
 .report-info {
@@ -406,7 +406,7 @@
 .governance-card:hover {
     border-color: var(--primary-accent);
     transform: translateY(-4px);
-    box-shadow: 0 16px 40px rgba(124, 58, 237, 0.12);
+    box-shadow: 0 16px 40px rgba(15, 118, 110, 0.12);
 }
 
 .governance-card h3 {
@@ -463,7 +463,7 @@
 
 .news-item:hover {
     border-color: var(--primary-accent);
-    box-shadow: 0 8px 24px rgba(124, 58, 237, 0.08);
+    box-shadow: 0 8px 24px rgba(15, 118, 110, 0.08);
 }
 
 .news-date {
@@ -599,7 +599,7 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .businesses-grid {
+    .subsidiaries-grid {
         grid-template-columns: 1fr;
     }
 

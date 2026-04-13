@@ -1,9 +1,9 @@
 /* Subsidiaries Page - Modern Clean Design */
 :root {
-    --primary-purple: #7c3aed;
-    --primary-purple-light: #ede9fe;
-    --teal-primary: #1a9a9a;
-    --teal-light: #e6f7f7;
+    --primary-purple: #0f766e;
+    --primary-purple-light: #e6f7f5;
+    --teal-primary: #0f2747;
+    --teal-light: #e8eef5;
     --blue-accent: #3b82f6;
     --orange-accent: #f59e0b;
     --green-accent: #10b981;
@@ -49,8 +49,8 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.15), transparent 50%),
-        radial-gradient(circle at 20% 80%, rgba(26, 154, 154, 0.1), transparent 50%);
+    background: radial-gradient(circle at 80% 20%, rgba(15, 118, 110, 0.14), transparent 50%),
+        radial-gradient(circle at 20% 80%, rgba(15, 39, 71, 0.1), transparent 50%);
     pointer-events: none;
 }
 
@@ -554,7 +554,7 @@
 
 /* ===== PAGE CTA ===== */
 .page-cta {
-    background: linear-gradient(135deg, var(--primary-purple), #6d28d9);
+    background: linear-gradient(135deg, var(--primary-purple), #0f2747);
     border-radius: 32px;
     padding: 80px 60px;
     text-align: center;

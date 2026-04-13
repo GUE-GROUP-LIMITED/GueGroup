@@ -33,21 +33,7 @@ const InvestorRelations = () => {
     { label: 'Strategic Integration Themes', value: '4', trend: 'Scaling' }
   ];
 
-  const reports = [
-    { year: '2026', title: 'Interim Report Q1 2026', type: 'Financial Report', date: 'March 2026' },
-    { year: '2025', title: 'Annual Report & Accounts 2025', type: 'Annual Report', date: 'February 2026' },
-    { year: '2025', title: 'Sustainability Report 2025', type: 'ESG Report', date: 'February 2026' },
-  ];
-
-  const newsItems = [
-    { title: 'GUE Industrial Parks Launches New Infrastructure Program', date: 'March 2026', category: 'Corporate News' },
-    { title: 'GUE Realty Completes First Industrial Park Project', date: 'February 2026', category: 'Corporate News' },
-    { title: 'GUE Educational Begins Workforce Upskilling Cohort', date: 'January 2026', category: 'Corporate News' },
-    { title: 'GUE GROUP LIMITED Commits to ESG Excellence', date: 'January 2026', category: 'Sustainability' },
-    { title: 'GUE Cyber Expands AI and Cybersecurity Services', date: 'December 2025', category: 'Business News' }
-  ];
-
-  const businesses = [
+  const subsidiaries = [
     {
       name: 'GUE Cyber Limited',
       sector: 'Cybersecurity & Digital Systems',
@@ -76,7 +62,7 @@ const InvestorRelations = () => {
       name: 'GUE Industrial Parks Ltd',
       sector: 'Industrial Infrastructure',
       focus: 'Industrial Parks, Manufacturing Clusters, Distribution Infrastructure',
-      url: 'https://www.guegroup.com/'
+      url: 'https://www.gueindustries.com/'
     },
     {
       name: 'GUE Educational Limited',
@@ -137,13 +123,13 @@ const InvestorRelations = () => {
               <span className="node-label">Holding Company</span>
               <strong>GUE GROUP LIMITED</strong>
             </div>
-            <div className="businesses-grid">
-              {businesses.map((business, idx) => (
-                <div key={idx} className="business-card">
-                  <span className="business-sector">{business.sector}</span>
-                  <h3>{business.name}</h3>
-                  <p>{business.focus}</p>
-                  <a href={business.url} target="_blank" rel="noopener noreferrer" className="business-link">
+            <div className="subsidiaries-grid">
+              {subsidiaries.map((subsidiary, idx) => (
+                <div key={idx} className="subsidiary-card">
+                  <span className="subsidiary-sector">{subsidiary.sector}</span>
+                  <h3>{subsidiary.name}</h3>
+                  <p>{subsidiary.focus}</p>
+                  <a href={subsidiary.url} target="_blank" rel="noopener noreferrer" className="subsidiary-link">
                     Visit Website →
                   </a>
                 </div>
@@ -223,7 +209,7 @@ const InvestorRelations = () => {
                 </div>
                 <div className="contact-item">
                   <div className="contact-label">Phone</div>
-                  <a href="tel:+2347046952003">+234 704 695 2003</a>
+                  <a href="tel:+2349041157068">0904 115 7068</a>
                 </div>
                 <div className="contact-item">
                   <div className="contact-label">Office</div>

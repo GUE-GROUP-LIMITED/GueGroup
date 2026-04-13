@@ -91,7 +91,7 @@ const GroupVision = () => {
             </div>
             <div className="structure-grid">
               <div>
-                <h3>Operating Businesses</h3>
+                <h3>Operating Subsidiaries</h3>
                 <ul>
                   <li>GUE Cyber Limited (Digital Systems)</li>
                   <li>GUE Engineering Limited (Engineering and Mobility)</li>

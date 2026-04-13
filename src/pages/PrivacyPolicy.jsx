@@ -74,7 +74,7 @@ const PrivacyPolicy = () => {
               <li>to respond to enquiries and provide the information or services you request;</li>
               <li>to send you transactional messages (for example, to acknowledge receipt of a
                 message or to follow up on a request);</li>
-              <li>to keep a record of communications for business, legal or security purposes;</li>
+              <li>to keep a record of communications for operational, legal or security purposes;</li>
               <li>to comply with legal or regulatory obligations where required.</li>
             </ul>
 
@@ -84,7 +84,7 @@ const PrivacyPolicy = () => {
             </p>
             <ul>
               <li>your consent (you submit your details voluntarily);</li>
-              <li>our legitimate interests in managing enquiries and running our business; or</li>
+              <li>our legitimate interests in managing enquiries and running our operations; or</li>
               <li>compliance with a legal obligation where required by law.</li>
             </ul>
 

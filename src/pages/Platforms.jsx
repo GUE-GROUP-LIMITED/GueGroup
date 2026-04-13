@@ -4,33 +4,6 @@ import Footer from '../components/layout/Footer';
 import '../css/platforms.css';
 
 const Platforms = () => {
-  const capabilities = [
-    {
-      title: 'Artificial Intelligence Systems',
-      description: 'Advanced AI and machine learning solutions for enterprise automation and decision support.'
-    },
-    {
-      title: 'Enterprise Technology Infrastructure',
-      description: 'Secure, scalable cloud and infrastructure solutions for digital transformation.'
-    },
-    {
-      title: 'Automotive Engineering',
-      description: 'Vehicle design, refurbishment, and engineering solutions for mobility.'
-    },
-    {
-      title: 'Industrial Manufacturing',
-      description: 'Production systems, equipment fabrication, and manufacturing support.'
-    },
-    {
-      title: 'Engineering Procurement',
-      description: 'Technical procurement services and equipment supply for industrial operations.'
-    },
-    {
-      title: 'Infrastructure Development',
-      description: 'Industrial real estate, parks, and logistics infrastructure solutions.'
-    }
-  ];
-
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,

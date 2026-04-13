@@ -61,8 +61,8 @@ const Navbar = () => {
       return true;
     }
     if (
-      path === '/businesses' &&
-      (location.pathname === '/businesses' ||
+      path === '/sectors' &&
+      (location.pathname === '/sectors' ||
         location.pathname === '/subsidiaries' ||
         location.pathname === '/platforms' ||
         location.pathname === '/projects' ||

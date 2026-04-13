@@ -20,7 +20,7 @@ const companies = [
     keyStats: [
       { label: 'Projects Delivered', value: '12+' },
       { label: 'Security Practitioners', value: 'Expert Team' },
-      { label: 'Happy Clients', value: '30+' }
+      { label: 'Strategic Engagements', value: '30+' }
     ],
     specialization: 'Digital Systems and Cyber Infrastructure',
     logo: '/img/logo.png',
@@ -46,7 +46,7 @@ const companies = [
     keyStats: [
       { label: 'Projects Delivered', value: '8+' },
       { label: 'Certified Engineers', value: 'Cross-disciplinary' },
-      { label: 'Happy Clients', value: '20+' }
+      { label: 'Strategic Engagements', value: '20+' }
     ],
     specialization: 'Engineering and Mobility Solutions',
     logo: '/img/logo.png',
@@ -76,7 +76,7 @@ const companies = [
     ],
     specialization: 'Mobility Systems and Transport Operations',
     logo: '/img/logo.png',
-    url: 'https://www.guegroup.com/'
+    url: 'https://www.gueindustries.com/'
   },
   {
     name: 'GUE Realty Limited',
@@ -97,7 +97,7 @@ const companies = [
     keyStats: [
       { label: 'Properties Sold', value: '0' },
       { label: 'Value Transacted', value: '—' },
-      { label: 'Happy Clients', value: '0' },
+      { label: 'Strategic Engagements', value: '0' },
       { label: 'Countries Served', value: '1' }
     ],
     specialization: 'Infrastructure and Industrial Real Estate',

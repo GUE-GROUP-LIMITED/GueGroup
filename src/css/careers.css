@@ -143,7 +143,7 @@
 }
 
 .careers-cta {
-  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  background: linear-gradient(135deg, #0f2747, #0f766e);
   border-radius: 18px;
   padding: 28px;
   text-align: center;
@@ -162,8 +162,8 @@
 
 .careers-cta .cta-button {
   display: inline-block;
-  background: white;
-  color: #7c3aed;
+  background: linear-gradient(135deg, #0f2747, #0f766e);
+  color: #ffffff;
   padding: 14px 28px;
   border-radius: 50px;
   font-weight: 600;
@@ -173,7 +173,7 @@
 
 .careers-cta .cta-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 10px 30px rgba(15, 118, 110, 0.28);
 }
 
 @media (max-width: 900px) {

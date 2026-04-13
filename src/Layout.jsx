@@ -7,12 +7,16 @@ import About from "./pages/About";
 import Sectors from "./pages/Sectors";
 import Subsidiaries from "./pages/Subsidiaries";
 import Sustainability from "./pages/Sustainability";
+import Insights from "./pages/Insights";
 import InvestorRelations from "./pages/InvestorRelations";
 import Careers from "./pages/Careers";
 import Contact from "./pages/Contact";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import CookiePolicy from "./pages/CookiePolicy";
+import Platforms from "./pages/Platforms";
+import Capabilities from "./pages/Capabilities";
+import Projects from "./pages/Projects";
 
 
 
@@ -26,13 +30,12 @@ const UILayout = () => {
         </Route>
         <Route path="about" element={<About />} />
         <Route path="sectors" element={<Sectors />} />
-        <Route path="businesses" element={<Sectors />} />
         <Route path="subsidiaries" element={<Sectors />} />
-        <Route path="platforms" element={<Subsidiaries />} />
-        <Route path="capabilities" element={<Subsidiaries />} />
-        <Route path="projects" element={<Subsidiaries />} />
+        <Route path="platforms" element={<Platforms />} />
+        <Route path="capabilities" element={<Capabilities />} />
+        <Route path="projects" element={<Projects />} />
         <Route path="sustainability" element={<Sustainability />} />
-        <Route path="insights" element={<Sustainability />} />
+        <Route path="insights" element={<Insights />} />
         <Route path="investor-relations" element={<InvestorRelations />} />
         <Route path="careers" element={<Careers />} />
         <Route path="contact" element={<Contact />} />

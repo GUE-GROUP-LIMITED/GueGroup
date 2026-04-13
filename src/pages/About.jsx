@@ -44,7 +44,7 @@ const About = () => {
       name: "Oglaya Jensen",
       role: "Founding Partner & Non-Executive Director",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Founding partner of GUE GROUP LIMITED with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective and a passion for building sustainable, people-focused businesses.",
+      bio: "Founding partner of GUE GROUP LIMITED with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective and a passion for building sustainable, people-focused organizations.",
       linkedin: "https://www.linkedin.com/in/oglaya-jensen-1a8578151/",
       level: "Governance"
     },
@@ -52,7 +52,7 @@ const About = () => {
       name: "Peter Aloho",
       role: "Group Company Secretary",
       image: "/img/blank-profile-picture-973460_960_720.webp",
-      bio: "Business Administration and Management graduate with extensive experience managing startups and businesses since 2014.",
+      bio: "Administration and management graduate with extensive experience supporting startups and operating organizations since 2014.",
       level: "Governance"
     },
     // Executive Level
@@ -147,16 +147,16 @@ const About = () => {
               </div>
               <div className="about-hero-text">
                 <div className="badge-line">
-                  <span className="about-badge">About Us</span>
+                    <span className="about-badge">Our Story</span>
                 </div>
                 <h1 className="about-main-title">
-                  Building an Integrated Multi-Sector Ecosystem
+                    Built in stages. Structured for scale.
                 </h1>
                 <p className="about-lead">
-                  <strong>Technology • Engineering • Manufacturing • Mobility • Real Estate • Education • Smart Agriculture</strong>
+                    GUE GROUP LIMITED was formed from a set of specialist ventures that grew over time and were later brought together under one holding structure.
                 </p>
                 <p className="about-secondary">
-                  We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
+                    GUE Cyber began in 2010 as an IT support enterprise, pivoted to cybersecurity in 2025, and transitioned from a sole proprietorship to an LLC. GUE Engineering started in 2020 as Code-Snippet Enterprise, became an LLC in 2025, and broadened into engineering services. The holding company itself was incorporated in 2024 to align ownership, governance, and growth across the group.
                 </p>
                 <div className="about-features">
                   <div className="feature-item">
@@ -165,7 +165,7 @@ const About = () => {
                         <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </div>
-                    <span>Structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture</span>
+                    <span>2010: GUE Cyber began as an IT support enterprise</span>
                   </div>
                   <div className="feature-item">
                     <div className="feature-check">
@@ -173,7 +173,7 @@ const About = () => {
                         <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </div>
-                    <span>Immediate & scalable revenue streams from diversified operations</span>
+                    <span>2020: Code-Snippet Enterprise launched and later became GUE Engineering Limited</span>
                   </div>
                   <div className="feature-item">
                     <div className="feature-check">
@@ -181,69 +181,80 @@ const About = () => {
                         <path d="M20 6L9 17L4 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </div>
-                    <span>Pan-African expansion opportunity via AfCFTA</span>
+                    <span>2024: GUE GROUP LIMITED was incorporated as the holding company</span>
                   </div>
+                </div>
+                <div className="cta-actions">
+                  <Link to="/sectors" className="cta-primary">
+                    Explore Our Sectors
+                  </Link>
+                  <Link to="/investor-relations" className="cta-secondary">
+                    View Group Structure
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                      <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </Link>
                 </div>
               </div>
             </div>
 
-        {/* Value Propositions - Horizontal Cards */}
-        <div id="mission" className="values-section animate-on-scroll">
+        {/* Our Story */}
+        <div className="values-section animate-on-scroll">
           <div className="values-header">
-            <span className="section-badge">Our Mission & Vision</span>
-            <h2 className="section-heading">Nurturing a long-term industrial vision</h2>
+            <span className="section-badge">How We Came Together</span>
+            <h2 className="section-heading">From specialist enterprises to a holding company</h2>
           </div>
 
           <div className="values-grid">
             <div className="value-box">
               <div className="value-number">01</div>
               <div className="value-info">
-                <h3>Mission</h3>
-                <p>To provide integrated multi-sector solutions across technology, mobility, engineering, infrastructure, education, and smart agriculture that meet practical development needs and improve quality of life.</p>
+                <h3>2010 - GUE Cyber Limited</h3>
+                <p>Started life as an IT support enterprise, then pivoted into cybersecurity in 2025 and moved into LLC status as the business matured.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">02</div>
               <div className="value-info">
-                <h3>Vision</h3>
-                <p>To build a world-class African group recognized for industrial capability, digital innovation, and long-term stakeholder value.</p>
+                <h3>2020 - GUE Engineering Limited</h3>
+                <p>Began as Code-Snippet Enterprise, a software engineering venture, then evolved into a broader engineering platform and became an LLC in 2025.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">03</div>
               <div className="value-info">
-                <h3>Operating Strategy</h3>
-                <p>Scale through focused businesses, integrated execution, and responsible governance across all sectors where we operate.</p>
+                <h3>2024 - GUE GROUP LIMITED</h3>
+                <p>Incorporated as the holding company to coordinate governance, capital, and majority ownership across GUE Cyber, GUE Realty, GUE Engineering, and the other platforms as they were added.</p>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="values-section animate-on-scroll">
+        <div id="mission" className="values-section animate-on-scroll">
           <div className="values-header">
-            <span className="section-badge">History & Strategy</span>
-            <h2 className="section-heading">In pursuit of self-reliance and scale</h2>
+            <span className="section-badge">What The Holding Company Does</span>
+            <h2 className="section-heading">A structure built to support specialist subsidiaries</h2>
           </div>
           <div className="values-grid">
             <div className="value-box">
               <div className="value-number">01</div>
               <div className="value-info">
-                <h3>Foundational Growth</h3>
-                <p>We began by building specialist capabilities in digital systems, engineering operations, and infrastructure development.</p>
+                <h3>Governance</h3>
+                <p>The group sets direction, oversees capital allocation, and maintains a shared standard for discipline across the portfolio.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">02</div>
               <div className="value-info">
-                <h3>Strategic Integration</h3>
-                <p>Our group model integrates business units to deliver complex, multi-disciplinary solutions with execution speed.</p>
+                <h3>Portfolio Building</h3>
+                <p>Each subsidiary keeps its specialist focus while benefiting from group ownership, shared strategy, and common oversight.</p>
               </div>
             </div>
             <div className="value-box">
               <div className="value-number">03</div>
               <div className="value-info">
-                <h3>Expansion Agenda</h3>
-                <p>We are scaling into mobility, manufacturing, energy, and industrial park platforms to strengthen long-term industrial capacity.</p>
+                <h3>Long-Term Scale</h3>
+                <p>The model is designed to absorb new opportunities, strengthen operating businesses, and build durable value over time.</p>
               </div>
             </div>
           </div>

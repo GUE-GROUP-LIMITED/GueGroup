@@ -39,11 +39,11 @@ const Careers = () => {
     },
     {
       title: 'Internship Programs',
-      description: 'Hands-on experience for emerging talent in our core business areas.',
+      description: 'Hands-on experience for emerging talent across our core sectors.',
       items: [
         'Engineering internships',
         'Technology internships',
-        'Business and operations internships'
+        'Administration and operations internships'
       ]
     },
     {

@@ -21,7 +21,7 @@ const esg = {
       id: 'cyber-pilot',
       title: 'GUE Cyber — Secure & Green Hosting',
       status: 'Planned',
-      summary: 'Audit hosting and implement energy-efficient configuration for one environment; deliver security checklist for 2 clients.',
+      summary: 'Audit hosting and implement energy-efficient configuration for one environment; deliver security checklist for 2 partner entities.',
       timeline: '60-90 days',
       budget: 'USD 3,000 - 5,000'
     },

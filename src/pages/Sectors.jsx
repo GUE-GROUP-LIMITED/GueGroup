@@ -80,6 +80,7 @@ const sectorItems = [
       'Manufacturing Support'
     ],
     subsidiarySlug: 'gue-industrial-parks',
+    websiteUrl: 'https://www.gueindustries.com/',
     companyLabel: 'GUE Industrial Parks Ltd'
   },
   {
@@ -117,10 +118,10 @@ const sectorItems = [
 const Sectors = () => {
   const [heroIndex, setHeroIndex] = useState(0);
   const heroImages = [
-    'https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3862627/pexels-photo-3862627.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/2833037/pexels-photo-2833037.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    'https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/2286895/pexels-photo-2286895.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {
@@ -172,7 +173,7 @@ const Sectors = () => {
             <span className="subs-badge">What We Do</span>
             <h1>Our <span className="highlight">Sectors</span></h1>
             <p className="subs-hero-desc">
-              These are the business sectors we operate in across technology, mobility, engineering,
+              These are the sectors we operate in across technology, mobility, engineering,
               real estate, manufacturing, education, and smart agriculture.
             </p>
             <div className="subs-hero-dots" aria-label="Hero image controls">
@@ -223,7 +224,7 @@ const Sectors = () => {
                         </li>
                       ))}
                     </ul>
-                    <a href={company.url} target="_blank" rel="noopener noreferrer" className="sector-cta">
+                    <a href={sector.websiteUrl || company.url} target="_blank" rel="noopener noreferrer" className="sector-cta">
                       Visit {sector.companyLabel}
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
                         <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

@@ -38,7 +38,7 @@ const Footer = () => {
             <p>
               HVCH+482, Wannune 981107, Benue, Nigeria<br />
               <br />
-              +234 704 695 2003<br />
+              0904 115 7068<br />
               info@guegroup.com<br />
               <br />
               GUE GROUP LIMITED<br />
@@ -69,8 +69,8 @@ const Footer = () => {
             <div className="link-column">
               <h5>Support</h5>
               <a href="mailto:info@guegroup.com">FAQ</a>
-              <a href="mailto:support@guegroup.com">Customer Support</a>
-              <a href="tel:+2347046952003">Hotline</a>
+              <a href="mailto:support@guegroup.com">General Support</a>
+              <a href="tel:+2349041157068">Hotline</a>
               <a href="mailto:info@guegroup.com">Inquiries</a>
             </div>
 
@@ -81,7 +81,7 @@ const Footer = () => {
               <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering Limited</a>
               <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Mobility Limited</a>
               <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty Limited</a>
-              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
+              <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
               <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Educational Limited</a>
               <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Smart Farming Ltd</a>
             </div>

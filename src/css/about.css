@@ -1,8 +1,8 @@
 /* About Section - Premium Modern Design */
 :root {
-    --primary-accent: #7c3aed;
-    --primary-dark: #6d28d9;
-    --primary-light: #ede9fe;
+    --primary-accent: #0f766e;
+    --primary-dark: #0b1f3a;
+    --primary-light: #e6f7f5;
     --teal-accent: #14b8a6;
     --orange-accent: #f59e0b;
     --text-dark: #1a1a2e;
@@ -50,7 +50,7 @@
 }
 
 .section-badge.dark {
-    background: rgba(124, 58, 237, 0.15);
+    background: rgba(15, 118, 110, 0.14);
 }
 
 .section-heading {
@@ -133,7 +133,7 @@
     padding: 20px;
     border-radius: 16px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4);
+    box-shadow: 0 10px 30px rgba(15, 118, 110, 0.3);
     z-index: 3;
 }
 
@@ -246,6 +246,39 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+}
+
+.about-summary-box {
+    display: block;
+}
+
+.about-summary-list {
+    margin: 0 0 24px;
+    padding-left: 22px;
+    color: var(--text-gray);
+    line-height: 1.7;
+}
+
+.about-summary-list li {
+    margin-bottom: 10px;
+}
+
+.about-summary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary-accent);
+    color: var(--bg-white);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.about-summary-link:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
 }
 
 .value-box {

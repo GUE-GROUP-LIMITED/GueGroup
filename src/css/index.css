@@ -15,15 +15,15 @@
 /* CSS Custom Properties for Design System */
 :root {
     /* Primary Color Palette */
-    --primary-blue: #1e3a8a;
-    --primary-blue-dark: #1e40af;
-    --primary-blue-light: #3b82f6;
+    --primary-blue: #0f2747;
+    --primary-blue-dark: #08162b;
+    --primary-blue-light: #1d4ed8;
 
     /* Secondary Colors */
-    --accent-purple: #7c3aed;
-    --accent-green: #10b981;
-    --accent-orange: #f59e0b;
-    --accent-red: #ef4444;
+    --accent-purple: #0f766e;
+    --accent-green: #14b8a6;
+    --accent-orange: #d97706;
+    --accent-red: #dc2626;
 
     /* Neutral Colors */
     --gray-50: #f9fafb;
@@ -42,18 +42,18 @@
 
     /* Background Colors */
     --bg-primary: #ffffff;
-    --bg-secondary: #f8fafc;
-    --bg-dark: #0f172a;
+    --bg-secondary: #f7f9fc;
+    --bg-dark: #08111f;
 
     /* New Design Colors */
-    --dark-teal: #142f32;
-    --bg-grey: #E3FFCC;
-    --new-brown: #282930;
-    --new-grey: #777C90;
+    --dark-teal: #0f172a;
+    --bg-grey: #eef4f8;
+    --new-brown: #1e293b;
+    --new-grey: #64748b;
 
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-purple) 100%);
-    --gradient-hero: linear-gradient(135deg, rgba(30, 58, 138, 0.9) 0%, rgba(124, 58, 237, 0.8) 100%);
+    --gradient-hero: linear-gradient(135deg, rgba(8, 22, 43, 0.94) 0%, rgba(15, 39, 71, 0.86) 55%, rgba(15, 118, 110, 0.72) 100%);
 
     /* Shadows */
     --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
@@ -112,6 +112,7 @@ body {
     line-height: 1.6;
     color: var(--text-primary);
     background-color: var(--bg-primary);
+    background-image: linear-gradient(180deg, #ffffff 0%, #f7f9fc 100%);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -356,7 +357,7 @@ p {
     background-image:
         radial-gradient(2px 2px at 20px 30px, #3b82f6, transparent),
         radial-gradient(2px 2px at 40px 70px, #06b6d4, transparent),
-        radial-gradient(1px 1px at 90px 40px, #8b5cf6, transparent),
+        radial-gradient(1px 1px at 90px 40px, #0f766e, transparent),
         radial-gradient(1px 1px at 130px 80px, #10b981, transparent);
     background-repeat: repeat;
     background-size: 200px 200px;
@@ -426,7 +427,7 @@ p {
 }
 
 .hero-highlight {
-    background: linear-gradient(135deg, #3b82f6, #06b6d4, #8b5cf6);
+    background: linear-gradient(135deg, #0f2747, #0f766e, #1d4ed8);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

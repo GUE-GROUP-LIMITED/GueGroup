@@ -25,24 +25,6 @@ const Projects = () => {
     return () => observer.disconnect();
   }, []);
 
-  const projects = [
-    {
-      category: 'Engineering',
-      title: 'Industrial Systems Integration',
-      description: 'Automation and technical solutions for manufacturing operations.'
-    },
-    {
-      category: 'Technology',
-      title: 'Enterprise Digital Transformation',
-      description: 'Cloud infrastructure and cybersecurity implementations.'
-    },
-    {
-      category: 'Infrastructure',
-      title: 'Real Estate Development',
-      description: 'Strategic property development and industrial park initiatives.'
-    }
-  ];
-
   return (
     <main className="projects-page">
       <Navbar />

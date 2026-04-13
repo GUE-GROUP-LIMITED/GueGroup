@@ -110,7 +110,7 @@
 }
 
 .platform-icon.industrial {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #0f766e, #0f2747);
 }
 
 .platform-card h3 {
@@ -319,7 +319,7 @@
 
 .platform-cta-button {
   display: inline-block;
-  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  background: linear-gradient(135deg, #0f2747, #0f766e);
   color: white;
   padding: 14px 28px;
   border-radius: 50px;
@@ -330,7 +330,7 @@
 
 .platform-cta-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);
+  box-shadow: 0 10px 30px rgba(15, 118, 110, 0.28);
 }
 
 @media (max-width: 900px) {
