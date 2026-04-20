@@ -18,39 +18,33 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
-
-        {/* Header Row - Logo and Tagline */}
         <div className="footer-header">
           <Link to="/" className="footer-logo">
-            <img src="/img/logo.png" alt="GUE GROUP LIMITED" />
-            <span>GUE GROUP LIMITED</span>
+            <img src="/img/logo.png" alt="Gue Group Limited" />
+            <span>Gue Group Limited</span>
           </Link>
           <div className="footer-tagline">
+            <span>Holding Company</span>
             <span>Building Africa's Integrated Production-to-Distribution Ecosystem</span>
           </div>
         </div>
 
-        {/* Main Content */}
         <div className="footer-content">
-
-          {/* Left - Address and Registration */}
           <div className="footer-subscribe">
+            <h5>Head Office</h5>
             <p>
               HVCH+482, Wannune 981107, Benue, Nigeria<br />
               <br />
               0904 115 7068<br />
               info@guegroup.com<br />
               <br />
-              GUE GROUP LIMITED<br />
+              Gue Group Limited<br />
               RC - 7501599<br />
               Tax ID - 2520774824861
             </p>
           </div>
 
-          {/* Right - Link Columns */}
           <div className="footer-links-grid">
-
-            {/* Company */}
             <div className="link-column">
               <h5>Company</h5>
               <Link to="/">Home</Link>
@@ -65,7 +59,6 @@ const Footer = () => {
               <Link to="/contact">Contact</Link>
             </div>
 
-            {/* Support */}
             <div className="link-column">
               <h5>Support</h5>
               <a href="mailto:info@guegroup.com">FAQ</a>
@@ -74,16 +67,15 @@ const Footer = () => {
               <a href="mailto:info@guegroup.com">Inquiries</a>
             </div>
 
-            {/* Subsidiary Websites */}
             <div className="link-column">
               <h5>Subsidiary Websites</h5>
-              <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">GUE Cyber Limited</a>
-              <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering Limited</a>
-              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Mobility Limited</a>
-              <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty Limited</a>
-              <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
-              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Educational Limited</a>
-              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">GUE Smart Farming Ltd</a>
+              <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">Gue Cyber Limited</a>
+              <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">Gue Engineering Limited</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Mobility Limited</a>
+              <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">Gue Realty Limited</a>
+              <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">Gue Industrial Parks Ltd</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Educational Limited</a>
+              <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Smart Farming Ltd</a>
             </div>
 
           </div>
@@ -111,7 +103,7 @@ const Footer = () => {
             </a>
           </div>
           <div className="bottom-copyright">
-            <span>©2026 GUE GROUP LIMITED. All rights reserved.</span>
+            <span>©2026 Gue Group Limited. All rights reserved.</span>
           </div>
         </div>
 
@@ -120,4 +112,3 @@ const Footer = () => {
   );
 };
 
-export default Footer;

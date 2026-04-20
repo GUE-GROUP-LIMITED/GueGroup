@@ -83,8 +83,8 @@ const Navbar = () => {
     <nav className={isScrolled ? 'scrolled' : ''}>
       <div className="nav-container">
         <Link to="/" className="brand" onClick={closeMenu}>
-          <img src="/img/logo.png" alt="GUE GROUP" />
-          <span>GUE GROUP</span>
+          <img src="/img/logo.png" alt="Gue Group" />
+          <span>Gue Group</span>
         </Link>
 
         {/* Hamburger Menu Button */}

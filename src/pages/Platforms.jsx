@@ -11,7 +11,7 @@ const Platforms = () => {
     };
 
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
+      entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('animate-visible');
         }
@@ -34,7 +34,7 @@ const Platforms = () => {
           <span className="hero-badge">Strategic Platforms & Projects</span>
           <h1>Long-Term Industrial Initiatives</h1>
           <p>
-            GUE GROUP LIMITED is developing strategic platforms to drive innovation, industrial growth,
+            Gue Group Limited is developing strategic platforms to drive innovation, industrial growth,
             and infrastructure development across Africa and global markets.
           </p>
           <p>
@@ -49,7 +49,7 @@ const Platforms = () => {
           <div className="platforms-intro animate-on-scroll">
             <h2>Future Strategic Platforms</h2>
             <p>
-              The following platforms are under development and represent GUE GROUP LIMITED's long-term
+              The following platforms are under development and represent Gue Group Limited's long-term
               strategic direction for industrial development and infrastructure growth.
             </p>
           </div>
@@ -61,7 +61,7 @@ const Platforms = () => {
                   <path d="M2 7H22V13C22 16.3137 20.9483 19 18 19M2 7L4 19C4 20.1046 4.89543 21 6 21H18M2 7L6 2H18L22 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <h3>GUE Mobility Limited</h3>
+              <h3>Gue Mobility Limited</h3>
               <p className="platform-subtitle">Transportation and Fleet Solutions</p>
               <ul className="platform-services">
                 <li>Fleet management platforms</li>
@@ -81,7 +81,7 @@ const Platforms = () => {
                   <path d="M3 12H21M3 9H21M3 15H21M6 5H18C19.1046 5 20 5.89543 20 7V17C20 18.1046 19.1046 19 18 19H6C4.89543 19 4 18.1046 4 17V7C4 5.89543 4.89543 5 6 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <h3>GUE Smart Farming Ltd</h3>
+              <h3>Gue Smart Farming Ltd</h3>
               <p className="platform-subtitle">Industrial Production</p>
               <ul className="platform-services">
                 <li>Smart cultivation systems</li>
@@ -101,7 +101,7 @@ const Platforms = () => {
                   <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <h3>GUE Educational Limited</h3>
+              <h3>Gue Educational Limited</h3>
               <p className="platform-subtitle">Education and Workforce Development</p>
               <ul className="platform-services">
                 <li>Technical and vocational programs</li>
@@ -120,7 +120,7 @@ const Platforms = () => {
                   <path d="M3 21H21M5 21V5L9 2L13 5V21M13 21H19V8L13 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <h3>GUE Industrial Parks Ltd</h3>
+              <h3>Gue Industrial Parks Ltd</h3>
               <p className="platform-subtitle">Infrastructure Development</p>
               <ul className="platform-services">
                 <li>Industrial parks</li>
@@ -139,7 +139,7 @@ const Platforms = () => {
             <h3>Development Status</h3>
             <p>
               These platforms are currently under development and represent the long-term strategic
-              direction of GUE GROUP LIMITED. They are designed to drive innovation, industrial development,
+              direction of Gue Group Limited. They are designed to drive innovation, industrial development,
               and infrastructure growth across Africa and international markets.
             </p>
           </div>

@@ -28,50 +28,50 @@ const InvestorRelations = () => {
 
   const financialHighlights = [
     { label: 'Operating Subsidiaries', value: '7', trend: 'Growing' },
-    { label: 'Years in Operation', value: '15+', trend: 'Stable' },
+    { label: 'Holding Company', value: 'Gue Group Limited', trend: 'Structured' },
     { label: 'Regional Presence', value: 'Africa & Global', trend: 'Expanding' },
-    { label: 'Strategic Integration Themes', value: '4', trend: 'Scaling' }
+    { label: 'Strategic Themes', value: '4', trend: 'Scaling' }
   ];
 
   const subsidiaries = [
     {
-      name: 'GUE Cyber Limited',
+      name: 'Gue Cyber Limited',
       sector: 'Cybersecurity & Digital Systems',
       focus: 'AI Systems, Cybersecurity, Cloud Engineering, Enterprise IT',
       url: 'https://guecyber.com'
     },
     {
-      name: 'GUE Engineering Limited',
+      name: 'Gue Engineering Limited',
       sector: 'Engineering & Mobility',
       focus: 'Automotive Engineering, Vehicle Refurbishment, Industrial Services',
       url: 'https://www.gueengineering.com/'
     },
     {
-      name: 'GUE Mobility Limited',
+      name: 'Gue Mobility Limited',
       sector: 'Mobility & Transport',
       focus: 'Fleet Platforms, Commercial Transport, Smart Mobility Solutions',
       url: 'https://www.guegroup.com/'
     },
     {
-      name: 'GUE Realty Limited',
+      name: 'Gue Realty Limited',
       sector: 'Real Estate & Infrastructure',
       focus: 'Industrial Real Estate, Property Investment, Logistics Infrastructure',
       url: 'https://www.guerealty.com/'
     },
     {
-      name: 'GUE Industrial Parks Ltd',
+      name: 'Gue Industrial Parks Ltd',
       sector: 'Industrial Infrastructure',
       focus: 'Industrial Parks, Manufacturing Clusters, Distribution Infrastructure',
       url: 'https://www.gueindustries.com/'
     },
     {
-      name: 'GUE Educational Limited',
+      name: 'Gue Educational Limited',
       sector: 'Education & Workforce Development',
       focus: 'Technical Training, Workforce Upskilling, STEM Initiatives',
       url: 'https://www.guegroup.com/'
     },
     {
-      name: 'GUE Smart Farming Ltd',
+      name: 'Gue Smart Farming Ltd',
       sector: 'Smart Agriculture',
       focus: 'Smart Farming Systems, Agro-Industrial Support, Farm Infrastructure',
       url: 'https://www.guegroup.com/'
@@ -84,12 +84,17 @@ const InvestorRelations = () => {
 
       <section className="ir-hero">
         <div className="ir-hero-container">
-          <span className="section-badge">Investor Relations</span>
-          <h1>Building Long-Term Shareholder Value</h1>
-          <p>
-            Transparent information about GUE GROUP LIMITED's financial performance, corporate governance,
-            and strategic direction for investors and stakeholders.
-          </p>
+          <div className="ir-hero-copy">
+            <span className="section-badge">Investor Relations</span>
+            <h1>Gue Group Limited is a holding company</h1>
+            <p>
+              Transparent information about Gue Group Limited's holding-company structure, portfolio subsidiaries,
+              and strategic direction for investors and stakeholders.
+            </p>
+          </div>
+          <div className="ir-hero-visual" aria-hidden="true">
+            <img src="/img/staff.png" alt="Gue Group Limited staff team" />
+          </div>
         </div>
       </section>
 
@@ -121,7 +126,7 @@ const InvestorRelations = () => {
             </div>
             <div className="structure-node">
               <span className="node-label">Holding Company</span>
-              <strong>GUE GROUP LIMITED</strong>
+              <strong>Gue Group Limited</strong>
             </div>
             <div className="subsidiaries-grid">
               {subsidiaries.map((subsidiary, idx) => (
@@ -142,7 +147,7 @@ const InvestorRelations = () => {
             <div className="ir-section-header">
               <span className="section-badge">Financial Reports</span>
               <h2>Annual & Interim Reports</h2>
-              <p>Financial reports are available upon request</p>
+                <p>Financial reports and corporate summaries are available upon request</p>
             </div>
             <div className="reports-coming-soon">
               <p>
@@ -159,7 +164,7 @@ const InvestorRelations = () => {
           <div className="governance-section animate-on-scroll">
             <div className="ir-section-header">
               <span className="section-badge">Corporate Governance</span>
-              <h2>Board & Governance</h2>
+                <h2>Board & Governance</h2>
             </div>
             <div className="governance-grid">
               <div className="governance-card">

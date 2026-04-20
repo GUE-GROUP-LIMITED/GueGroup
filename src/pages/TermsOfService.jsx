@@ -32,14 +32,14 @@ const TermsOfService = () => {
             </div>
 
             <p>
-              These Terms of Service ("Terms") govern your access to and use of the GUE GROUP LIMITED website
+              These Terms of Service ("Terms") govern your access to and use of the Gue Group Limited website
               located at this domain (the "Site"). By using the Site you agree to these Terms. If you do
               not agree, do not use the Site.
             </p>
 
             <h2>Permitted use</h2>
             <p>
-              The Site is provided for informational purposes about GUE GROUP LIMITED and its subsidiaries.
+              The Site is provided for informational purposes about Gue Group Limited and its subsidiaries.
               You may view, download and print content from the Site for your personal, non-commercial
               use provided you keep all copyright and other proprietary notices intact.
             </p>
@@ -56,14 +56,14 @@ const TermsOfService = () => {
             <p>
               When you submit information to us (for example via the contact form or by email) you
               warrant that you have the right to provide that information and that it does not violate
-              any third-party rights. By submitting information you grant GUE GROUP LIMITED a non-exclusive,
+              any third-party rights. By submitting information you grant Gue Group Limited a non-exclusive,
               royalty-free, worldwide license to use the content for the purposes of responding to your
               enquiry and providing the requested services.
             </p>
 
             <h2>Intellectual property</h2>
             <p>
-              All site content (including text, images, logos and design) is the property of GUE GROUP LIMITED
+              All site content (including text, images, logos and design) is the property of Gue Group Limited
               or its licensors and is protected by copyright, trademark and other intellectual property
               laws. You may not reproduce, distribute, modify or create derivative works from our
               content without our prior written consent, except as permitted above for personal use.
@@ -79,14 +79,14 @@ const TermsOfService = () => {
             <h2>Disclaimer of warranties</h2>
             <p>
               The Site is provided "as is" and "as available" without warranties of any kind. To the
-              fullest extent permitted by law, GUE GROUP LIMITED disclaims all warranties, express or implied,
+              fullest extent permitted by law, Gue Group Limited disclaims all warranties, express or implied,
               including but not limited to merchantability, fitness for a particular purpose, and
               non-infringement.
             </p>
 
             <h2>Limitation of liability</h2>
             <p>
-              To the extent permitted by law, GUE GROUP LIMITED shall not be liable for any indirect,
+              To the extent permitted by law, Gue Group Limited shall not be liable for any indirect,
               incidental, special or consequential losses arising out of or in connection with your
               use of the Site. Our total liability for direct losses shall not exceed the amount you
               have paid us in the preceding twelve (12) months (if any), or where no payment has been
@@ -95,7 +95,7 @@ const TermsOfService = () => {
 
             <h2>Indemnity</h2>
             <p>
-              You agree to indemnify and hold GUE GROUP LIMITED and its officers, directors and employees
+              You agree to indemnify and hold Gue Group Limited and its officers, directors and employees
               harmless from any claim, loss, liability, cost or expense (including reasonable legal
               fees) arising out of your use of the Site or any breach of these Terms.
             </p>

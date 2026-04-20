@@ -1,6 +1,6 @@
 /* Footer - LOGIX Reference Style */
 .footer {
-    background: #0c1829;
+    background: radial-gradient(circle at top left, rgba(20, 184, 166, 0.12), transparent 30%), #0c1829;
     color: #fff;
 }
 
@@ -16,6 +16,7 @@
     justify-content: space-between;
     align-items: flex-start;
     margin-bottom: 45px;
+    gap: 24px;
 }
 
 .footer-logo {
@@ -45,19 +46,21 @@
     flex-direction: column;
     align-items: flex-end;
     text-align: right;
+    gap: 4px;
 }
 
 .footer-tagline span:first-child {
-    font-size: 0.8rem;
-    color: rgba(255, 255, 255, 0.45);
-    letter-spacing: 0.02em;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.48);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
 }
 
 .footer-tagline span:last-child {
-    font-size: 1.35rem;
+    font-size: 1.2rem;
     font-weight: 500;
     color: #fff;
-    margin-top: 2px;
+    line-height: 1.35;
 }
 
 /* ===== MAIN CONTENT ===== */
@@ -72,6 +75,13 @@
 /* Subscribe Section */
 .footer-subscribe {
     flex: 0 0 260px;
+}
+
+.footer-subscribe h5 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    margin: 0 0 18px;
 }
 
 .footer-subscribe p {
@@ -171,6 +181,10 @@
         padding: 40px 24px 0;
     }
 
+    .footer-header {
+        align-items: flex-start;
+    }
+
     .footer-content {
         flex-direction: column;
         gap: 40px;
@@ -203,6 +217,10 @@
     .footer-links-grid {
         grid-template-columns: 1fr 1fr;
         gap: 25px;
+    }
+
+    .footer-subscribe {
+        flex: none;
     }
 
     .footer-bottom {

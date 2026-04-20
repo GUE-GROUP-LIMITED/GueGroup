@@ -34,7 +34,7 @@ const Projects = () => {
           <span className="hero-badge">Our Projects</span>
           <h1>Delivered Solutions</h1>
           <p>
-            GUE GROUP LIMITED delivers integrated solutions across engineering, technology, and infrastructure
+            Gue Group Limited delivers integrated solutions across engineering, technology, and infrastructure
             that drive growth and industrial development.
           </p>
         </div>

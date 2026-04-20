@@ -1,11 +1,11 @@
-# GUE GROUP LIMITED — ESG Baseline (Draft)
+# Gue Group Limited — ESG Baseline (Draft)
 
 Date: 12 November 2025
 Version: 0.1 (Draft)
 
 ## Executive summary
 
-GUE GROUP LIMITED is a registered multi-sector holding company supporting structured subsidiaries with established and scaling operating activities. This draft baseline sets out a concise starting point for our environmental, social and governance (ESG) work across the Group. It documents current measurable indicators where available, identifies immediate priority pilots, and establishes a short public reporting cadence.
+Gue Group Limited is a registered multi-sector holding company supporting structured subsidiaries with established and scaling operating activities. This draft baseline sets out a concise starting point for our environmental, social and governance (ESG) work across the Group. It documents current measurable indicators where available, identifies immediate priority pilots, and establishes a short public reporting cadence.
 
 ### One-paragraph commitment (hero)
 

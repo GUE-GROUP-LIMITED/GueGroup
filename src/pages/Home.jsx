@@ -1,25 +1,11 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
+import companies from "../data/companies";
 import "../css/strategy.css";
 
 const Home = () => {
-  const [carouselIndex, setCarouselIndex] = useState(0);
-
-  const sectorHeroImages = [
-    'https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1200',
-  ];
-
-  useEffect(() => {
-    const carouselTimer = setInterval(() => {
-      setCarouselIndex((prev) => (prev + 1) % sectorHeroImages.length);
-    }, 5000);
-
-    return () => clearInterval(carouselTimer);
-  }, [sectorHeroImages.length]);
-
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,
@@ -40,111 +26,182 @@ const Home = () => {
     return () => observer.disconnect();
   }, []);
 
+  const featuredCompanies = companies.slice(0, 7);
 
   return (
-
     <main>
       <header>
         <Navbar />
       </header>
 
-      {/* Hero Section - Deck-Aligned */}
       <section className="hero-section home-hero-section">
-        <div className="hero-container">
-          <h1 className="hero-headline">
-            Building an Integrated Multi-Sector Ecosystem
-          </h1>
-          <p className="hero-description">
-            <strong>Technology • Engineering • Manufacturing • Mobility • Real Estate • Education • Smart Agriculture</strong>
-          </p>
-          <p className="hero-lead">
-            We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
-          </p>
-        </div>
-      </section>
+        <div className="home-hero-grid">
+          <div className="hero-copy animate-on-scroll">
+            <span className="hero-badge">HOLDING COMPANY</span>
+            <h1 className="hero-headline">
+              Gue Group Limited
+              <span>Integrated, multi-sector, built for long-term scale.</span>
+            </h1>
+            <p className="hero-description">
+              Gue Group Limited is a holding company with a structured portfolio of subsidiaries across technology, engineering, mobility, real estate, infrastructure, education, and smart agriculture.
+            </p>
+            <p className="hero-lead">
+              We provide governance, capital allocation, and strategic oversight while each subsidiary focuses on its own operational growth.
+            </p>
 
-      {/* Sectors Hero Carousel */}
-      <section className="sectors-hero-section">
-        <div className="carousel-container">
-          <div className="carousel-track">
-            {sectorHeroImages.map((image, index) => (
-              <div 
-                key={index} 
-                className={`carousel-slide ${index === carouselIndex ? 'active' : ''}`}
-                style={{ backgroundImage: `url(${image})` }}
-              >
-                <div className="carousel-overlay"></div>
+            <div className="hero-actions">
+              <Link to="/subsidiaries" className="hero-primary-action">View Subsidiaries</Link>
+              <Link to="/investor-relations" className="hero-secondary-action">Corporate Structure</Link>
+            </div>
+
+            <div className="hero-metrics">
+              <div className="metric-card">
+                <strong>7</strong>
+                <span>Subsidiaries</span>
               </div>
-            ))}
+              <div className="metric-card">
+                <strong>7</strong>
+                <span>Strategic Sectors</span>
+              </div>
+              <div className="metric-card">
+                <strong>2024</strong>
+                <span>Holding Company Incorporated</span>
+              </div>
+            </div>
           </div>
-          <div className="carousel-indicators">
-            {sectorHeroImages.map((_, index) => (
-              <button
-                key={index}
-                className={`indicator ${index === carouselIndex ? 'active' : ''}`}
-                onClick={() => setCarouselIndex(index)}
-                aria-label={`Go to slide ${index + 1}`}
+
+          <div className="hero-panel animate-on-scroll">
+            <div className="hero-panel-card">
+              <img
+                src="/img/hero.png"
+                alt="Modern corporate headquarters"
               />
+              <div className="hero-panel-content">
+                <span>Corporate Overview</span>
+                <h2>Owns and coordinates a portfolio of operating businesses.</h2>
+                <p>
+                  The group is structured to support independent subsidiaries while maintaining a unified holding-company strategy.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="overview-section" id="about">
+        <div className="section-shell">
+          <div className="section-heading-block animate-on-scroll">
+            <span className="section-badge">About the Group</span>
+            <h2>Why Gue Group is structured as a holding company</h2>
+            <p>
+              A holding-company model allows the group to create value through ownership, governance, and portfolio management rather than a single operating business.
+            </p>
+          </div>
+
+          <div className="overview-grid">
+            <div className="overview-card animate-on-scroll">
+              <h3>Governance</h3>
+              <p>Centralized leadership sets direction, standards, and capital priorities across the portfolio.</p>
+            </div>
+            <div className="overview-card animate-on-scroll">
+              <h3>Portfolio Growth</h3>
+              <p>Each subsidiary can scale independently while remaining aligned to the group’s long-term strategy.</p>
+            </div>
+            <div className="overview-card animate-on-scroll">
+              <h3>Risk Balance</h3>
+              <p>Multiple sectors spread opportunity and reduce reliance on one market or operating model.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="services-section">
+        <div className="section-shell">
+          <div className="section-heading-block animate-on-scroll">
+            <span className="section-badge">Operating Model</span>
+            <h2>How the holding company creates value</h2>
+          </div>
+
+          <div className="services-grid">
+            <div className="service-card animate-on-scroll">
+              <span className="service-number">01</span>
+              <h3>Capital allocation</h3>
+              <p>We direct resources to subsidiaries and opportunities with the strongest long-term potential.</p>
+            </div>
+            <div className="service-card animate-on-scroll">
+              <span className="service-number">02</span>
+              <h3>Shared oversight</h3>
+              <p>Group-level oversight supports discipline, consistency, and clear reporting across subsidiaries.</p>
+            </div>
+            <div className="service-card animate-on-scroll">
+              <span className="service-number">03</span>
+              <h3>Strategic expansion</h3>
+              <p>New platforms can be added as the group expands into adjacent markets and sectors.</p>
+            </div>
+            <div className="service-card animate-on-scroll">
+              <span className="service-number">04</span>
+              <h3>Operational independence</h3>
+              <p>Subsidiaries retain focus on their industries while benefiting from the holding company structure.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="portfolio-section">
+        <div className="section-shell">
+          <div className="section-heading-block animate-on-scroll">
+            <span className="section-badge">Subsidiary Portfolio</span>
+            <h2>Our operating companies</h2>
+          </div>
+
+          <div className="portfolio-grid">
+            {featuredCompanies.map((company) => (
+              <article className="portfolio-card animate-on-scroll" key={company.slug}>
+                <img src={company.image} alt={company.imageAlt} />
+                <div className="portfolio-card-body">
+                  <span>{company.category}</span>
+                  <h3>{company.name}</h3>
+                  <p>{company.tagline}</p>
+                  <a href={company.url} target="_blank" rel="noopener noreferrer">Visit Website</a>
+                </div>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Timeline Section */}
-      <section className="timeline-section">
-        <div className="timeline-container">
-          <div className="timeline-header animate-on-scroll">
-            <span className="section-badge">Our Journey</span>
-            <h2>Building Africa's Future, One Platform at a Time</h2>
-            <p>From our founding in 2010 through today, GUE GROUP LIMITED—incorporated in 2024—has acquired and unified specialized subsidiaries into an integrated industrial and technology ecosystem</p>
+      <section className="insights-section">
+        <div className="section-shell">
+          <div className="section-heading-block animate-on-scroll">
+            <span className="section-badge">Strategic View</span>
+            <h2>What investors and partners should know</h2>
           </div>
 
-          <div className="timeline-track">
-            <div className="timeline-item animate-on-scroll">
-              <div className="timeline-dot"></div>
-              <div className="timeline-content">
-                <h3>2010</h3>
-                <p className="timeline-subsidiary">GUE CYBER LIMITED</p>
-                <p>Established as IT support enterprise. Pivoted to cybersecurity in 2025 and transitioned from sole proprietor to LLC structure</p>
-              </div>
+          <div className="insights-grid">
+            <div className="insight-card animate-on-scroll">
+              <h3>Built for structure</h3>
+              <p>The group is designed to keep ownership, control, and operating execution clearly separated.</p>
             </div>
-
-            <div className="timeline-item animate-on-scroll">
-              <div className="timeline-dot"></div>
-              <div className="timeline-content">
-                <h3>2020</h3>
-                <p className="timeline-subsidiary">GUE ENGINEERING LIMITED</p>
-                <p>Launched as Code-Snippet Enterprise, a software engineering firm. Became LLC in 2025 and expanded into broader engineering services and technical operations</p>
-              </div>
+            <div className="insight-card animate-on-scroll">
+              <h3>Built for expansion</h3>
+              <p>Each subsidiary adds depth to the portfolio while broadening the group’s sector coverage.</p>
             </div>
-
-            <div className="timeline-item animate-on-scroll">
-              <div className="timeline-dot"></div>
-              <div className="timeline-content">
-                <h3>2025</h3>
-                <p className="timeline-subsidiary">GUE REALTY LIMITED</p>
-                <p>Expansion into industrial real estate and infrastructure development</p>
-              </div>
-            </div>
-
-            <div className="timeline-item animate-on-scroll">
-              <div className="timeline-dot"></div>
-              <div className="timeline-content">
-                <h3>2026</h3>
-                <p className="timeline-subsidiary">GUE MOBILITY LIMITED, GUE INDUSTRIAL PARKS LTD, GUE EDUCATIONAL LIMITED, GUE SMART FARMING LTD</p>
-                <p>Launch of mobility, industrial infrastructure, education, and smart agriculture subsidiaries</p>
-              </div>
-            </div>
-
-            <div className="timeline-item future animate-on-scroll">
-              <div className="timeline-dot"></div>
-              <div className="timeline-content">
-                <h3>Future</h3>
-                <p className="timeline-subsidiary">New Strategic Platforms</p>
-                <p>Expansion into emerging technology and infrastructure opportunities</p>
-              </div>
+            <div className="insight-card animate-on-scroll">
+              <h3>Built for credibility</h3>
+              <p>The clear holding-company model makes the structure easier to understand for visitors, partners, and investors.</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="cta-section">
+        <div className="section-shell cta-shell animate-on-scroll">
+          <div>
+            <span className="section-badge dark">Contact</span>
+            <h2>Need the right subsidiary for a project?</h2>
+            <p>Reach out to Gue Group and we’ll connect you with the right operating company inside the group.</p>
+          </div>
+          <Link to="/contact" className="cta-button">Contact the Group</Link>
         </div>
       </section>
 

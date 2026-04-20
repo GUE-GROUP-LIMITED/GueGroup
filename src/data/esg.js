@@ -1,7 +1,7 @@
 const esg = {
   lastUpdated: '12 November 2025',
   hero: {
-    title: 'GUE Group — Committed to Responsible, Climate‑Smart Growth',
+    title: 'Gue Group — Committed to Responsible, Climate‑Smart Growth',
     subtitle:
       "We are a newly formed Group supporting specialist subsidiaries with proven operating history. We prioritise practical, measurable ESG action and transparent reporting.",
     bullets: [
@@ -19,7 +19,7 @@ const esg = {
   pilots: [
     {
       id: 'cyber-pilot',
-      title: 'GUE Cyber — Secure & Green Hosting',
+      title: 'Gue Cyber — Secure & Green Hosting',
       status: 'Planned',
       summary: 'Audit hosting and implement energy-efficient configuration for one environment; deliver security checklist for 2 partner entities.',
       timeline: '60-90 days',
@@ -27,7 +27,7 @@ const esg = {
     },
     {
       id: 'eng-pilot',
-      title: 'GUE Engineering — Energy Efficiency Retrofit',
+      title: 'Gue Engineering — Energy Efficiency Retrofit',
       status: 'Planned',
       summary: 'LED retrofit and simple controls for a small site; measure energy savings and ROI.',
       timeline: '60-90 days',
@@ -35,7 +35,7 @@ const esg = {
     },
     {
       id: 'realty-pilot',
-      title: 'GUE Realty — Green Site Feasibility',
+      title: 'Gue Realty — Green Site Feasibility',
       status: 'Planned',
       summary: 'Feasibility study for sustainable site design and community benefits.',
       timeline: '60-90 days',

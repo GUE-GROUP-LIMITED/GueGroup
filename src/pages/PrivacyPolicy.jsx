@@ -32,7 +32,7 @@ const PrivacyPolicy = () => {
             </div>
 
             <p>
-              GUE GROUP LIMITED ("we", "us", "our") is committed to protecting the privacy and personal
+              Gue Group Limited ("we", "us", "our") is committed to protecting the privacy and personal
               data of people who visit and interact with our website. This Privacy Policy explains
               how we collect, use, disclose, and protect personal information in line with applicable
               Nigerian data protection legislation and recognized international standards.
@@ -156,7 +156,7 @@ const PrivacyPolicy = () => {
               contact us at <a href="mailto:info@guegroup.com">info@guegroup.com</a> or write to:
             </p>
             <address>
-              GUE GROUP LIMITED<br />
+              Gue Group Limited<br />
               HVCH+482, Wannune 981107<br />
               Benue, Nigeria
             </address>

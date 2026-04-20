@@ -6,9 +6,9 @@ import '../css/insights.css';
 const Sustainability = () => {
   const [heroIndex, setHeroIndex] = useState(0);
   const sustainabilityHeroImages = [
-    'https://images.pexels.com/photos/9875412/pexels-photo-9875412.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/414837/pexels-photo-414837.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/img/hero.png',
+    '/img/img%20(5).jpg',
+    '/img/img%20(4).jpg'
   ];
 
   useEffect(() => {

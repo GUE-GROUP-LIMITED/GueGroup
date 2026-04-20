@@ -32,7 +32,7 @@ const CookiePolicy = () => {
             </div>
 
             <p>
-              GUE GROUP LIMITED does not use cookies, analytics trackers, advertising pixels or similar
+              Gue Group Limited does not use cookies, analytics trackers, advertising pixels or similar
               technologies on this website. We respect your privacy and do not engage in any
               behavioral tracking on the Site.
             </p>

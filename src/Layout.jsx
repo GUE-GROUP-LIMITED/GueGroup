@@ -30,7 +30,7 @@ const UILayout = () => {
         </Route>
         <Route path="about" element={<About />} />
         <Route path="sectors" element={<Sectors />} />
-        <Route path="subsidiaries" element={<Sectors />} />
+        <Route path="subsidiaries" element={<Subsidiaries />} />
         <Route path="platforms" element={<Platforms />} />
         <Route path="capabilities" element={<Capabilities />} />
         <Route path="projects" element={<Projects />} />

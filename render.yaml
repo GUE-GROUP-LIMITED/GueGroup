@@ -1,4 +1,4 @@
-# Render static site configuration for GUE Group
+# Render static site configuration for Gue Group
 # This config declares a static site that builds with npm and publishes the `dist` directory.
 #
 # To use:

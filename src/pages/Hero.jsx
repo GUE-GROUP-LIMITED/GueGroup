@@ -15,11 +15,11 @@ const Hero = () => {
         {/* Left Content */}
         <div className={`hero-content ${isVisible ? 'fade-in' : ''}`}>
           <h1 className="hero-headline">
-            Engineering Africa's digital and <span className="italic">industrial future.</span>
+            Gue Group Limited builds Africa's digital and <span className="italic">industrial future.</span>
           </h1>
 
           <p className="hero-description">
-            GUE GROUP LIMITED is a multi-sector holding company
+            Gue Group Limited is a multi-sector holding company
             building scalable solutions for Africa and global markets through
             digital systems, mobility, engineering, industrial infrastructure,
             education, and smart agriculture.
@@ -41,16 +41,16 @@ const Hero = () => {
           {/* Top Image with Badge */}
           <div className="image-card image-top">
             <img
-              src="https://images.pexels.com/photos/8487399/pexels-photo-8487399.jpeg?auto=compress&cs=tinysrgb&w=1600"
-              alt="African women engineers in safety gear at a project site"
+              src="/img/hero.png"
+              alt="Gue Group Limited head office"
             />
           </div>
 
           {/* Bottom Rotated Image */}
           <div className="image-card image-bottom">
             <img
-              src="https://images.pexels.com/photos/9162010/pexels-photo-9162010.jpeg?auto=compress&cs=tinysrgb&w=1600"
-              alt="Construction professional at an African infrastructure site"
+              src="/img/img%20(2).jpg"
+              alt="Corporate team member in an office environment"
             />
             {/* Arrow Button */}
             <div className="arrow-button">

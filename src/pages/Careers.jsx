@@ -72,20 +72,25 @@ const Careers = () => {
 
       <section className="careers-hero">
         <div className="hero-container">
-          <span className="hero-badge">Careers</span>
-          <h1>Join Our Team</h1>
-          <p>
-            GUE GROUP LIMITED is building Africa's future through technology, mobility, engineering,
-            infrastructure, education, and smart agriculture.
-            Join us to work on meaningful projects that transform industries.
-          </p>
+          <div className="careers-hero-copy">
+            <span className="hero-badge">Careers</span>
+            <h1>Join Our Team</h1>
+            <p>
+              Gue Group Limited is building Africa's future through technology, mobility, engineering,
+              infrastructure, education, and smart agriculture.
+              Join us to work on meaningful projects that transform industries.
+            </p>
+          </div>
+          <div className="careers-hero-visual" aria-hidden="true">
+            <img src="/img/staff.png" alt="Gue Group Limited staff team" />
+          </div>
         </div>
       </section>
 
       <section className="careers-content">
         <div className="careers-container">
           <div className="careers-intro animate-on-scroll">
-            <h2>Opportunities at GUE GROUP LIMITED</h2>
+            <h2>Opportunities at Gue Group Limited</h2>
             <p>
               We're seeking talented professionals across our multi-sector subsidiaries to join
               our growing team and contribute to Africa's industrial development.
@@ -107,7 +112,7 @@ const Careers = () => {
           </div>
 
           <div className="careers-benefits animate-on-scroll">
-            <h2>Why Join GUE GROUP LIMITED</h2>
+            <h2>Why Join Gue Group Limited</h2>
             <div className="benefits-grid">
               <div className="benefit-item">
                 <h4>Innovation</h4>

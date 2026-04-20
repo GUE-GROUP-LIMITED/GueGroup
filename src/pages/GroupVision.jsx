@@ -35,7 +35,7 @@ const GroupVision = () => {
 
             <div className="platform-grid">
               <article className="platform-card">
-                <h3>GUE Mobility Limited</h3>
+                <h3>Gue Mobility Limited</h3>
                 <p>Development of mobility systems and transport solutions including:</p>
                 <ul>
                   <li>Fleet management platforms</li>
@@ -46,7 +46,7 @@ const GroupVision = () => {
               </article>
 
               <article className="platform-card">
-                <h3>GUE Smart Farming Ltd</h3>
+                <h3>Gue Smart Farming Ltd</h3>
                 <p>Smart agriculture development including:</p>
                 <ul>
                   <li>Smart cultivation systems</li>
@@ -57,7 +57,7 @@ const GroupVision = () => {
               </article>
 
               <article className="platform-card">
-                <h3>GUE Educational Limited</h3>
+                <h3>Gue Educational Limited</h3>
                 <p>Education and workforce platforms including:</p>
                 <ul>
                   <li>Technical and vocational training</li>
@@ -67,7 +67,7 @@ const GroupVision = () => {
               </article>
 
               <article className="platform-card">
-                <h3>GUE Industrial Parks Ltd</h3>
+                <h3>Gue Industrial Parks Ltd</h3>
                 <p>Development of industrial infrastructure including:</p>
                 <ul>
                   <li>Industrial parks</li>
@@ -87,19 +87,19 @@ const GroupVision = () => {
             <h2>Group Structure</h2>
             <div className="structure-node">
               <span>Holding Company</span>
-              <strong>GUE Group Limited</strong>
+              <strong>Gue Group Limited</strong>
             </div>
             <div className="structure-grid">
               <div>
                 <h3>Operating Subsidiaries</h3>
                 <ul>
-                  <li>GUE Cyber Limited (Digital Systems)</li>
-                  <li>GUE Engineering Limited (Engineering and Mobility)</li>
-                  <li>GUE Realty Limited (Infrastructure and Real Estate)</li>
-                  <li>GUE Mobility Limited (Fleet and Transport Solutions)</li>
-                  <li>GUE Industrial Parks Ltd (Industrial Infrastructure)</li>
-                  <li>GUE Educational Limited (Education and Workforce Development)</li>
-                  <li>GUE Smart Farming Ltd (Smart Agriculture)</li>
+                  <li>Gue Cyber Limited (Digital Systems)</li>
+                  <li>Gue Engineering Limited (Engineering and Mobility)</li>
+                  <li>Gue Realty Limited (Infrastructure and Real Estate)</li>
+                  <li>Gue Mobility Limited (Fleet and Transport Solutions)</li>
+                  <li>Gue Industrial Parks Ltd (Industrial Infrastructure)</li>
+                  <li>Gue Educational Limited (Education and Workforce Development)</li>
+                  <li>Gue Smart Farming Ltd (Smart Agriculture)</li>
                 </ul>
               </div>
               <div>

@@ -7,10 +7,10 @@ import '../css/platforms.css';
 const Subsidiaries = () => {
   const [heroIndex, setHeroIndex] = useState(0);
   const heroImages = [
-    'https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/2286895/pexels-photo-2286895.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/img/hero.png',
+    '/img/img%20(5).jpg',
+    '/img/img%20(4).jpg',
+    '/img/img%20(2).jpg'
   ];
 
   useEffect(() => {
@@ -60,12 +60,10 @@ const Subsidiaries = () => {
         <div className="subs-hero-overlay"></div>
         <div className="subs-hero-container">
           <div className="subs-hero-content animate-on-scroll">
-            <span className="subs-badge">Group Structure</span>
+            <span className="subs-badge">HOLDING COMPANY STRUCTURE</span>
             <h1>Our <span className="highlight">Subsidiaries</span></h1>
             <p className="subs-hero-desc">
-              GUE GROUP LIMITED is a multi-sector holding company with fully
-              structured subsidiaries across technology, mobility, engineering, real estate,
-              manufacturing, education and smart agriculture.
+              Gue Group Limited is a multi-sector holding company that owns and operates seven fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture. Each subsidiary operates independently while contributing to an integrated ecosystem.
             </p>
             <div className="subs-hero-dots" aria-label="Hero image controls">
               {heroImages.map((_, index) => (
@@ -96,10 +94,10 @@ const Subsidiaries = () => {
             <div className="page-cta-inner">
               <h3>Ready to work with our <span className="highlight">subsidiaries?</span></h3>
               <p>
-                Connect with GUE GROUP LIMITED to find the right subsidiary for your specific needs.
+                Connect with Gue Group Limited to find the right subsidiary for your specific needs.
               </p>
               <div className="cta-buttons">
-                <Link to="/contact" className="cta-primary">Contact GUE GROUP LIMITED</Link>
+                <Link to="/contact" className="cta-primary">Contact Gue Group Limited</Link>
                 <Link to="/investor-relations" className="cta-outline">
                   Corporate Structure
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none">

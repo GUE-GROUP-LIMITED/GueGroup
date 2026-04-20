@@ -10,8 +10,8 @@ const sectorItems = [
   {
     title: 'Technology',
     subtitle: 'Digital Systems and Cyber Infrastructure',
-    image: 'https://images.pexels.com/photos/1181233/pexels-photo-1181233.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Black women collaborating on computers in a modern technology workspace',
+    image: '/img/img%20(3).jpg',
+    imageAlt: 'Digital systems team working in a corporate office environment',
     summary: 'We design secure digital foundations with AI systems, cybersecurity, cloud engineering, and enterprise IT support.',
     services: [
       'Artificial Intelligence Systems',
@@ -20,13 +20,13 @@ const sectorItems = [
       'Enterprise IT Consulting'
     ],
     subsidiarySlug: 'gue-cyber',
-    companyLabel: 'GUE Cyber Limited'
+    companyLabel: 'Gue Cyber Limited'
   },
   {
     title: 'Mobility',
     subtitle: 'Fleet, Transport and Smart Movement',
-    image: 'https://images.pexels.com/photos/12555012/pexels-photo-12555012.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'African auto mechanics in a Nigerian workshop repairing a vehicle engine',
+    image: '/img/img%20(2).jpg',
+    imageAlt: 'Office-based operations team supporting mobility and logistics planning',
     summary: 'We develop mobility solutions that improve fleet efficiency, transport operations, and movement of goods and people.',
     services: [
       'Fleet Management',
@@ -35,13 +35,13 @@ const sectorItems = [
       'Smart Mobility Systems'
     ],
     subsidiarySlug: 'gue-mobility',
-    companyLabel: 'GUE Mobility Limited'
+    companyLabel: 'Gue Mobility Limited'
   },
   {
     title: 'Engineering',
     subtitle: 'Technical Services and Industrial Execution',
-    image: 'https://images.pexels.com/photos/34831719/pexels-photo-34831719.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Civil construction crew in Jimeta, Nigeria preparing reinforced concrete columns on site',
+    image: '/img/img%20(1).jpg',
+    imageAlt: 'Engineering team assembling and testing technical components',
     summary: 'We deliver engineering services that support infrastructure delivery, technical procurement, and industrial reliability.',
     services: [
       'Industrial Engineering Services',
@@ -50,13 +50,13 @@ const sectorItems = [
       'Technical Procurement'
     ],
     subsidiarySlug: 'gue-engineering',
-    companyLabel: 'GUE Engineering Limited'
+    companyLabel: 'Gue Engineering Limited'
   },
   {
     title: 'Real Estate',
     subtitle: 'Land Development and Built Assets',
-    image: 'https://images.pexels.com/photos/33952949/pexels-photo-33952949.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Aerial view of Nouakchott, Mauritania showing urban real estate and city development',
+    image: '/img/hero.png',
+    imageAlt: 'Gue Group Limited head office representing infrastructure and property oversight',
     summary: 'We create value through industrial real estate, property development, and logistics-ready land strategies.',
     services: [
       'Industrial Real Estate Development',
@@ -65,13 +65,13 @@ const sectorItems = [
       'Commercial Infrastructure'
     ],
     subsidiarySlug: 'gue-realty',
-    companyLabel: 'GUE Realty Limited'
+    companyLabel: 'Gue Realty Limited'
   },
   {
     title: 'Manufacturing',
     subtitle: 'Production Systems and Industrial Output',
-    image: 'https://images.pexels.com/photos/11515346/pexels-photo-11515346.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Non-branded factory production line for hygiene paper goods such as toilet tissue',
+    image: '/img/img%20(5).jpg',
+    imageAlt: 'Group leadership and planning environment supporting industrial development',
     summary: 'We support manufacturing with production systems, fabrication capability, and industrial supply chain support.',
     services: [
       'Production Systems',
@@ -81,13 +81,13 @@ const sectorItems = [
     ],
     subsidiarySlug: 'gue-industrial-parks',
     websiteUrl: 'https://www.gueindustries.com/',
-    companyLabel: 'GUE Industrial Parks Ltd'
+    companyLabel: 'Gue Industrial Parks Ltd'
   },
   {
     title: 'Education',
     subtitle: 'Workforce Development and Technical Training',
-    image: 'https://images.pexels.com/photos/20853659/pexels-photo-20853659.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Group technical workshop session in Uganda focused on practical workforce skills',
+    image: '/img/img%20(4).jpg',
+    imageAlt: 'Learning and technical training in a collaborative workspace',
     summary: 'We build education pathways that strengthen technical skills, digital literacy, and long-term workforce readiness.',
     services: [
       'Technical Training',
@@ -96,13 +96,13 @@ const sectorItems = [
       'Capacity Development'
     ],
     subsidiarySlug: 'gue-educational',
-    companyLabel: 'GUE Educational Limited'
+    companyLabel: 'Gue Educational Limited'
   },
   {
     title: 'Smart Agriculture',
     subtitle: 'Agro-Industrial Value Chains',
-    image: 'https://images.pexels.com/photos/12995535/pexels-photo-12995535.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    imageAlt: 'Modern mechanized broiler and layer chicken farm with automated feeding lines',
+    image: '/img/img%20(1).jpg',
+    imageAlt: 'Hands-on innovation and prototyping that supports smart farming development',
     summary: 'We operate integrated farming systems across poultry, goat and cattle rearing, fish farming, and agricultural input supply.',
     services: [
       'Poultry Production (Chicken)',
@@ -111,17 +111,17 @@ const sectorItems = [
       'Agricultural Inputs Supply'
     ],
     subsidiarySlug: 'gue-smart-farming',
-    companyLabel: 'GUE Smart Farming Ltd'
+    companyLabel: 'Gue Smart Farming Ltd'
   }
 ];
 
 const Sectors = () => {
   const [heroIndex, setHeroIndex] = useState(0);
   const heroImages = [
-    'https://images.pexels.com/photos/3862630/pexels-photo-3862630.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/3957987/pexels-photo-3957987.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/2286895/pexels-photo-2286895.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/img/img%20(3).jpg',
+    '/img/img%20(1).jpg',
+    '/img/hero.png',
+    '/img/img%20(4).jpg'
   ];
 
   useEffect(() => {
@@ -170,11 +170,10 @@ const Sectors = () => {
         <div className="subs-hero-overlay"></div>
         <div className="subs-hero-container">
           <div className="subs-hero-content animate-on-scroll">
-            <span className="subs-badge">What We Do</span>
+            <span className="subs-badge">Holding Company Portfolio</span>
             <h1>Our <span className="highlight">Sectors</span></h1>
             <p className="subs-hero-desc">
-              These are the sectors we operate in across technology, mobility, engineering,
-              real estate, manufacturing, education, and smart agriculture.
+              These sectors are the operating platforms inside Gue Group's holding-company structure.
             </p>
             <div className="subs-hero-dots" aria-label="Hero image controls">
               {heroImages.map((_, index) => (
@@ -195,7 +194,7 @@ const Sectors = () => {
         <div className="subs-container">
           <div className="sectors-intro animate-on-scroll">
             <p>
-              The sectors below show how GUE GROUP LIMITED creates value through focused operating
+              The sectors below show how Gue Group Limited creates value through focused operating
               capabilities. Our legal subsidiaries are listed separately on the Subsidiaries page.
             </p>
           </div>

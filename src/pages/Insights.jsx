@@ -55,7 +55,7 @@ const Insights = () => {
           <span className="hero-badge">Insights</span>
           <h1>Industry Knowledge</h1>
           <p>
-            GUE GROUP LIMITED shares expertise on technology innovation, industrial development, and
+            Gue Group Limited shares expertise on technology innovation, industrial development, and
             infrastructure solutions shaping Africa's economic future.
           </p>
         </div>

@@ -12,6 +12,29 @@
 .careers-hero .hero-container {
   max-width: 1160px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.9fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.careers-hero-copy {
+  max-width: 760px;
+}
+
+.careers-hero-visual {
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}
+
+.careers-hero-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
 }
 
 .careers-hero .hero-badge {
@@ -180,6 +203,14 @@
   .programs-grid,
   .benefits-grid {
     grid-template-columns: 1fr;
+  }
+
+  .careers-hero .hero-container {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-hero-visual img {
+    min-height: 260px;
   }
 }
 

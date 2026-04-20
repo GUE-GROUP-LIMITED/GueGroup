@@ -31,11 +31,11 @@ const Contact = () => {
 
       <section className="contact-hero">
         <div className="hero-container">
-          <span className="hero-badge">Contact Us</span>
-          <h1>Let's Connect</h1>
+          <span className="hero-badge">Gue Group Limited</span>
+          <h1>Contact the Holding Company</h1>
           <p>
-            Have a question about our services? Want to discuss a partnership or investment opportunity?
-            We'd love to hear from you.
+            Have a question about the group structure, a subsidiary, or a partnership opportunity?
+            Reach out and we will connect you with the right team.
           </p>
         </div>
       </section>
