@@ -125,18 +125,21 @@ h3,
 h4,
 h5,
 h6 {
-    font-weight: 700;
-    line-height: 1.2;
+    font-weight: 800;
+    line-height: 1.25;
     margin-bottom: var(--space-4);
     color: var(--text-primary);
+    letter-spacing: -0.015em;
 }
 
 h1 {
     font-size: var(--font-size-5xl);
+    font-weight: 900;
 }
 
 h2 {
     font-size: var(--font-size-4xl);
+    font-weight: 900;
 }
 
 h3 {

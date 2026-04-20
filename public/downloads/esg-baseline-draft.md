@@ -49,7 +49,7 @@ Approach: compile subsidiary data, perform light audits for each pilot site, and
 
 ## Contact
 
-For ESG inquiries: esg@guegroup.com
+For ESG inquiries: [esg@guegroup.com](mailto:esg@guegroup.com)
 
 ---
 

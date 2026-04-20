@@ -118,10 +118,9 @@ const sectorItems = [
 const Sectors = () => {
   const [heroIndex, setHeroIndex] = useState(0);
   const heroImages = [
-    '/img/img%20(3).jpg',
-    '/img/img%20(1).jpg',
     '/img/hero.png',
-    '/img/img%20(4).jpg'
+    '/img/img%20(2).jpg',
+    '/img/staff.png'
   ];
 
   useEffect(() => {
