@@ -68,13 +68,6 @@ const About = () => {
       level: 'Executive'
     },
     {
-      name: 'Anongo Mkende',
-      role: 'Managing Director / Head of Cyber',
-      image: '/Team/Anongo-Mkende.jpeg',
-      bio: 'ICT, Software, and Cybersecurity — Gue Cyber Limited',
-      level: 'Operational'
-    },
-    {
       name: 'To be appointed',
       role: 'Managing Director / Head of Mobility',
       image: '/img/blank-profile-picture-973460_960_720.webp',
