@@ -1,9 +1,7 @@
 import React from 'react'
 
 const Suspenser = () => {
-  return (
-    <div>Suspenser</div>
-  )
+  return null;
 }
 
 export default Suspenser

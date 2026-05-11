@@ -35,7 +35,7 @@ export const useScrollReveal = (options = {}) => {
  * Batch observer — attaches reveal to ALL .reveal children of a container.
  * More efficient than one hook per element.
  */
-export const useRevealChildren = (selector = '.reveal') => {
+export const useRevealChildren = (selector = '.reveal, .reveal-left, .reveal-right, .reveal-scale') => {
   const containerRef = useRef(null);
 
   useEffect(() => {
