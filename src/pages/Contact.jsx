@@ -6,8 +6,9 @@ import { useRevealChildren } from '../hooks/useScrollReveal';
 import '../css/contact.css';
 
 const Contact = () => {
-  const heroRef = useRevealChildren('.reveal');
-  const formRef = useRevealChildren('.reveal');
+  const REVEAL_SEL = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
+  const heroRef = useRevealChildren(REVEAL_SEL);
+  const formRef = useRevealChildren(REVEAL_SEL);
 
   return (
     <main className="contact-page">

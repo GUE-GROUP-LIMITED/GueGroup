@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Landmark, TrendingUp, Handshake } from 'lucide-react';
+import { Landmark, TrendingUp, Handshake, Building2, Target, Clock, Globe } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import MarqueeTicker from '../components/ui/MarqueeTicker';
@@ -48,6 +48,7 @@ const Home = () => {
   const modelRef      = useRevealChildren(REVEAL_SEL);
   const portfolioRef  = useRevealChildren(REVEAL_SEL);
   const insightsRef   = useRevealChildren(REVEAL_SEL);
+  const ctaRef        = useRevealChildren(REVEAL_SEL);
 
   /* Stats counter animation */
   useEffect(() => {
@@ -189,17 +190,16 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Stats row */}
           <div className="home-stats reveal-group">
             {[
-              { num: '7',  suffix: '',  label: 'Subsidiaries' },
-              { num: '7',  suffix: '',  label: 'Strategic Sectors' },
-              { num: '15', suffix: '+', label: 'Years of Experience' },
-              { num: '2',  suffix: '+', label: 'Countries of Operation' },
-            ].map(({ num, suffix, label }, i) => (
+              { num: '7',  suffix: '',  label: 'Subsidiaries', Icon: Building2 },
+              { num: '7',  suffix: '',  label: 'Strategic Sectors', Icon: Target },
+              { num: '15', suffix: '+', label: 'Years of Experience', Icon: Clock },
+              { num: '2',  suffix: '+', label: 'Countries of Operation', Icon: Globe },
+            ].map(({ num, suffix, label, Icon }, i) => (
               <div className="hstat-row reveal" key={label} style={{ transitionDelay: `${i * 90}ms` }}>
-                <div className="hstat-row__arrow" aria-hidden="true">
-                  <Arrow />
+                <div className="hstat-row__icon" aria-hidden="true">
+                  <Icon size={32} strokeWidth={1.5} color="var(--c-primary)" />
                 </div>
                 <strong data-count={num} data-suffix={suffix}>{num}{suffix}</strong>
                 <span>{label}</span>
@@ -304,7 +304,7 @@ const Home = () => {
       </section>
 
       {/* ═══ CTA BANNER ═══════════════════════════════ */}
-      <section className="home-cta-banner">
+      <section className="home-cta-banner" ref={ctaRef}>
         <div className="container">
           <div className="home-cta-banner__inner reveal">
             <div>

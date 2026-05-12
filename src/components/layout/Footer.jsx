@@ -30,11 +30,7 @@ const Footer = () => {
             <span className="footer__accent-badge">Holding Company · Est. 2024</span>
           </div>
 
-          <div className="footer__reg">
-            <span>RC — 7501599</span>
-            <span>Tax ID — 2520774824861</span>
           </div>
-        </div>
 
         {/* Link columns */}
         <div className="footer__grid">
