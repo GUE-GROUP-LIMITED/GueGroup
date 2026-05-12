@@ -172,105 +172,113 @@
   letter-spacing: 0.06em;
 }
 
-/* Hero visual / collage */
-.home-hero__visual {
-  position: relative;
+/* Hero visual */
+.home-hero__visual { position: relative; }
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
 }
 
-.hero-collage {
+/* ─── Hero Collage v2 ────────────────────────── */
+.hero-collage-v2 {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-4);
-  max-width: 500px;
+  gap: 12px;
+  width: 100%;
+  max-width: 520px;
   margin-left: auto;
 }
 
-.hero-collage__top {
+.hc-top {
   display: flex;
-  gap: var(--sp-4);
-  align-items: flex-end;
+  gap: 12px;
+  align-items: flex-start;
 }
 
-.hero-collage__img-small,
-.hero-collage__img-tall,
-.hero-collage__bottom {
+.hc-img {
   overflow: hidden;
+  border-radius: 20px;
   position: relative;
-  border-radius: var(--r-2xl);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 8px 32px rgba(0,0,0,.12);
 }
 
-.hero-collage__img-small {
-  width: 45%;
-  height: 180px;
-  border-top-right-radius: 40px;
+.hc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--dur-slow) var(--ease-out);
 }
 
-.hero-collage__img-tall {
-  width: 55%;
-  height: 240px;
+.hc-img:hover img { transform: scale(1.04); }
+
+.hc-img--small {
+  width: 42%;
+  height: 190px;
   border-top-left-radius: 40px;
 }
 
-.hero-collage__bottom {
-  height: 220px;
-  width: 100%;
+.hc-img--tall {
+  flex: 1;
+  height: 250px;
+  border-top-right-radius: 40px;
+}
+
+.hc-img--wide {
+  height: 200px;
   border-bottom-left-radius: 40px;
   border-bottom-right-radius: 40px;
 }
 
-.hero-collage img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform var(--dur-slow) var(--ease-out);
-}
-
-.hero-collage__img-small:hover img,
-.hero-collage__img-tall:hover img,
-.hero-collage__bottom:hover img {
-  transform: scale(1.05);
-}
-
-.hero-collage__spin-badge {
+/* Spinning circular badge */
+.spin-badge {
   position: absolute;
-  bottom: 20px;
-  left: 20px;
-  width: 90px;
-  height: 90px;
+  bottom: -28px;
+  left: 28px;
+  width: 88px;
+  height: 88px;
   background: var(--c-primary);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 10;
+  border: 4px solid var(--c-white);
+  box-shadow: 0 4px 16px rgba(0,0,0,.18);
 }
 
-.hero-collage__spin-badge svg {
-  animation: spin 10s linear infinite;
+.spin-badge__ring {
+  position: absolute;
+  inset: 0;
+  animation: spin 12s linear infinite;
   width: 100%;
   height: 100%;
-  position: absolute;
 }
 
-.spin-badge-center {
-  background: var(--c-accent);
-  color: var(--c-primary);
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.spin-badge__text {
+  fill: var(--c-accent);
+  font-size: 10px;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  letter-spacing: 2px;
+}
+
+.spin-badge__center {
+  font-size: var(--text-xl);
+  font-weight: var(--fw-black);
+  color: var(--c-white);
+  line-height: 1;
   z-index: 2;
 }
 
-@keyframes spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+/* ─── Overview section ───────────────────────── */
+
+.home-overview__images {
+  overflow: visible;
+  padding-right: 44px; /* room for stamp badge */
 }
 
-/* ─── Overview section ───────────────────────── */
 .home-overview__inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -279,62 +287,81 @@
   margin-bottom: var(--sp-16);
 }
 
-/* Image stack */
-.overview-img-stack {
+
+/* Ov collage */
+.ov-collage {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: var(--sp-4);
-  position: relative;
-  max-width: 480px;
+  gap: 14px;
+  max-width: 460px;
 }
 
-.ov-img1, .ov-img2 {
-  width: 100%;
+.ov-img-wrap {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(0,0,0,.1);
+}
+
+.ov-img-wrap--top {
   height: 220px;
-  object-fit: cover;
-  border-radius: var(--r-xl);
   border-top-left-radius: 40px;
+}
+
+.ov-img-wrap--bottom {
+  height: 220px;
   border-bottom-right-radius: 40px;
-  box-shadow: var(--shadow-lg);
 }
 
-.ov-spin-badge {
-  top: 50%;
-  left: 100%;
-  transform: translate(-50%, -50%);
-  border: 4px solid var(--c-white);
+.ov-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--dur-slow) var(--ease-out);
 }
 
-.ov-float-card {
+.ov-img-wrap:hover img { transform: scale(1.04); }
+
+/* Stamp badge sits on the right edge between the two images */
+.ov-stamp {
   position: absolute;
+  right: -36px;
   top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translateY(-50%);
+  width: 90px;
+  height: 90px;
   background: var(--c-primary);
-  color: var(--c-white);
-  border-radius: var(--r-xl);
-  padding: var(--sp-4) var(--sp-5);
-  text-align: center;
-  box-shadow: var(--shadow-xl);
-  z-index: 2;
+  border-radius: 50%;
+  border: 4px solid var(--c-white);
+  box-shadow: 0 4px 20px rgba(0,0,0,.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
 }
 
-.ov-float-num {
-  display: block;
-  font-size: var(--text-3xl);
+.ov-stamp__ring {
+  position: absolute;
+  inset: 0;
+  animation: spin 14s linear infinite;
+  width: 100%;
+  height: 100%;
+}
+
+.ov-stamp__text {
+  fill: var(--c-accent);
+  font-size: 9px;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  letter-spacing: 2px;
+}
+
+.ov-stamp__num {
+  font-size: var(--text-xl);
   font-weight: var(--fw-black);
-  color: var(--c-accent);
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-
-.ov-float-label {
-  display: block;
-  font-size: var(--text-xs);
-  color: rgba(255,255,255,.7);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-top: 4px;
+  color: var(--c-white);
+  z-index: 2;
 }
 
 /* Pillars / progress bars */

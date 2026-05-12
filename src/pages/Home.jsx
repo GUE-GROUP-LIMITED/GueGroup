@@ -1,9 +1,11 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Landmark, TrendingUp, Handshake, ArrowRight, Building2, Shield, Truck, Home as HomeIcon, Factory, GraduationCap, Sprout } from 'lucide-react';
+import { Landmark, TrendingUp, Handshake } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import MarqueeTicker from '../components/ui/MarqueeTicker';
+import HeroCollage from '../components/home/HeroCollage';
+import OverviewImages from '../components/home/OverviewImages';
 import useTypewriter from '../hooks/useTypewriter';
 import useParallax from '../hooks/useParallax';
 import { useRevealChildren } from '../hooks/useScrollReveal';
@@ -40,11 +42,12 @@ const Home = () => {
   const parallaxImg = useParallax(0.25);
 
   /* Scroll reveal groups */
-  const heroReveal    = useRevealChildren('.reveal');
-  const overviewRef   = useRevealChildren('.reveal');
-  const modelRef      = useRevealChildren('.reveal');
-  const portfolioRef  = useRevealChildren('.reveal');
-  const insightsRef   = useRevealChildren('.reveal');
+  const REVEAL_SEL = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
+  const heroReveal    = useRevealChildren(REVEAL_SEL);
+  const overviewRef   = useRevealChildren(REVEAL_SEL);
+  const modelRef      = useRevealChildren(REVEAL_SEL);
+  const portfolioRef  = useRevealChildren(REVEAL_SEL);
+  const insightsRef   = useRevealChildren(REVEAL_SEL);
 
   /* Stats counter animation */
   useEffect(() => {
@@ -131,20 +134,7 @@ const Home = () => {
 
           {/* Right image collage */}
           <div className="home-hero__visual reveal-right" ref={parallaxImg} style={{ transitionDelay: '160ms' }}>
-            <div className="hero-collage">
-              <div className="hero-collage__main">
-                <img src="/img/hero.png" alt="Gue Group headquarters" loading="eager" />
-              </div>
-              <div className="hero-collage__side">
-                <div className="hero-collage__img2">
-                  <img src="/img/staff.png" alt="Gue Group team" loading="eager" />
-                </div>
-                <div className="hero-collage__badge">
-                  <span className="badge-num">7+</span>
-                  <span className="badge-sub">Sectors</span>
-                </div>
-              </div>
-            </div>
+            <HeroCollage />
           </div>
         </div>
       </section>
@@ -158,14 +148,7 @@ const Home = () => {
           <div className="home-overview__inner">
             {/* Left: images */}
             <div className="home-overview__images reveal-left">
-              <div className="overview-img-stack">
-                <img src="/img/hero.png" alt="Gue Group operations" loading="lazy" className="ov-img1" />
-                <img src="/img/staff.png" alt="Gue Group leadership" loading="lazy" className="ov-img2" />
-                <div className="ov-float-card">
-                  <span className="ov-float-num" data-count="7" data-suffix="+">7+</span>
-                  <span className="ov-float-label">Operating Companies</span>
-                </div>
-              </div>
+              <OverviewImages />
             </div>
 
             {/* Right: copy + pillars */}
