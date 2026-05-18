@@ -203,6 +203,8 @@ nav.main-nav.topbar-hidden {
 .nav__dropdown-btn {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  text-align: left;
   gap: 4px;
   padding: var(--sp-2) var(--sp-3);
   font-size: var(--text-sm);
@@ -383,12 +385,23 @@ nav.main-nav.topbar-hidden {
     animation: slide-in-left var(--dur-base) var(--ease-out);
   }
 
+  .nav__dropdown {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
   .nav__link,
   .nav__dropdown-btn {
     font-size: var(--text-base);
     padding: var(--sp-3) var(--sp-4);
     width: 100%;
     border-radius: var(--r-lg);
+  }
+
+  .nav__dropdown-btn {
+    justify-content: flex-start !important;
+    text-align: left !important;
   }
 
   .nav__panel {

@@ -20,7 +20,7 @@
 }
 
 .ir-highlight {
-  padding: var(--sp-7);
+  padding: var(--sp-8);
   border: 1px solid var(--c-border);
   border-radius: var(--r-xl);
   transition: all var(--dur-base) var(--ease-out);
