@@ -1,201 +1,202 @@
-import React, { useState, useEffect } from "react";
-import "../../css/nav.css";
-import { Link, useLocation } from "react-router-dom";
+import React, { useState, useEffect, useRef } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import '../../css/nav.css';
+
+/* ── Ripple helper ─────────────────────────────── */
+const addRipple = (e) => {
+  const btn = e.currentTarget;
+  const circle = document.createElement('span');
+  const diameter = Math.max(btn.clientWidth, btn.clientHeight);
+  const radius = diameter / 2;
+  const rect = btn.getBoundingClientRect();
+  circle.style.cssText = `
+    width:${diameter}px;height:${diameter}px;
+    left:${e.clientX - rect.left - radius}px;
+    top:${e.clientY - rect.top - radius}px;
+  `;
+  circle.classList.add('ripple');
+  btn.querySelector('.ripple')?.remove();
+  btn.appendChild(circle);
+};
+
+/* ── SVG Icons ────────────────────────────────── */
+const PhoneIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+  </svg>
+);
+const MailIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+    <polyline points="22,6 12,13 2,6"/>
+  </svg>
+);
+const MapIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+    <circle cx="12" cy="10" r="3"/>
+  </svg>
+);
+const ChevronDown = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+    <polyline points="6 9 12 15 18 9"/>
+  </svg>
+);
+const LinkedInIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+    <circle cx="4" cy="4" r="2"/>
+  </svg>
+);
+const TwitterIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+  </svg>
+);
 
 const Navbar = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isAboutOpen, setIsAboutOpen] = useState(false);
-  const location = useLocation();
+  const [menuOpen, setMenuOpen]       = useState(false);
+  const [scrolled, setScrolled]       = useState(false);
+  const [topbarHidden, setTopbarHidden] = useState(false);
+  const [aboutOpen, setAboutOpen]     = useState(false);
+  const lastScroll                    = useRef(0);
+  const location                      = useLocation();
 
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
-
-  const closeMenu = () => {
-    setIsMenuOpen(false);
-  };
-
-  // Handle scroll effect for navbar
+  /* scroll behaviour */
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      setIsScrolled(scrollTop > 20);
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 10);
+      setTopbarHidden(y > 60 && y > lastScroll.current);
+      lastScroll.current = y;
     };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Handle smooth scroll to section
-  const handleNavClick = (e, sectionId) => {
-    // If we're on the home page and clicking a section link
-    if (location.pathname === '/' && sectionId) {
-      e.preventDefault();
-      const element = document.getElementById(sectionId);
-      if (element) {
-        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-      closeMenu();
-    } else {
-      closeMenu();
-    }
-  };
+  /* close mobile menu on route change */
+  useEffect(() => {
+    setMenuOpen(false);
+    setAboutOpen(false);
+  }, [location]);
 
-  // Handle navigation from other pages to home sections
+  /* lock body scroll when mobile menu open */
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [menuOpen]);
+
+  /* hash scroll */
   useEffect(() => {
     if (location.hash) {
-      const sectionId = location.hash.substring(1);
+      const id = location.hash.slice(1);
       setTimeout(() => {
-        const element = document.getElementById(sectionId);
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      }, 100);
+        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 120);
     }
   }, [location]);
 
-  // Check if nav item is active
-  const isActiveNavItem = (path, section) => {
-    if (path === '/' && location.pathname === '/') {
-      return true;
-    }
-    if (
-      path === '/sectors' &&
-      (location.pathname === '/sectors' ||
-        location.pathname === '/subsidiaries' ||
-        location.pathname === '/platforms' ||
-        location.pathname === '/projects' ||
-        location.pathname === '/capabilities')
-    ) {
-      return true;
-    }
-    if (path === '/about' && location.pathname.startsWith('/about')) {
-      return true;
-    }
-    if (section && location.pathname === '/' && location.hash === `#${section}`) {
-      return true;
-    }
-    return false;
+  const isActive = (path) => {
+    if (path === '/') return location.pathname === '/';
+    return location.pathname.startsWith(path);
   };
 
   return (
-    <nav className={isScrolled ? 'scrolled' : ''}>
-      <div className="nav-container">
-        <Link to="/" className="brand" onClick={closeMenu}>
-          <img src="/img/logo.png" alt="Gue Group" />
-          <span>Gue Group</span>
-        </Link>
+    <>
+      {/* ── Top announcement bar ─────────────────── */}
+      <div className={`topbar${topbarHidden ? ' hidden' : ''}`}>
+        <div className="topbar__inner">
+          <div className="topbar__info">
+            <a href="tel:+2349041157068" className="topbar__item">
+              <PhoneIcon />
+              <span>0904 115 7068</span>
+            </a>
+            <a href="mailto:info@guegroup.com" className="topbar__item">
+              <MailIcon />
+              <span>info@guegroup.com</span>
+            </a>
+            <span className="topbar__item">
+              <MapIcon />
+              <span>HVCH+482, Wannune, Benue, Nigeria</span>
+            </span>
+          </div>
+          <div className="topbar__social">
+            <a href="https://linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <LinkedInIcon />
+            </a>
+            <a href="https://twitter.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <TwitterIcon />
+            </a>
+          </div>
+        </div>
+      </div>
 
-        {/* Hamburger Menu Button */}
-        <button
-          className={`mobile-menu-toggle ${isMenuOpen ? 'active' : ''}`}
-          onClick={toggleMenu}
-          aria-label="Toggle navigation menu"
-          aria-expanded={isMenuOpen}
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        {/* Navigation Links */}
-        <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
-          <Link
-            to="/"
-            className={`nav-item ${isActiveNavItem('/', 'hero') ? 'active' : ''}`}
-            onClick={(e) => handleNavClick(e, 'hero')}
-          >
-            <span className="nav-text">Home</span>
+      {/* ── Main nav ─────────────────────────────── */}
+      <nav className={`main-nav${scrolled ? ' scrolled' : ''}${topbarHidden ? ' topbar-hidden' : ''}`}>
+        <div className="nav__inner">
+          {/* Brand */}
+          <Link to="/" className="nav__brand" onClick={() => setMenuOpen(false)}>
+            <img src="/img/logo.png" alt="Gue Group" className="nav__logo" />
+            <span>Gue Group</span>
           </Link>
 
-          {/* About Dropdown */}
-          <div
-            className={`nav-dropdown-wrapper ${isAboutOpen ? 'open' : ''}`}
-            onMouseEnter={() => setIsAboutOpen(true)}
-            onMouseLeave={() => setIsAboutOpen(false)}
-          >
-            <Link
-              to="/about"
-              className={`nav-item has-dropdown ${isActiveNavItem('/about') ? 'active' : ''}`}
-              onClick={closeMenu}
-            >
-              <span className="nav-text">About</span>
-              <span
-                className="dropdown-arrow-btn"
-                aria-label="Toggle About submenu"
-                onClick={(e) => { e.preventDefault(); e.stopPropagation(); setIsAboutOpen((value) => !value); }}
+          {/* Links — desktop */}
+          <div className={`nav__links${menuOpen ? ' mobile-open' : ''}`}>
+            <Link to="/" className={`nav__link${isActive('/') && location.pathname === '/' ? ' active' : ''}`}>Home</Link>
+
+            {/* About dropdown */}
+            <div className={`nav__dropdown${aboutOpen ? ' open' : ''}`}
+              onMouseEnter={() => setAboutOpen(true)}
+              onMouseLeave={() => setAboutOpen(false)}>
+              <button
+                className="nav__dropdown-btn"
+                onClick={() => setAboutOpen((v) => !v)}
+                aria-expanded={aboutOpen}
               >
-                <svg className="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </span>
-            </Link>
-            <div className="dropdown-panel">
-              <Link to="/about" className="dropdown-link" onClick={closeMenu}>
-                <span className="dropdown-dot"></span>Who We Are
-              </Link>
-              <Link to="/about#mission" className="dropdown-link" onClick={closeMenu}>
-                <span className="dropdown-dot"></span>Mission &amp; Vision
-              </Link>
-              <Link to="/about#leadership" className="dropdown-link" onClick={closeMenu}>
-                <span className="dropdown-dot"></span>Leadership
+                About
+                <ChevronDown />
+              </button>
+              <div className="nav__panel">
+                <Link to="/about" onClick={() => { setAboutOpen(false); setMenuOpen(false); }}>Who We Are</Link>
+                <Link to="/about#mission" onClick={() => { setAboutOpen(false); setMenuOpen(false); }}>Mission &amp; Vision</Link>
+                <Link to="/about#leadership" onClick={() => { setAboutOpen(false); setMenuOpen(false); }}>Leadership</Link>
+              </div>
+            </div>
+
+            <Link to="/sectors"          className={`nav__link${isActive('/sectors') ? ' active' : ''}`}>Sectors</Link>
+            <Link to="/sustainability"   className={`nav__link${isActive('/sustainability') ? ' active' : ''}`}>Sustainability</Link>
+            <Link to="/investor-relations" className={`nav__link${isActive('/investor-relations') ? ' active' : ''}`}>Investors</Link>
+            <Link to="/careers"          className={`nav__link${isActive('/careers') ? ' active' : ''}`}>Careers</Link>
+
+            {/* Mobile-only CTA */}
+            <div className="nav__mobile-cta" style={{ display: 'none' }}>
+              <Link to="/contact" className="nav__cta-btn btn" onClick={addRipple}>
+                <span className="accent-dot" />
+                Contact Us
               </Link>
             </div>
           </div>
 
-          <Link
-            to="/sectors"
-            className={`nav-item ${location.pathname === '/sectors' ? 'active' : ''}`}
-            onClick={closeMenu}
-          >
-            <span className="nav-text">Sectors</span>
-          </Link>
+          {/* Desktop CTA */}
+          <div className="nav__cta">
+            <Link to="/contact" className="nav__cta-btn" onClick={addRipple}>
+              <span className="accent-dot" />
+              Contact Us
+            </Link>
+          </div>
 
-          <Link
-            to="/sustainability"
-            className={`nav-item ${(location.pathname === '/sustainability' || location.pathname === '/insights') ? 'active' : ''}`}
-            onClick={closeMenu}
+          {/* Hamburger */}
+          <button
+            className={`nav__hamburger${menuOpen ? ' open' : ''}`}
+            onClick={() => setMenuOpen((v) => !v)}
+            aria-label="Toggle navigation"
+            aria-expanded={menuOpen}
           >
-            <span className="nav-text">Sustainability</span>
-          </Link>
-
-          <Link
-            to="/investor-relations"
-            className={`nav-item ${location.pathname === '/investor-relations' ? 'active' : ''}`}
-            onClick={closeMenu}
-          >
-            <span className="nav-text">Investors</span>
-          </Link>
-
-          <Link
-            to="/careers"
-            className={`nav-item ${location.pathname === '/careers' ? 'active' : ''}`}
-            onClick={closeMenu}
-          >
-            <span className="nav-text">Careers</span>
-          </Link>
+            <span /><span /><span />
+          </button>
         </div>
-
-        {/* Contact Button */}
-        <div className="nav-cta">
-          <Link
-            to="/contact"
-            className="btn-contact"
-            onClick={closeMenu}
-          >
-            Contact
-          </Link>
-        </div>
-      </div>
-
-      {/* Overlay for mobile menu */}
-      <div
-        className={`menu-overlay ${isMenuOpen ? 'active' : ''}`}
-        onClick={closeMenu}
-        aria-hidden="true"
-      />
-    </nav>
+      </nav>
+    </>
   );
 };
 
