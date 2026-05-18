@@ -54,8 +54,9 @@ const benefits = [
 ];
 
 const Careers = () => {
-  const heroRef  = useRevealChildren('.reveal');
-  const bodyRef  = useRevealChildren('.reveal');
+  const heroRef     = useRevealChildren('.reveal');
+  const programsRef = useRevealChildren('.reveal');
+  const benefitsRef = useRevealChildren('.reveal');
 
   return (
     <main className="careers-page">
@@ -83,7 +84,7 @@ const Careers = () => {
       </section>
 
       {/* ─── Programs ─────────────────────────────── */}
-      <section className="section" ref={bodyRef}>
+      <section className="section" ref={programsRef}>
         <div className="container">
           <div className="section-head center">
             <div className="badge reveal">Opportunities</div>
@@ -117,7 +118,7 @@ const Careers = () => {
       </section>
 
       {/* ─── Benefits ─────────────────────────────── */}
-      <section className="section section-dark">
+      <section className="section section-dark" ref={benefitsRef}>
         <div className="container">
           <div className="section-head center">
             <div className="badge badge--light reveal">Why Join Us</div>
