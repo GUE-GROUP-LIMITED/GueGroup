@@ -94,7 +94,7 @@
   box-shadow: var(--shadow-md);
 }
 
-.sector-card__body { display: flex; flex-direction: column; gap: var(--sp-4); }
+.sector-card__body { display: flex; flex-direction: column; gap: var(--sp-4); padding: var(--sp-8); }
 
 .sector-card__num {
   font-size: var(--text-5xl);
@@ -120,10 +120,10 @@
 .sector-card__services {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-2);
-  padding: var(--sp-4);
+  gap: var(--sp-3);
+  padding: var(--sp-8);
   background: var(--c-light);
-  border-radius: var(--r-lg);
+  border-radius: var(--r-xl);
 }
 
 .sector-card__services li {
