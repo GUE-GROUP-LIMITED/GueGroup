@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
+import HeroCollage from '../components/home/HeroCollage';
 import { useRevealChildren } from '../hooks/useScrollReveal';
 import '../css/careers.css';
 
@@ -54,9 +55,9 @@ const benefits = [
 ];
 
 const Careers = () => {
-  const heroRef     = useRevealChildren('.reveal');
-  const programsRef = useRevealChildren('.reveal');
-  const benefitsRef = useRevealChildren('.reveal');
+  const heroRef     = useRevealChildren();
+  const programsRef = useRevealChildren();
+  const benefitsRef = useRevealChildren();
 
   return (
     <main className="careers-page">
@@ -78,7 +79,11 @@ const Careers = () => {
             </a>
           </div>
           <div className="careers-hero__visual reveal-right">
-            <img src="/img/staff.png" alt="Gue Group Limited team" loading="eager" />
+            <HeroCollage 
+              images={['/img/img (4).jpg', '/img/img (5).jpg', '/img/staff.png']} 
+              badgeText="CAREERS AT GUE GROUP • " 
+              badgeCenter="HIRE" 
+            />
           </div>
         </div>
       </section>

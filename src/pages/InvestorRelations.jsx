@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
+import HeroCollage from '../components/home/HeroCollage';
 import { useRevealChildren } from '../hooks/useScrollReveal';
 import '../css/investor-relations.css';
 
@@ -46,8 +47,8 @@ const governance = [
 ];
 
 const InvestorRelations = () => {
-  const heroRef  = useRevealChildren('.reveal');
-  const bodyRef  = useRevealChildren('.reveal');
+  const heroRef  = useRevealChildren();
+  const bodyRef  = useRevealChildren();
 
   return (
     <main className="ir-page">
@@ -75,7 +76,11 @@ const InvestorRelations = () => {
             </div>
           </div>
           <div className="ir-hero__visual reveal-right">
-            <img src="/img/staff.png" alt="Gue Group leadership" loading="eager" />
+            <HeroCollage 
+              images={['/img/img (1).jpg', '/img/staff.png', '/img/hero.png']} 
+              badgeText="INVESTORS • GUE GROUP • " 
+              badgeCenter="IR" 
+            />
           </div>
         </div>
       </section>

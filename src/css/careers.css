@@ -14,15 +14,7 @@
 }
 
 .careers-hero__visual {
-  border-radius: var(--r-2xl);
-  overflow: hidden;
-  height: 420px;
-}
-
-.careers-hero__visual img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  position: relative;
 }
 
 /* Programs grid */

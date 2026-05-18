@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
+import HeroCollage from '../components/home/HeroCollage';
 import { useRevealChildren } from '../hooks/useScrollReveal';
 import useParallax from '../hooks/useParallax';
 import '../css/about.css';
@@ -131,11 +132,11 @@ const TeamCard = ({ member }) => (
 );
 
 const About = () => {
-  const heroRef      = useRevealChildren('.reveal');
-  const originRef    = useRevealChildren('.reveal');
-  const modelRef     = useRevealChildren('.reveal');
-  const teamRef      = useRevealChildren('.reveal');
-  const esgRef       = useRevealChildren('.reveal');
+  const heroRef      = useRevealChildren();
+  const originRef    = useRevealChildren();
+  const modelRef     = useRevealChildren();
+  const teamRef      = useRevealChildren();
+  const esgRef       = useRevealChildren();
   const parallaxImg  = useParallax(0.2);
 
   return (
@@ -188,10 +189,11 @@ const About = () => {
           </div>
 
           <div className="about-page-hero__visual reveal-right" ref={parallaxImg}>
-            <div className="about-hero-collage">
-              <img src="/img/hero.png" alt="Gue Group headquarters" loading="eager" className="about-hero-img1" />
-              <img src="/img/staff.png" alt="Gue Group team" loading="lazy" className="about-hero-img2" />
-            </div>
+            <HeroCollage 
+              images={['/img/img (2).jpg', '/img/img (3).jpg', '/img/hero.png']} 
+              badgeText="OUR HOLDING COMPANY • GUE GROUP • " 
+              badgeCenter="EST" 
+            />
           </div>
         </div>
       </section>

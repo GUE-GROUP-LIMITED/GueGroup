@@ -15,25 +15,26 @@ const SpinBadge = ({ text, center }) => (
   </div>
 );
 
-const HeroCollage = () => (
+const HeroCollage = ({ 
+  images = ['/img/img (1).jpg', '/img/staff.png', '/img/hero.png'],
+  badgeText = "GUE GROUP LIMITED • MULTI-SECTOR • ",
+  badgeCenter = "7+"
+}) => (
   <div className="hero-collage-v2">
     {/* Top row: small left + tall right */}
     <div className="hc-top">
       <div className="hc-img hc-img--small">
-        <img src="/img/img (1).jpg" alt="Gue Group office" loading="eager" />
+        <img src={images[0]} alt="Gue Group visuals" loading="eager" />
       </div>
       <div className="hc-img hc-img--tall">
-        <img src="/img/staff.png" alt="Gue Group leadership" loading="eager" />
+        <img src={images[1]} alt="Gue Group visuals" loading="eager" />
       </div>
     </div>
 
     {/* Bottom: wide image */}
     <div className="hc-img hc-img--wide">
-      <img src="/img/hero.png" alt="Gue Group headquarters" loading="eager" />
-      <SpinBadge
-        text="GUE GROUP LIMITED • MULTI-SECTOR • "
-        center="7+"
-      />
+      <img src={images[2]} alt="Gue Group visuals" loading="eager" />
+      <SpinBadge text={badgeText} center={badgeCenter} />
     </div>
   </div>
 );
