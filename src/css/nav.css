@@ -203,6 +203,8 @@ nav.main-nav.topbar-hidden {
 .nav__dropdown-btn {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  text-align: left;
   gap: 4px;
   padding: var(--sp-2) var(--sp-3);
   font-size: var(--text-sm);
