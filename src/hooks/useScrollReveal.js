@@ -1,4 +1,4 @@
-import { useEffect, useRef, useCallback } from 'react';
+import { useEffect, useRef } from 'react';
 
 /**
  * Attaches scroll-reveal animation to a ref'd element.
@@ -19,13 +19,27 @@ export const useScrollReveal = (options = {}) => {
         }
       },
       {
-        threshold: options.threshold ?? 0.12,
-        rootMargin: options.rootMargin ?? '0px 0px -60px 0px',
+        threshold: options.threshold ?? 0.05,
+        // No negative offset — avoids silently blocking elements near
+        // the bottom of the page.
+        rootMargin: options.rootMargin ?? '0px 0px 0px 0px',
       }
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
+
+    // Fallback: if the element is already in view on mount (or the
+    // observer never fires), reveal it after 1.8 s.
+    const fallback = setTimeout(() => {
+      if (el && !el.classList.contains('revealed')) {
+        el.classList.add('revealed');
+      }
+    }, 1800);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallback);
+    };
   }, []);
 
   return ref;
@@ -54,11 +68,31 @@ export const useRevealChildren = (selector = '.reveal, .reveal-left, .reveal-rig
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      {
+        // rootMargin '0px' — no negative offset so bottom-of-page elements
+        // are never silently blocked from triggering.
+        threshold: 0.05,
+        rootMargin: '0px 0px 0px 0px',
+      }
     );
 
     elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+
+    // Safety fallback: after 1.8 s force-reveal anything the observer
+    // missed (elements already in view on load, or at the very bottom
+    // of a long page where the scroll threshold was never crossed).
+    const fallback = setTimeout(() => {
+      elements.forEach((el) => {
+        if (!el.classList.contains('revealed')) {
+          el.classList.add('revealed');
+        }
+      });
+    }, 1800);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallback);
+    };
   }, [selector]);
 
   return containerRef;
