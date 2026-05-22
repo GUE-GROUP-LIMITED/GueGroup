@@ -174,7 +174,7 @@ const TeamCard = ({ member }) => (
           {member.x && (
             <a href={member.x} target="_blank" rel="noopener noreferrer" className="team-card__li team-card__li--x" aria-label="X (Twitter)">
               <XIcon size={16} />
-              <span>Xr</span>
+              <span> (Twitter)</span>
             </a>
           )}
         </div>
