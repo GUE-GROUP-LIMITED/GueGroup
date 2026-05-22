@@ -68,13 +68,6 @@ const teamMembers = [
     level: 'Governance'
   },
   {
-    name: 'Peter Aloho',
-    role: 'Group Company Secretary',
-    image: '/Team/team/Peter-Aloho.jpeg',
-    bio: 'Administration and management graduate with extensive experience supporting startups and operating organizations since 2014.',
-    level: 'Governance'
-  },
-  {
     name: 'Philip Dzer',
     role: 'Group Managing Director (GMD)',
     image: '/Team/Philip-Dzer.png',
@@ -102,6 +95,13 @@ const teamMembers = [
     image: '/img/blank-profile-picture-973460_960_720.webp',
     bio: 'Real Estate and Consultancy — Gue Realty Limited',
     level: 'Operational'
+  },
+  {
+    name: 'Enoch Aondo',
+    role: 'Head Gue Cyber',
+    image: '/Team/team/Enoch-Aondo.jpeg',
+    bio: 'Head of Gue Cyber and its Services',
+    level: 'Executive'
   },
   {
     name: 'Nenge Philip',
