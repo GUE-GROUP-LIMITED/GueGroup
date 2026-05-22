@@ -539,7 +539,18 @@
 
 .model-card:hover .model-card__accent { transform: scaleX(1); }
 
-/* ─── Portfolio ──────────────────────────────── */
+/* ─── Portfolio / Divisions ──────────────────── */
+
+/* Section gets a dramatic angled top edge via clip-path */
+.home-portfolio {
+  position: relative;
+  clip-path: polygon(0 60px, 100% 0, 100% 100%, 0 100%);
+  padding-top: calc(var(--sp-24) + 60px) !important;
+  margin-top: -40px;
+  background: var(--c-light);
+  z-index: 1;
+}
+
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -550,11 +561,19 @@
 .portfolio-card {
   border-radius: var(--r-xl);
   overflow: hidden;
+  transition: transform var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out);
 }
 
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+/* ── Clip-path on the image wrapper ── */
 .portfolio-card__img {
   position: relative;
-  height: 200px;
+  height: 220px;
   overflow: hidden;
 }
 
@@ -562,11 +581,56 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform var(--dur-slow) var(--ease-out);
+  transition: transform var(--dur-slow) var(--ease-out),
+              clip-path var(--dur-slow) var(--ease-out);
 }
 
-.portfolio-card:hover .portfolio-card__img img {
-  transform: scale(1.06);
+/* Card 1 — Hexagon top / flat bottom */
+.portfolio-card:nth-child(1) .portfolio-card__img img {
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 100% 100%, 0 100%, 0 50%);
+}
+.portfolio-card:nth-child(1):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Card 2 — Parallelogram / diagonal slice */
+.portfolio-card:nth-child(2) .portfolio-card__img img {
+  clip-path: polygon(8% 0%, 100% 0%, 92% 100%, 0% 100%);
+}
+.portfolio-card:nth-child(2):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Card 3 — Arrow pointing down (chevron bottom) */
+.portfolio-card:nth-child(3) .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 80%, 50% 100%, 0% 80%);
+}
+.portfolio-card:nth-child(3):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Card 4 — Swooped / wave bottom */
+.portfolio-card:nth-child(4) .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 100%, 25% 90%, 0% 100%);
+}
+.portfolio-card:nth-child(4):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Card 5 — Top-right notch cut */
+.portfolio-card:nth-child(5) .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 78% 0%, 100% 20%, 100% 100%, 0% 100%);
+}
+.portfolio-card:nth-child(5):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Card 6 — Diamond / rhombus crop */
+.portfolio-card:nth-child(6) .portfolio-card__img img {
+  clip-path: polygon(12% 0%, 100% 0%, 88% 100%, 0% 100%);
+}
+.portfolio-card:nth-child(6):hover .portfolio-card__img img {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
 }
 
 .portfolio-card__cat {
@@ -581,10 +645,12 @@
   letter-spacing: 0.06em;
   padding: 3px 10px;
   border-radius: var(--r-full);
+  z-index: 2;
 }
 
 .portfolio-card__body {
   padding: var(--sp-5);
+  background: var(--c-white);
 }
 
 .portfolio-card__body h3 {
@@ -614,6 +680,7 @@
   display: flex;
   justify-content: center;
 }
+
 
 /* ─── Strategic insights ─────────────────────── */
 .insights-grid {
