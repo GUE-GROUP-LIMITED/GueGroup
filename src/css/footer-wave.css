@@ -1,0 +1,83 @@
+/* ═══════════════════════════════════════════════════════
+   FOOTER WAVE — pre-footer animated SVG divider
+   A professional, clean, and elegant wave transition.
+   ═══════════════════════════════════════════════════════ */
+
+.footer-wave {
+  position: absolute;
+  top: -98px; /* Sit exactly above the footer top boundary, overlapping the previous section */
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100px; /* Precise height of the wave transition zone */
+  z-index: 2;
+  overflow: hidden; /* Hide horizontal overflow from the wide sliding SVGs */
+  pointer-events: none; /* Let clicks pass through to any background content */
+}
+
+.footer-wave__svg {
+  position: absolute;
+  left: 0;
+  width: 200%; /* Make the SVG twice as wide for seamless translation looping */
+  height: 100%;
+  display: block;
+}
+
+/* ── Back wave — slower, lighter, creating depth ── */
+.footer-wave__svg--back {
+  bottom: -2px;
+  fill: var(--c-primary);
+  opacity: 0.15;
+  /* Smooth horizontal sliding */
+  animation: wave-slide-back 24s linear infinite;
+}
+
+/* ── Front wave — faster, solid footer background colour ── */
+.footer-wave__svg--front {
+  bottom: -1px; /* Align perfectly with footer background to avoid a 1px rendering gap */
+  fill: var(--c-primary-dark);
+  /* Smooth horizontal sliding in the opposite direction */
+  animation: wave-slide-front 16s linear infinite;
+}
+
+.footer-wave__path {
+  /* SVG vector rendering optimizations */
+  vector-effect: non-scaling-stroke;
+}
+
+/* ── Seamless Horizontal sliding loop animations ── */
+/* Shift by 50% moves exactly one full wavelength (1440px), which is perfectly identical, 
+   creating an infinite, seamless loop animation. */
+
+@keyframes wave-slide-back {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes wave-slide-front {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ── Responsive Scaling: smaller waves on mobile ── */
+@media (max-width: 768px) {
+  .footer-wave {
+    top: -68px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-wave {
+    top: -48px;
+    height: 50px;
+  }
+}

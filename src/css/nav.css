@@ -374,15 +374,20 @@ nav.main-nav.topbar-hidden {
     display: flex;
     flex-direction: column;
     position: fixed;
-    top: var(--total-nav);
+    /* top is controlled by React inline style (topbarHidden state)
+       so it always matches the navbar’s own position exactly. */
     left: 0;
     right: 0;
     bottom: 0;
+    /* sit above topbar (1001) and nav (1000) */
+    z-index: 1002;
     background: var(--c-white);
     padding: var(--sp-6) var(--sp-8) var(--sp-8);
     gap: var(--sp-2);
     overflow-y: auto;
-    animation: slide-in-left var(--dur-base) var(--ease-out);
+    animation: slide-down var(--dur-base) var(--ease-out);
+    /* Smooth transition if top changes while open (e.g. scroll up) */
+    transition: top var(--dur-base) var(--ease-out);
   }
 
   .nav__dropdown {
@@ -435,12 +440,27 @@ nav.main-nav.topbar-hidden {
 }
 
 @media (max-width: 480px) {
+  /* Topbar is hidden via display:none on small screens,
+     so --topbar-h resolves to 0 and var(--total-nav) = var(--nav-h).
+     The .topbar-hidden rule above still handles the scrolled case. */
   .nav__links.mobile-open {
-    top: var(--nav-h);
+    padding: var(--sp-5) var(--sp-5) var(--sp-8);
   }
 }
 
 /* ─── Page push-down offset ──────────────────── */
 .nav-offset {
   padding-top: var(--total-nav);
+}
+
+/* ─── Mobile drawer animation ────────────────── */
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
