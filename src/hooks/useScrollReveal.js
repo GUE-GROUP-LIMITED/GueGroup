@@ -20,9 +20,9 @@ export const useScrollReveal = (options = {}) => {
       },
       {
         threshold: options.threshold ?? 0.05,
-        // No negative offset — avoids silently blocking elements near
-        // the bottom of the page.
-        rootMargin: options.rootMargin ?? '0px 0px 0px 0px',
+        // Positive bottom margin triggers 200px before entry to prevent
+        // bottom-of-page elements from being blocked by scroll limits.
+        rootMargin: options.rootMargin ?? '0px 0px 200px 0px',
       }
     );
 
@@ -69,10 +69,10 @@ export const useRevealChildren = (selector = '.reveal, .reveal-left, .reveal-rig
         });
       },
       {
-        // rootMargin '0px' — no negative offset so bottom-of-page elements
-        // are never silently blocked from triggering.
+        // Positive bottom margin triggers 200px before entry to prevent
+        // bottom-of-page elements from being blocked by scroll limits.
         threshold: 0.05,
-        rootMargin: '0px 0px 0px 0px',
+        rootMargin: '0px 0px 200px 0px',
       }
     );
 
