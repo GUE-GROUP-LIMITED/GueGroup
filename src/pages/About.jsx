@@ -86,7 +86,7 @@ const teamMembers = [
     role: 'Company Secretary',
     image: '/Team/team/Peter-Aloho.jpeg',
     bio: 'Administration and management graduate with extensive experience supporting startups and operating organizations since 2014.',
-    level: 'Executive'
+    level: 'Governance'
   },
 
   {
