@@ -30,13 +30,13 @@ const financialHighlights = [
 ];
 
 const subsidiaries = [
-  { name: 'Gue Cyber Limited',        sector: 'Cybersecurity & Digital Systems',    focus: 'AI Systems, Cybersecurity, Cloud Engineering, Enterprise IT',      url: 'https://guecyber.com' },
+  { name: 'Gue Cyber Limited',        sector: 'Cybersecurity & Digital Systems',    focus: 'AI Systems, Cybersecurity, Cloud Engineering, Enterprise IT',      url: 'https://www.guecyber.ng' },
   { name: 'Gue Engineering Limited',  sector: 'Engineering & Mobility',             focus: 'Automotive Engineering, Vehicle Refurbishment, Industrial Services', url: 'https://www.gueengineering.com/' },
-  { name: 'Gue Mobility Limited',     sector: 'Mobility & Transport',               focus: 'Fleet Platforms, Commercial Transport, Smart Mobility Solutions',    url: 'https://www.guegroup.com/' },
+  { name: 'Gue Mobility Limited',     sector: 'Mobility & Transport',               focus: 'Fleet Platforms, Commercial Transport, Smart Mobility Solutions',    url: 'https://guemobility.com/' },
   { name: 'Gue Realty Limited',       sector: 'Real Estate & Infrastructure',       focus: 'Industrial Real Estate, Property Investment, Logistics Infrastructure', url: 'https://www.guerealty.com/' },
   { name: 'Gue Industrial Parks Ltd', sector: 'Industrial Infrastructure',          focus: 'Industrial Parks, Manufacturing Clusters, Distribution Infrastructure', url: 'https://www.gueindustries.com/' },
-  { name: 'Gue Educational Limited',  sector: 'Education & Workforce Development',  focus: 'Technical Training, Workforce Upskilling, STEM Initiatives',        url: 'https://www.guegroup.com/' },
-  { name: 'Gue Smart Farming Ltd',    sector: 'Smart Agriculture',                  focus: 'Smart Farming Systems, Agro-Industrial Support, Farm Infrastructure', url: 'https://www.guegroup.com/' },
+  { name: 'Gue Educational Limited',  sector: 'Education & Workforce Development',  focus: 'Technical Training, Workforce Upskilling, STEM Initiatives',        url: 'https://guevte.com/' },
+  { name: 'Gue Smart Farming Ltd',    sector: 'Smart Agriculture',                  focus: 'Smart Farming Systems, Agro-Industrial Support, Farm Infrastructure', url: 'https://guesmartfarming.com/' },
 ];
 
 const governance = [

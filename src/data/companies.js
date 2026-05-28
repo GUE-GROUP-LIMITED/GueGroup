@@ -24,7 +24,7 @@ const companies = [
     ],
     specialization: 'Digital Systems and Cyber Infrastructure',
     logo: '/img/logo.png',
-    url: 'https://guecyber.com'
+    url: 'https://www.guecyber.ng'
   },
   {
     name: 'Gue Engineering Limited',
@@ -76,7 +76,7 @@ const companies = [
     ],
     specialization: 'Mobility Systems and Transport Operations',
     logo: '/img/logo.png',
-    url: 'https://www.gueindustries.com/'
+    url: 'https://guemobility.com/'
   },
   {
     name: 'Gue Realty Limited',
@@ -128,7 +128,7 @@ const companies = [
     ],
     specialization: 'Industrial Infrastructure and Distribution Networks',
     logo: '/img/logo.png',
-    url: 'https://www.guegroup.com/'
+    url: 'https://www.gueindustries.com/'
   },
   {
     name: 'Gue Educational Limited',
@@ -154,7 +154,7 @@ const companies = [
     ],
     specialization: 'Education Systems and Capacity Development',
     logo: '/img/logo.png',
-    url: 'https://www.guegroup.com/'
+    url: 'https://guevte.com/'
   },
   {
     name: 'Gue Smart Farming Ltd',
@@ -180,7 +180,7 @@ const companies = [
     ],
     specialization: 'Smart Agriculture and Agro-Industrial Systems',
     logo: '/img/logo.png',
-    url: 'https://www.guegroup.com/'
+    url: 'https://guesmartfarming.com/'
   }
 ];
 

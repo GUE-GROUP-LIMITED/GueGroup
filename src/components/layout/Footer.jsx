@@ -69,13 +69,13 @@ const Footer = () => {
           {/* Subsidiaries */}
           <div className="footer__col">
             <h5>Subsidiary Websites</h5>
-            <a href="https://guecyber.com" target="_blank" rel="noopener noreferrer">Gue Cyber Limited</a>
+            <a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer">Gue Cyber Limited</a>
             <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">Gue Engineering Limited</a>
-            <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Mobility Limited</a>
+            <a href="https://guemobility.com/" target="_blank" rel="noopener noreferrer">Gue Mobility Limited</a>
             <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">Gue Realty Limited</a>
             <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">Gue Industrial Parks Ltd</a>
-            <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Educational Limited</a>
-            <a href="https://www.guegroup.com/" target="_blank" rel="noopener noreferrer">Gue Smart Farming Ltd</a>
+            <a href="https://guevte.com/" target="_blank" rel="noopener noreferrer">Gue Educational Limited</a>
+            <a href="https://guesmartfarming.com/" target="_blank" rel="noopener noreferrer">Gue Smart Farming Ltd</a>
           </div>
         </div>
 
