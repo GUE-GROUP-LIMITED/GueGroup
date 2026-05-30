@@ -92,9 +92,9 @@ const Footer = () => {
           <p className="footer__copyright">©{new Date().getFullYear()} Gue Group Limited. All rights reserved.</p>
 
           <div className="footer__social">
-            <a href="https://linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><LI /></a>
+            <a href="https://www.linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><LI /></a>
             <a href="https://twitter.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><TW /></a>
-            <a href="https://facebook.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FB /></a>
+            <a href="https://www.facebook.com/share/1BAP4613Dn/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FB /></a>
             <a href="https://instagram.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><IG /></a>
           </div>
         </div>

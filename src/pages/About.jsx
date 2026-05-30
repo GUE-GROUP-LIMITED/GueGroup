@@ -64,7 +64,7 @@ const teamMembers = [
     role: 'Founding Partner & Non-Executive Director',
     image: '/Team/team/Oglaya-Jensen1.jpeg',
     bio: 'Founding partner of Gue Group Limited with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective.',
-    linkedin: 'https://www.linkedin.com/in/oglaya-jensen-1a8578151/',
+    linkedin: 'https://www.linkedin.com/in/oglaya-jensen-9a8657237/',
     level: 'Governance'
   },
   {
@@ -72,6 +72,7 @@ const teamMembers = [
     role: 'Group Managing Director (GMD)',
     image: '/Team/Philip-Dzer.png',
     bio: 'Veteran engineer with over 35 years of experience spanning the Benue Ministry of Works, non-profit organizations, and multiple sectors.',
+    linkedin: 'https://www.linkedin.com/in/philip-dzer-b2671a40a/',
     level: 'Executive'
   },
   {
@@ -86,6 +87,7 @@ const teamMembers = [
     role: 'Company Secretary',
     image: '/Team/team/Peter-Aloho.jpeg',
     bio: 'Administration and management graduate with extensive experience supporting startups and operating organizations since 2014.',
+    linkedin: 'https://www.linkedin.com/in/aloho-peter-2b2116180',
     level: 'Governance'
   },
 

@@ -82,7 +82,7 @@
 
   /* Layout */
   --container: 1280px;
-  --nav-h:     70px;
+  --nav-h:     150px;
   --topbar-h:  38px;
   --total-nav: calc(var(--nav-h) + var(--topbar-h));
 }
@@ -98,6 +98,7 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -106,9 +107,13 @@ body {
   line-height: 1.65;
   color: var(--c-charcoal);
   background: var(--c-white);
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  overflow-x: clip;
 }
 
 img, video {

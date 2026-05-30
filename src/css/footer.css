@@ -49,28 +49,42 @@
 .footer__logo-block {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-4);
-  max-width: 320px;
+  gap: var(--sp-3);
+  max-width: 420px;
 }
 
 .footer__logo {
   display: flex;
   align-items: center;
-  gap: var(--sp-3);
-  font-size: 1.1rem;
-  font-weight: var(--fw-black);
-  color: var(--c-white);
-  letter-spacing: -0.02em;
-   span{
-    color:var(--c-white);
-   }
+  gap: var(--sp-1);
 }
 
 .footer__logo img {
-  width: 36px;
-  height: 36px;
+  width: 180px;
+  height: auto;
+  max-height: 88px;
   object-fit: contain;
-  filter: brightness(0) invert(1);
+}
+
+.footer__logo span {
+  color: var(--c-white);
+  font-size: 1.05rem;
+  font-weight: var(--fw-black);
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .footer__logo img {
+    width: 150px;
+    max-height: 72px;
+  }
+
+  .footer__logo span {
+    font-size: 0.98rem;
+  }
 }
 
 .footer__tagline {

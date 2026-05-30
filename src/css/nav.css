@@ -97,6 +97,7 @@ nav.main-nav {
   height: var(--nav-h);
   background: rgba(255,255,255,.98);
   border-bottom: 1px solid rgba(0,72,56,.08);
+  overflow: visible;
   transition:
     top var(--dur-base) var(--ease-out),
     background var(--dur-base) ease,
@@ -128,21 +129,42 @@ nav.main-nav.topbar-hidden {
 .nav__brand {
   display: flex;
   align-items: center;
-  gap: var(--sp-3);
+  gap: 0;
   font-weight: var(--fw-black);
   font-size: 1.05rem;
   color: var(--c-primary);
   letter-spacing: -0.02em;
   flex-shrink: 0;
   transition: opacity var(--dur-fast) ease;
+  transform: translateY(-18px);
 }
 
 .nav__brand:hover { opacity: 0.82; }
 
 .nav__logo {
-  width: 34px;
-  height: 34px;
+  width: 200px;
+  height: 200px;
+  max-height: 200px;
   object-fit: contain;
+  transform: translateY(12px);
+}
+
+@media (max-width: 960px) {
+  .nav__logo {
+    width: 150px;
+    height: 150px;
+    max-height: 150px;
+    transform: translateY(8px);
+  }
+}
+
+@media (max-width: 640px) {
+  .nav__logo {
+    width: 120px;
+    height: 120px;
+    max-height: 120px;
+    transform: translateY(4px);
+  }
 }
 
 /* ─── Links ──────────────────────────────────── */
@@ -151,6 +173,7 @@ nav.main-nav.topbar-hidden {
   align-items: center;
   gap: var(--sp-1);
   margin-left: auto;
+  transform: translateY(-18px);
 }
 
 .nav__link {
@@ -159,8 +182,8 @@ nav.main-nav.topbar-hidden {
   align-items: center;
   gap: 4px;
   padding: var(--sp-2) var(--sp-3);
-  font-size: var(--text-sm);
-  font-weight: var(--fw-semi);
+  font-size: 0.95rem;
+  font-weight: var(--fw-bold);
   color: var(--c-charcoal);
   border-radius: var(--r-md);
   transition: color var(--dur-fast) ease, background var(--dur-fast) ease;
@@ -207,8 +230,8 @@ nav.main-nav.topbar-hidden {
   text-align: left;
   gap: 4px;
   padding: var(--sp-2) var(--sp-3);
-  font-size: var(--text-sm);
-  font-weight: var(--fw-semi);
+  font-size: 0.95rem;
+  font-weight: var(--fw-bold);
   color: var(--c-charcoal);
   border-radius: var(--r-md);
   transition: color var(--dur-fast) ease, background var(--dur-fast) ease;
@@ -295,6 +318,7 @@ nav.main-nav.topbar-hidden {
 .nav__cta {
   margin-left: var(--sp-4);
   flex-shrink: 0;
+  transform: translateY(-18px);
 }
 
 .nav__cta-btn {
@@ -462,5 +486,13 @@ nav.main-nav.topbar-hidden {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .nav__brand,
+  .nav__links,
+  .nav__cta {
+    transform: translateY(-8px);
   }
 }

@@ -136,7 +136,7 @@ const Navbar = () => {
             </span>
           </div>
           <div className="topbar__social">
-            <a href="https://linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <LinkedInIcon />
             </a>
             <a href="https://twitter.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
@@ -151,8 +151,7 @@ const Navbar = () => {
         <div className="nav__inner">
           {/* Brand */}
           <Link to="/" className="nav__brand" onClick={() => setMenuOpen(false)}>
-            <img src="/img/logo.png" alt="Gue Group" className="nav__logo" />
-            <span>Gue Group</span>
+            <img src="/img/logo1.png" alt="Gue Group Limited" className="nav__logo" />
           </Link>
 
           {/* Links — desktop + mobile drawer */}
