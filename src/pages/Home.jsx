@@ -1,13 +1,8 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Landmark, TrendingUp, Handshake, Building2, Target, Clock, Globe } from 'lucide-react';
+import { Building2, Target, Clock, Globe } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
-import MarqueeTicker from '../components/ui/MarqueeTicker';
-import HeroCollage from '../components/home/HeroCollage';
-import OverviewImages from '../components/home/OverviewImages';
-import useTypewriter from '../hooks/useTypewriter';
-import useParallax from '../hooks/useParallax';
 import { useRevealChildren } from '../hooks/useScrollReveal';
 import companies from '../data/companies';
 import '../css/home.css';
@@ -32,25 +27,21 @@ const Arrow = () => (
 );
 
 const Home = () => {
-  /* Typewriter on hero subtitle */
-  const typed = useTypewriter(
-    ['Integrated. Multi-sector. Built for scale.', 'Governance. Capital. Growth.', 'Africa\'s Holding Company of the Future.'],
-    { typeSpeed: 65, deleteSpeed: 30, pauseTime: 2400 }
-  );
+  const [heroImageIndex, setHeroImageIndex] = useState(0);
+  const heroPhotos = [
+    '/img/officetables.jpeg',
+    '/img/managerwithstaffinuniform.jpeg',
+    '/img/manageratcompanybillboard.jpeg',
+    '/img/officebuildingfront.jpeg',
+  ];
 
-  /* Parallax on hero image panel */
-  const parallaxImg = useParallax(0.25);
-
-  /* Scroll reveal groups */
   const REVEAL_SEL = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
-  const heroReveal    = useRevealChildren(REVEAL_SEL);
-  const overviewRef   = useRevealChildren(REVEAL_SEL);
-  const modelRef      = useRevealChildren(REVEAL_SEL);
-  const portfolioRef  = useRevealChildren(REVEAL_SEL);
-  const insightsRef   = useRevealChildren(REVEAL_SEL);
-  const ctaRef        = useRevealChildren(REVEAL_SEL);
+  const heroReveal = useRevealChildren(REVEAL_SEL);
+  const overviewRef = useRevealChildren(REVEAL_SEL);
+  const storyRef = useRevealChildren(REVEAL_SEL);
+  const portfolioRef = useRevealChildren(REVEAL_SEL);
+  const ctaRef = useRevealChildren(REVEAL_SEL);
 
-  /* Stats counter animation */
   useEffect(() => {
     const counters = document.querySelectorAll('[data-count]');
     const obs = new IntersectionObserver((entries) => {
@@ -61,145 +52,169 @@ const Home = () => {
         const step = Math.ceil(end / 40);
         const timer = setInterval(() => {
           start += step;
-          if (start >= end) { target.textContent = end + (target.dataset.suffix || ''); clearInterval(timer); }
-          else target.textContent = start + (target.dataset.suffix || '');
+          if (start >= end) {
+            target.textContent = end + (target.dataset.suffix || '');
+            clearInterval(timer);
+          } else {
+            target.textContent = start + (target.dataset.suffix || '');
+          }
         }, 35);
         obs.unobserve(target);
       });
     }, { threshold: 0.5 });
+
     counters.forEach((el) => obs.observe(el));
     return () => obs.disconnect();
   }, []);
 
-  const featured = companies.slice(0, 6);
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setHeroImageIndex((prev) => (prev + 1) % heroPhotos.length);
+    }, 5000);
+
+    return () => clearInterval(timer);
+  }, [heroPhotos.length]);
+
+  const featured = companies;
+
+  const portfolioTagsBySlug = {
+    'gue-cyber': ['Cybersecurity', 'IT Support', 'CBT Center'],
+    'gue-engineering': ['Software', 'AI & DevOps', 'UBA Moni'],
+    'gue-realty': ['Real Estate', 'Investment', 'Development'],
+    'gue-smart-farming': ['Agriculture', 'Feed Mill', 'Aquaculture'],
+    'gue-industrial-parks': ['Manufacturing', 'Consumer Goods', 'AfCFTA'],
+    'gue-educational': ['TVET', 'NBTE Accredited', 'LMS'],
+    'gue-mobility': ['Mobility', 'Fleet', 'Smart Tech'],
+    'gue-cyber-belgium': ['IT Consulting', 'Belgium', 'GueInsight'],
+  };
+
+  const getCountryCode = (country) => (country === 'Belgium' ? 'BE' : 'NG');
+  const getPortfolioTags = (co) => portfolioTagsBySlug[co.slug] || [co.category, co.stage, co.regCountry];
 
   return (
     <main className="home-page">
       <Navbar />
 
-      {/* ═══ HERO ═══════════════════════════════════ */}
       <section className="home-hero" ref={heroReveal}>
-        <div className="home-hero__bg-shape" aria-hidden="true" />
-        <div className="home-hero__dots" aria-hidden="true" />
+        <div className="home-hero__slides" aria-hidden="true">
+          {heroPhotos.map((photo, index) => (
+            <div
+              key={photo}
+              className={`home-hero__slide ${index === heroImageIndex ? 'active' : ''}`}
+              style={{ backgroundImage: `url(${photo})` }}
+            />
+          ))}
+        </div>
+        <div className="home-hero__bg" aria-hidden="true" />
+        <div className="home-hero__grid" aria-hidden="true" />
 
-        <div className="container home-hero__inner">
-          {/* Left copy */}
-          <div className="home-hero__copy">
-            <div className="badge reveal" style={{ transitionDelay: '0ms' }}>
-              Holding Company
+        <div className="container">
+          <div className="home-hero__inner">
+            <div className="home-hero__eyebrow reveal" style={{ transitionDelay: '0ms' }}>
+              <span className="hero-dot" aria-hidden="true" />
+              <span>NG GUE GROUP LIMITED · RC 7501599 · INCORPORATED MAY 2024</span>
             </div>
 
             <h1 className="home-hero__title reveal" style={{ transitionDelay: '80ms' }}>
-              Gue Group<br />
-              <span className="home-hero__title-line">Limited</span>
+              One Group.<br />
+              <span className="line-red">Eight Companies.</span><br />
+              <span className="line-green">Endless Possibilities.</span>
             </h1>
 
-            <p className="home-hero__typed reveal" style={{ transitionDelay: '160ms' }} aria-live="polite">
-              {typed}<span className="cursor" aria-hidden="true">|</span>
-            </p>
-
             <p className="home-hero__desc reveal" style={{ transitionDelay: '240ms' }}>
-              A holding company with a structured portfolio of subsidiaries across technology,
-              engineering, mobility, real estate, infrastructure, education, and smart agriculture.
+              Gue Group Limited is a Nigerian multi-sector holding company with active subsidiaries across
+              technology, cybersecurity, engineering, real estate, smart farming, industrial manufacturing,
+              education, and mobility, operating across Nigeria and Belgium.
             </p>
 
             <div className="home-hero__actions reveal" style={{ transitionDelay: '320ms' }}>
-              <Link to="/subsidiaries" className="btn btn-primary" onClick={addRipple}>
-                <span className="btn-arrow">View Subsidiaries <Arrow /></span>
+              <Link to={{ pathname: '/', hash: '#subsidiaries' }} className="btn btn-primary" onClick={addRipple}>
+                <span className="btn-arrow">Explore Our Companies <Arrow /></span>
               </Link>
-              <Link to="/investor-relations" className="btn btn-outline">
-                Corporate Structure
+              <Link to="/about" className="btn btn-outline">
+                About the Group
               </Link>
             </div>
 
-            {/* Stats */}
-            <div className="home-hero__stats reveal" style={{ transitionDelay: '400ms' }}>
-              <div className="hstat">
-                <strong data-count="7" data-suffix="">7</strong>
-                <span>Subsidiaries</span>
-              </div>
-              <div className="hstat">
-                <strong data-count="7" data-suffix="">7</strong>
-                <span>Strategic Sectors</span>
-              </div>
-              <div className="hstat">
-                <strong>2024</strong>
-                <span>Incorporated</span>
-              </div>
-              <div className="hstat">
-                <strong data-count="15" data-suffix="+">15+</strong>
-                <span>Years Experience</span>
-              </div>
+            <div className="hero-sectors reveal" style={{ transitionDelay: '400ms' }}>
+              <span className="sector-pill pill-r">Technology</span>
+              <span className="sector-pill pill-r">Cybersecurity</span>
+              <span className="sector-pill pill-n">Engineering</span>
+              <span className="sector-pill pill-n">Real Estate</span>
+              <span className="sector-pill pill-n">Mobility</span>
+              <span className="sector-pill pill-g">Smart Farming</span>
+              <span className="sector-pill pill-g">Industrial Parks</span>
+              <span className="sector-pill pill-g">Education</span>
             </div>
-          </div>
-
-          {/* Right image collage */}
-          <div className="home-hero__visual reveal-right" ref={parallaxImg} style={{ transitionDelay: '160ms' }}>
-            <HeroCollage />
           </div>
         </div>
       </section>
 
-      {/* ═══ TICKER ══════════════════════════════════ */}
-      <MarqueeTicker />
+      <div className="home-trust">
+        <span className="home-trust__item">CAC Registered · RC 7501599</span>
+        <span className="home-trust__item">8 Active Subsidiaries</span>
+        <span className="home-trust__item">Nigeria &amp; Belgium</span>
+        <span className="home-trust__item">Incorporated May 2024</span>
+        <span className="home-trust__item">Tax ID: 2520774824861</span>
+      </div>
 
-      {/* ═══ OVERVIEW ════════════════════════════════ */}
       <section className="section home-overview" id="about" ref={overviewRef}>
         <div className="container">
-          <div className="home-overview__inner">
-            {/* Left: images */}
-            <div className="home-overview__images reveal-left">
-              <OverviewImages />
-            </div>
+          <div className="section-head">
+            <div className="badge reveal">Group at a Glance</div>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Building Across Seven Sectors</h2>
+          </div>
 
-            {/* Right: copy + pillars */}
-            <div className="home-overview__content">
-              <div className="badge reveal">About the Group</div>
-              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>
-                Why Gue Group is structured as a holding company
-              </h2>
-              <p className="reveal" style={{ transitionDelay: '160ms' }}>
-                A holding-company model allows the group to create value through ownership,
-                governance, and portfolio management rather than a single operating business.
-                Each subsidiary retains operational independence while the group provides
-                capital, oversight, and strategic direction.
-              </p>
+          <div className="home-glance-grid reveal-group">
+            {[
+              { value: '8', label: 'Active Subsidiaries', color: '#CC2020' },
+              { value: '7', label: 'Sectors', color: '#1A7A3C' },
+              { value: '2', label: 'Countries', color: '#4A6FA5' },
+              { value: '2010', label: 'Origin Year', color: '#D97706' },
+              { value: 'N+', label: 'Nigerian Operations', color: '#22C55E' },
+              { value: 'E+', label: 'European Presence', color: '#0EA5E9' },
+            ].map(({ value, label, color }) => (
+              <article className="home-glance-card reveal" key={label}>
+                <div className="home-glance-value" style={{ color }}>{value}</div>
+                <div className="home-glance-label">{label}</div>
+              </article>
+            ))}
+          </div>
 
-              <div className="overview-pillars reveal-group" style={{ transitionDelay: '240ms' }}>
-                {[
-                  { label: 'Governance', value: 90, desc: 'Centralized leadership sets direction, standards, and capital priorities.' },
-                  { label: 'Portfolio Growth', value: 78, desc: 'Each subsidiary scales independently while aligned to group strategy.' },
-                  { label: 'Risk Balance', value: 85, desc: 'Multiple sectors spread opportunity and reduce single-market reliance.' },
-                ].map(({ label, value, desc }) => (
-                  <div className="pillar reveal" key={label}>
-                    <div className="pillar__header">
-                      <span>{label}</span>
-                      <span>{value}%</span>
-                    </div>
-                    <div className="pillar__bar">
-                      <div className="pillar__fill" style={{ '--target': `${value}%` }} />
-                    </div>
-                    <p>{desc}</p>
-                  </div>
-                ))}
-              </div>
+          <div className="home-about-block reveal-group">
+            <div className="badge reveal">About the Group</div>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Gue Group Limited</h2>
+            <p className="reveal" style={{ transitionDelay: '160ms' }}>
+              Gue Group Limited (RC 7501599) is the holding company for a portfolio of eight active
+              subsidiaries incorporated under the Companies and Allied Matters Act 2020. The Group was
+              established in May 2024 to formalize a business portfolio that traces its roots to
+              Gabbito ICT World, founded in Makurdi, Benue State in 2010.
+            </p>
+            <p className="reveal" style={{ transitionDelay: '240ms' }}>
+              Over 16 years, the group's businesses evolved from a single IT support operation into
+              a diversified group spanning technology, real estate, agriculture, manufacturing,
+              education, and mobility, with an international presence in Belgium through Gue Cyber.
+            </p>
+            <p className="reveal" style={{ transitionDelay: '320ms' }}>
+              The Group's mission is to build sustainable, Nigeria-led businesses that create employment,
+              develop skills, and drive economic growth across the sectors in which it operates.
+            </p>
 
-              <Link to="/about" className="btn btn-primary reveal" style={{ transitionDelay: '360ms' }} onClick={addRipple}>
-                <span className="btn-arrow">About the Group <Arrow /></span>
-              </Link>
-            </div>
+            <Link to="/about" className="btn btn-primary reveal" style={{ transitionDelay: '380ms' }} onClick={addRipple}>
+              <span className="btn-arrow">Read Full Group Story <Arrow /></span>
+            </Link>
           </div>
 
           <div className="home-stats reveal-group">
             {[
-              { num: '7',  suffix: '',  label: 'Subsidiaries', Icon: Building2 },
-              { num: '7',  suffix: '',  label: 'Strategic Sectors', Icon: Target },
+              { num: '8', suffix: '', label: 'Subsidiaries', Icon: Building2 },
+              { num: '7', suffix: '', label: 'Strategic Sectors', Icon: Target },
               { num: '15', suffix: '+', label: 'Years of Experience', Icon: Clock },
-              { num: '2',  suffix: '+', label: 'Countries of Operation', Icon: Globe },
+              { num: '2', suffix: '+', label: 'Countries of Operation', Icon: Globe },
             ].map(({ num, suffix, label, Icon }, i) => (
               <div className="hstat-row reveal" key={label} style={{ transitionDelay: `${i * 90}ms` }}>
                 <div className="hstat-row__icon" aria-hidden="true">
-                  <Icon size={32} strokeWidth={1.5} color="var(--c-primary)" />
+                  <Icon size={32} strokeWidth={1.5} color="#F0F6FF" />
                 </div>
                 <strong data-count={num} data-suffix={suffix}>{num}{suffix}</strong>
                 <span>{label}</span>
@@ -209,60 +224,89 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ═══ OPERATING MODEL ══════════════════════════ */}
-      <section className="section section-dark home-model" ref={modelRef}>
+      <section className="section section-dark home-story" ref={storyRef}>
         <div className="container">
-          <div className="home-model__head">
-            <div>
-              <div className="badge badge--light">Operating Model</div>
-              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>How the holding company creates value</h2>
-            </div>
-            <Link to="/investor-relations" className="btn btn-outline-light reveal" style={{ transitionDelay: '80ms' }}>
-              <span className="btn-arrow">Full Structure <Arrow /></span>
-            </Link>
+          <div className="section-head center">
+            <div className="badge badge--light reveal">Group Structure</div>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Leadership and Corporate History</h2>
+            <p className="reveal" style={{ transitionDelay: '160ms' }}>
+              Access the full board profile and timeline in dedicated pages while keeping key context on the homepage.
+            </p>
           </div>
 
-          <div className="home-model__grid reveal-group">
-            {[
-              { n: '01', title: 'Capital Allocation', body: 'We direct resources to subsidiaries and opportunities with the strongest long-term potential.' },
-              { n: '02', title: 'Shared Oversight', body: 'Group-level oversight supports discipline, consistency, and clear reporting across subsidiaries.' },
-              { n: '03', title: 'Strategic Expansion', body: 'New platforms can be added as the group expands into adjacent markets and sectors.' },
-              { n: '04', title: 'Operational Independence', body: 'Subsidiaries retain focus on their industries while benefiting from the holding structure.' },
-            ].map(({ n, title, body }) => (
-              <div className="model-card card reveal" key={n}>
-                <span className="model-card__num">{n}</span>
-                <h3>{title}</h3>
-                <p>{body}</p>
-                <div className="model-card__accent" aria-hidden="true" />
-              </div>
-            ))}
+          <div className="home-story-grid reveal-group">
+            <article className="home-story-card reveal">
+              <h3>Group Leadership</h3>
+              <p>
+                Gue Group operates under board governance. Leadership profiles are centrally managed
+                at the group level for consistency across all subsidiaries.
+              </p>
+              <Link to="/about#leadership" className="home-story-link">
+                View Leadership <Arrow />
+              </Link>
+            </article>
+
+            <article className="home-story-card reveal">
+              <h3>Corporate History</h3>
+              <p>
+                The group journey began in 2010 and evolved into a formal holding structure in 2024,
+                with subsidiary expansion across Nigeria and Belgium through 2026.
+              </p>
+              <Link to="/about" className="home-story-link">
+                View About Page <Arrow />
+              </Link>
+            </article>
+          </div>
+
+          <div className="home-story-actions reveal">
+            <Link to="/about" className="btn btn-outline-light">
+              <span className="btn-arrow">Explore About Page <Arrow /></span>
+            </Link>
+            <Link to="/investor-relations" className="btn btn-outline-light">
+              <span className="btn-arrow">View Group Structure <Arrow /></span>
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* ═══ PORTFOLIO ════════════════════════════════ */}
-      <section className="section section-light home-portfolio" ref={portfolioRef}>
+      <section className="section section-dark home-portfolio" id="subsidiaries" ref={portfolioRef}>
         <div className="container">
           <div className="section-head center">
             <div className="badge reveal">Subsidiary Portfolio</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our operating companies</h2>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our Eight Companies</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              Each subsidiary focuses on its own operational growth within a defined sector.
+              Each subsidiary is independently incorporated, sector-focused, and operated with
+              its own management while aligned under Gue Group's holding structure.
             </p>
           </div>
 
           <div className="portfolio-grid reveal-group">
             {featured.map((co) => (
-              <article className="portfolio-card card reveal" key={co.slug}>
-                <div className="portfolio-card__img">
-                  <img src={co.image} alt={co.imageAlt} loading="lazy" />
-                  <span className="portfolio-card__cat">{co.category}</span>
-                </div>
+              <article className="portfolio-card reveal" key={co.slug} style={{ '--accent': co.accentColor }}>
+                <div className="portfolio-card__accent" aria-hidden="true" />
                 <div className="portfolio-card__body">
-                  <h3>{co.name}</h3>
-                  <p>{co.tagline}</p>
+                  <div className="portfolio-card__header">
+                    <div className="portfolio-card__logo" aria-hidden="true">{getCountryCode(co.regCountry)}</div>
+                    <div>
+                      <h3>{co.name}</h3>
+                      <div className="portfolio-card__meta">
+                        {co.rc} · TAX ID {co.taxId} · {co.regCountry.toUpperCase()}
+                      </div>
+                    </div>
+                  </div>
+
+                  <p>{co.description}</p>
+
+                  <div className="portfolio-card__tags">
+                    {getPortfolioTags(co).map((tag) => (
+                      <span key={`${co.slug}-${tag}`} className="portfolio-card__tag">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
                   <a href={co.url} target="_blank" rel="noopener noreferrer" className="portfolio-card__link">
-                    <span className="btn-arrow">Visit Website <Arrow /></span>
+                    Visit Website <Arrow />
                   </a>
                 </div>
               </article>
@@ -270,40 +314,13 @@ const Home = () => {
           </div>
 
           <div className="portfolio-cta reveal">
-            <Link to="/subsidiaries" className="btn btn-primary" onClick={addRipple}>
+            <Link to={{ pathname: '/', hash: '#subsidiaries' }} className="btn btn-outline-light" onClick={addRipple}>
               <span className="btn-arrow">View All Subsidiaries <Arrow /></span>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ═══ STRATEGIC VIEW ═══════════════════════════ */}
-      <section className="section home-insights" ref={insightsRef}>
-        <div className="container">
-          <div className="section-head center">
-            <div className="badge reveal">Strategic View</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>What investors &amp; partners should know</h2>
-          </div>
-
-          <div className="insights-grid reveal-group">
-            {[
-              { Icon: Landmark,    title: 'Built for structure', body: 'The group is designed to keep ownership, control, and operating execution clearly separated.' },
-              { Icon: TrendingUp,  title: 'Built for expansion', body: 'Each subsidiary adds depth while broadening the group\'s sector coverage.' },
-              { Icon: Handshake,   title: 'Built for credibility', body: 'The clear holding-company model makes the structure easier to understand for partners and investors.' },
-            ].map(({ Icon, title, body }, i) => (
-              <div className={`insight-card${i === 1 ? ' insight-card--featured' : ''} reveal`} key={title}>
-                <div className="insight-card__icon" aria-hidden="true">
-                  <Icon size={28} strokeWidth={1.5} />
-                </div>
-                <h3>{title}</h3>
-                <p>{body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══ CTA BANNER ═══════════════════════════════ */}
       <section className="home-cta-banner" ref={ctaRef}>
         <div className="container">
           <div className="home-cta-banner__inner reveal">

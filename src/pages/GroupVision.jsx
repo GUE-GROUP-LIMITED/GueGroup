@@ -10,16 +10,17 @@ const GroupVision = () => {
 
       <section className="vision-hero">
         <div className="vision-container">
-          <span className="vision-badge">About • Group Vision</span>
-          <h1>Building an Integrated Multi-Sector Ecosystem</h1>
+          <span className="vision-badge">Group Vision</span>
+          <h1>Building a Connected Group of Operating Companies</h1>
           <p>
-            We are a multi-sector holding company with fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education and smart agriculture, building an integrated ecosystem from production to distribution.
+            Gue Group Limited is a multi-sector holding company with operating companies across
+            technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture.
           </p>
           <p>
-            Our end-to-end ecosystem provides full value chain control from production to distribution across Africa, leveraging strong assets and diversified operations.
+            The Group is structured to connect capability, capital, and delivery across the portfolio.
           </p>
           <p>
-            Pan-African expansion is enabled by AfCFTA, giving us access to a 1.3B+ population and cross-border manufacturing and distribution advantages.
+            That structure supports long-term expansion across Nigeria, Belgium, and wider markets.
           </p>
         </div>
       </section>
@@ -29,14 +30,14 @@ const GroupVision = () => {
           <div className="vision-section">
             <h2>Strategic Platforms</h2>
             <p>
-              These strategic platforms represent the group's scale agenda across talent,
-              production, logistics, and sector integration.
+              These platforms represent the Group’s scale agenda across talent, production,
+              logistics, and sector integration.
             </p>
 
             <div className="platform-grid">
               <article className="platform-card">
                 <h3>Gue Mobility Limited</h3>
-                <p>Development of mobility systems and transport solutions including:</p>
+                <p>Mobility and transport solutions including:</p>
                 <ul>
                   <li>Fleet management platforms</li>
                   <li>Vehicle refurbishment programs</li>
@@ -68,7 +69,7 @@ const GroupVision = () => {
 
               <article className="platform-card">
                 <h3>Gue Industrial Parks Ltd</h3>
-                <p>Development of industrial infrastructure including:</p>
+                <p>Industrial infrastructure including:</p>
                 <ul>
                   <li>Industrial parks</li>
                   <li>Manufacturing clusters</li>
@@ -79,7 +80,7 @@ const GroupVision = () => {
             </div>
 
             <p className="platform-note">
-              These platforms represent core engines of the group's long-term strategic direction.
+              These platforms are part of the Group’s long-term operating model.
             </p>
           </div>
 
@@ -91,7 +92,7 @@ const GroupVision = () => {
             </div>
             <div className="structure-grid">
               <div>
-                <h3>Operating Subsidiaries</h3>
+                <h3>Operating Companies</h3>
                 <ul>
                   <li>Gue Cyber Limited (Digital Systems)</li>
                   <li>Gue Engineering Limited (Engineering and Mobility)</li>

@@ -1,0 +1,73 @@
+/* Insights page brand overrides (scoped) */
+.insights-page--brand {
+  background: #EDF0F5;
+}
+
+.insights-page--brand .insights-hero {
+  background:
+    radial-gradient(circle at 18% 24%, rgba(204, 32, 32, 0.22), transparent 44%),
+    linear-gradient(135deg, #0F1A3A 0%, #1A2B5E 62%, #1A7A3C 100%);
+}
+
+.insights-page--brand .insights-hero .hero-badge {
+  background: rgba(255, 255, 255, 0.92);
+  color: #1A2B5E;
+  border: 1px solid rgba(204, 32, 32, 0.42);
+}
+
+.insights-page--brand .insights-hero h1 {
+  font-family: var(--font-heading);
+  color: #F0F6FF;
+}
+
+.insights-page--brand .insights-hero p {
+  color: rgba(240, 246, 255, 0.88);
+}
+
+.insights-page--brand .insights-intro,
+.insights-page--brand .insight-card,
+.insights-page--brand .insights-focus {
+  border-color: rgba(26, 43, 94, 0.16);
+  box-shadow: 0 8px 24px rgba(26, 43, 94, 0.06);
+}
+
+.insights-page--brand .insights-intro h2,
+.insights-page--brand .insight-card h3,
+.insights-page--brand .insights-focus h2,
+.insights-page--brand .topic-item h4 {
+  color: #0F1A3A;
+}
+
+.insights-page--brand .insights-intro p,
+.insights-page--brand .insight-card p,
+.insights-page--brand .topic-item p {
+  color: #4E6276;
+}
+
+.insights-page--brand .insight-card:hover {
+  border-color: rgba(204, 32, 32, 0.3);
+  box-shadow: 0 16px 36px rgba(15, 26, 58, 0.14);
+}
+
+.insights-page--brand .insight-category {
+  background: rgba(204, 32, 32, 0.1);
+  color: #8F1616;
+  border: 1px solid rgba(204, 32, 32, 0.22);
+}
+
+.insights-page--brand .insight-date {
+  color: #6F8398;
+}
+
+.insights-page--brand .read-more {
+  color: #1A2B5E;
+}
+
+.insights-page--brand .read-more:hover {
+  color: #CC2020;
+}
+
+.insights-page--brand .topic-item {
+  background: #F8FAFD;
+  border-color: rgba(26, 122, 60, 0.25);
+}

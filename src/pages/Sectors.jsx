@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Shield, Truck, Wrench, Building, Factory,
@@ -47,11 +47,11 @@ const Sectors = () => {
         <div className="container sectors-hero__inner">
           <div className="badge badge--light reveal">Holding Company Portfolio</div>
           <h1 className="reveal" style={{ transitionDelay: '80ms' }}>
-            Our <span style={{ color: 'var(--c-accent)' }}>7 Sectors</span>
+            Our <span style={{ color: 'var(--c-accent)' }}>7 Operating Sectors</span>
           </h1>
           <p className="reveal" style={{ transitionDelay: '160ms' }}>
             These sectors are the operating platforms inside Gue Group's holding-company structure.
-            The sectors below show how Gue Group Limited creates value through focused operating capabilities.
+            Each one is designed to create value through focused operating capabilities across Nigeria and Belgium.
           </p>
 
           {/* Sector icon grid */}
@@ -62,6 +62,36 @@ const Sectors = () => {
                 <span>{title}</span>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section sectors-lead">
+        <div className="container">
+          <div className="sectors-lead__inner reveal">
+            <div className="sectors-lead__copy">
+              <div className="badge">Group framework</div>
+              <h2>Operating sectors built around the holding company</h2>
+              <p>
+                Gue Group organizes each subsidiary around a focused operating model so the Group can
+                scale capability, governance, and execution without losing sector clarity.
+              </p>
+            </div>
+
+            <div className="sectors-lead__stats" aria-label="Group sector highlights">
+              <div className="sectors-lead__stat">
+                <strong>8</strong>
+                <span>Active subsidiaries</span>
+              </div>
+              <div className="sectors-lead__stat">
+                <strong>7</strong>
+                <span>Operating sectors</span>
+              </div>
+              <div className="sectors-lead__stat">
+                <strong>2</strong>
+                <span>Countries of operation</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

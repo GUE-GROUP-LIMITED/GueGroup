@@ -14,7 +14,7 @@ const CookiePolicy = () => {
         <div className="policy-hero-container">
           <span className="policy-badge">Legal</span>
           <h1>Cookie Policy</h1>
-          <p>How we handle cookies and tracking on our website</p>
+          <p>How Gue Group Limited handles cookies and tracking on this website</p>
         </div>
       </section>
 

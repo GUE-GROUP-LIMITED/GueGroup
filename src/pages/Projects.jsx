@@ -31,19 +31,44 @@ const Projects = () => {
 
       <section className="projects-hero">
         <div className="hero-container">
-          <span className="hero-badge">Our Projects</span>
-          <h1>Delivered Solutions</h1>
+          <span className="hero-badge">Group Portfolio</span>
+          <h1>Projects That Turn Capability Into Delivery</h1>
           <p>
-            Gue Group Limited delivers integrated solutions across engineering, technology, and infrastructure
-            that drive growth and industrial development.
+            Gue Group Limited delivers integrated projects across engineering, technology, and infrastructure
+            to support growth, execution, and industrial development.
           </p>
         </div>
       </section>
 
       <section className="projects-content">
         <div className="projects-container">
+          <div className="projects-lead animate-on-scroll">
+            <div className="projects-lead__copy">
+              <span className="section-label">Execution record</span>
+              <h2>Projects are where the Group’s ideas become visible outcomes.</h2>
+              <p>
+                The portfolio reflects the practical side of the business: delivery, implementation,
+                and the operational work that supports the wider group structure.
+              </p>
+            </div>
+            <div className="projects-lead__cards">
+              <article>
+                <strong>Operational</strong>
+                <p>Focused on work that improves how businesses, assets, and systems perform.</p>
+              </article>
+              <article>
+                <strong>Cross-sector</strong>
+                <p>Spanning technology, mobility, infrastructure, and engineering delivery.</p>
+              </article>
+              <article>
+                <strong>Partnership-ready</strong>
+                <p>Structured to support collaboration with clients, operators, and investors.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="projects-intro animate-on-scroll">
-            <h2>Completed and Ongoing Initiatives</h2>
+            <h2>Completed and Ongoing Work</h2>
             <p>
               Our portfolio includes completed projects and ongoing initiatives across engineering,
               technology, and infrastructure development.

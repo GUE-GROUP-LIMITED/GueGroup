@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/postbuild-seo.mjs && npm run seo:verify",
+    "seo:verify": "npm run seo:verify-static",
+    "seo:verify-static": "node scripts/verify-seo-routes.mjs && node scripts/verify-sitemap-robots.mjs",
+    "seo:smoke-live": "node scripts/smoke-seo-live.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

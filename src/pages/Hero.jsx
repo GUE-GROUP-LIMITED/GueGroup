@@ -15,14 +15,13 @@ const Hero = () => {
         {/* Left Content */}
         <div className={`hero-content ${isVisible ? 'fade-in' : ''}`}>
           <h1 className="hero-headline">
-            Gue Group Limited builds Africa's digital and <span className="italic">industrial future.</span>
+            Gue Group Limited builds connected <span className="italic">digital and industrial capabilities.</span>
           </h1>
 
           <p className="hero-description">
-            Gue Group Limited is a multi-sector holding company
-            building scalable solutions for Africa and global markets through
-            digital systems, mobility, engineering, industrial infrastructure,
-            education, and smart agriculture.
+            Gue Group Limited is a multi-sector holding company building scalable capabilities
+            for Africa and global markets through digital systems, mobility, engineering,
+            industrial infrastructure, education, and smart agriculture.
           </p>
 
           {/* CTA Buttons */}

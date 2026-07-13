@@ -1,0 +1,35 @@
+name: Live SEO Smoke
+
+on:
+  workflow_dispatch:
+    inputs:
+      site_url:
+        description: "Base URL to test (for example: https://www.guegroup.com)"
+        required: false
+        type: string
+      expected_canonical_base:
+        description: "Expected canonical base URL"
+        required: false
+        type: string
+  schedule:
+    - cron: "0 6 * * *"
+
+jobs:
+  smoke:
+    name: Smoke Check Live SEO
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run live SEO smoke test
+        env:
+          SITE_URL: ${{ inputs.site_url || vars.SITE_URL || 'https://www.guegroup.com' }}
+          EXPECTED_CANONICAL_BASE: ${{ inputs.expected_canonical_base || vars.EXPECTED_CANONICAL_BASE || 'https://www.guegroup.com' }}
+        run: node scripts/smoke-seo-live.mjs

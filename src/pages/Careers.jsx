@@ -68,11 +68,11 @@ const Careers = () => {
         <div className="container careers-hero__inner">
           <div className="careers-hero__copy">
             <div className="badge badge--light reveal">Careers</div>
-            <h1 className="reveal" style={{ transitionDelay: '80ms' }}>Join Our Team</h1>
+            <h1 className="reveal" style={{ transitionDelay: '80ms' }}>Build With Gue Group</h1>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
               Gue Group Limited is building Africa's future through technology, mobility, engineering,
-              infrastructure, education, and smart agriculture. Join us to work on meaningful projects
-              that transform industries.
+              infrastructure, education, and smart agriculture. Join a team focused on real delivery
+              and long-term group growth.
             </p>
             <a href="mailto:careers@guegroup.com" className="btn btn-accent reveal" style={{ transitionDelay: '240ms' }} onClick={addRipple}>
               <span className="btn-arrow">Apply Now <Mail size={16} /></span>
@@ -91,12 +91,37 @@ const Careers = () => {
       {/* ─── Programs ─────────────────────────────── */}
       <section className="section" ref={programsRef}>
         <div className="container">
+          <div className="careers-lead reveal-group">
+            <div className="careers-lead__copy reveal">
+              <div className="badge">Talent pipeline</div>
+              <h2>Careers at the Group are designed around capability, growth, and execution.</h2>
+              <p>
+                The opportunities below reflect the kinds of roles that support our operating companies,
+                our platforms, and the work that moves the wider business forward.
+              </p>
+            </div>
+            <div className="careers-lead__cards">
+              <article className="reveal">
+                <strong>Across the Group</strong>
+                <p>Roles that support shared services, delivery teams, and sector-specific work.</p>
+              </article>
+              <article className="reveal">
+                <strong>Learning oriented</strong>
+                <p>Opportunities for early-career professionals, specialists, and developing leaders.</p>
+              </article>
+              <article className="reveal">
+                <strong>Purpose driven</strong>
+                <p>Built around meaningful work that contributes to industrial and economic growth.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="section-head center">
             <div className="badge reveal">Opportunities</div>
             <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Opportunities at Gue Group Limited</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              We're seeking talented professionals across our multi-sector subsidiaries to join
-              our growing team and contribute to Africa's industrial development.
+              We’re seeking talented professionals across the Group to join our growing team and
+              contribute to Africa’s industrial development.
             </p>
           </div>
 

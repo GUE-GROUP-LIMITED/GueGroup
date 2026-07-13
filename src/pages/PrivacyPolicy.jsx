@@ -14,7 +14,7 @@ const PrivacyPolicy = () => {
         <div className="policy-hero-container">
           <span className="policy-badge">Legal</span>
           <h1>Privacy Policy</h1>
-          <p>Your privacy is important to us</p>
+          <p>How Gue Group Limited collects and protects personal information</p>
         </div>
       </section>
 

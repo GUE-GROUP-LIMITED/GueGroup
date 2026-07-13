@@ -17,6 +17,14 @@ static_sites:
     # client-side routing (BrowserRouter) can handle the path. This prevents 404s
     # when users open routes directly in production.
     routes:
+      - type: redirect
+        source: /subsidiaries
+        destination: /#subsidiaries
+        status: 301
+      - type: redirect
+        source: /subsidiaries/
+        destination: /#subsidiaries
+        status: 301
       - type: rewrite
         source: "/*"
         destination: "/index.html"

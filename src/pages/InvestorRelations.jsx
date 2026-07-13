@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   Building2, BarChart3, Globe, Layers,
   FileText, ShieldCheck, AlertTriangle, Megaphone,
-  Mail, Phone, MapPin, ArrowRight, ExternalLink, TrendingUp
+  Mail, Phone, MapPin, ArrowRight, TrendingUp
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
@@ -23,20 +23,25 @@ const addRipple = (e) => {
 };
 
 const financialHighlights = [
-  { Icon: Building2, label: 'Operating Subsidiaries', value: '7',                   trend: 'Growing' },
+  { Icon: Building2, label: 'Operating Subsidiaries', value: '8',                   trend: 'Growing' },
   { Icon: Layers,    label: 'Holding Company',         value: 'Gue Group Limited',  trend: 'Structured' },
-  { Icon: Globe,     label: 'Regional Presence',       value: 'Africa & Global',    trend: 'Expanding' },
+  { Icon: Globe,     label: 'Regional Presence',       value: 'Nigeria & Belgium',  trend: 'Expanding' },
   { Icon: TrendingUp,label: 'Strategic Themes',        value: '4',                  trend: 'Scaling' },
 ];
 
-const subsidiaries = [
-  { name: 'Gue Cyber Limited',        sector: 'Cybersecurity & Digital Systems',    focus: 'AI Systems, Cybersecurity, Cloud Engineering, Enterprise IT',      url: 'https://www.guecyber.ng' },
-  { name: 'Gue Engineering Limited',  sector: 'Engineering & Mobility',             focus: 'Automotive Engineering, Vehicle Refurbishment, Industrial Services', url: 'https://www.gueengineering.com/' },
-  { name: 'Gue Mobility Limited',     sector: 'Mobility & Transport',               focus: 'Fleet Platforms, Commercial Transport, Smart Mobility Solutions',    url: 'https://guemobility.com/' },
-  { name: 'Gue Realty Limited',       sector: 'Real Estate & Infrastructure',       focus: 'Industrial Real Estate, Property Investment, Logistics Infrastructure', url: 'https://www.guerealty.com/' },
-  { name: 'Gue Industrial Parks Ltd', sector: 'Industrial Infrastructure',          focus: 'Industrial Parks, Manufacturing Clusters, Distribution Infrastructure', url: 'https://www.gueindustries.com/' },
-  { name: 'Gue Educational Limited',  sector: 'Education & Workforce Development',  focus: 'Technical Training, Workforce Upskilling, STEM Initiatives',        url: 'https://guevte.com/' },
-  { name: 'Gue Smart Farming Ltd',    sector: 'Smart Agriculture',                  focus: 'Smart Farming Systems, Agro-Industrial Support, Farm Infrastructure', url: 'https://guesmartfarming.com/' },
+const portfolioExamples = [
+  {
+    name: 'Digital Systems and Cybersecurity',
+    desc: 'Enterprise IT, cloud engineering, and security capabilities supporting public and private sector clients.'
+  },
+  {
+    name: 'Engineering, Mobility, and Infrastructure',
+    desc: 'Operating exposure to transport, technical services, and industrial infrastructure development.'
+  },
+  {
+    name: 'Education and Smart Agriculture',
+    desc: 'Workforce development and agri-linked platforms supporting long-term productivity and market expansion.'
+  },
 ];
 
 const governance = [
@@ -44,6 +49,44 @@ const governance = [
   { Icon: FileText,      title: 'Corporate Policies',         desc: 'Review our governance policies, code of conduct, and compliance frameworks.' },
   { Icon: AlertTriangle, title: 'Risk Management',            desc: 'Understanding our risk mitigation strategies and compliance programs.' },
   { Icon: Megaphone,     title: 'Stakeholder Communications', desc: 'Access our corporate announcements and stakeholder updates.' },
+];
+
+const investmentThesis = [
+  {
+    title: 'Large addressable market',
+    desc: 'Nigeria’s population, industrial demand, and infrastructure gaps create room for scalable operating businesses with strong local relevance.'
+  },
+  {
+    title: 'Diversified operating portfolio',
+    desc: 'Investors gain exposure to multiple sectors, which helps spread risk across digital systems, mobility, engineering, real estate, manufacturing, education, and agriculture.'
+  },
+  {
+    title: 'Equity participation',
+    desc: 'The Group is open to equity-backed growth capital, allowing investors to participate in upside as the portfolio expands and matures.'
+  },
+  {
+    title: 'Long-term value creation',
+    desc: 'Returns are intended to come from operating performance, portfolio growth, and capital appreciation rather than short-term speculation.'
+  },
+];
+
+const returnProfile = [
+  {
+    label: 'Maximum equity allocation',
+    value: 'Up to 20% equity per investor, subject to transaction terms and approvals',
+  },
+  {
+    label: 'Primary return driver',
+    value: 'Equity upside from operating growth and valuation uplift',
+  },
+  {
+    label: 'Return horizon',
+    value: 'Medium to long term, depending on the investment instrument and entry point',
+  },
+  {
+    label: 'ROI expectation',
+    value: 'Deal-specific and negotiated with investors; no guaranteed returns are presented on this page',
+  },
 ];
 
 const InvestorRelations = () => {
@@ -60,24 +103,29 @@ const InvestorRelations = () => {
           <div className="ir-hero__copy">
             <div className="badge badge--light reveal">Investor Relations</div>
             <h1 className="reveal" style={{ transitionDelay: '80ms' }}>
-              Gue Group Limited is a holding company
+              Gue Group Limited investor thesis and equity opportunity
             </h1>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              Transparent information about Gue Group Limited's holding-company structure,
-              portfolio subsidiaries, and strategic direction for investors and stakeholders.
+              Transparent information about the Group’s holding-company structure, portfolio of
+              operating companies, and the equity story behind future growth.
             </p>
+            <div className="ir-hero__chips reveal" style={{ transitionDelay: '200ms' }}>
+              <span>Up to 20% Equity Participation</span>
+              <span>8 Operating Companies</span>
+              <span>Nigeria &amp; Belgium</span>
+            </div>
             <div className="ir-hero__actions reveal" style={{ transitionDelay: '240ms' }}>
               <Link to="/contact" className="btn btn-accent" onClick={addRipple}>
                 <span className="btn-arrow">Contact IR Team <ArrowRight size={16} /></span>
               </Link>
-              <a href="/GUE_Group_Investor_Deck.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
-                <span className="btn-arrow">Investor Deck <FileText size={16} /></span>
-              </a>
+              <Link to="/contact" className="btn btn-outline-light" onClick={addRipple}>
+                <span className="btn-arrow">Request Investor Deck <FileText size={16} /></span>
+              </Link>
             </div>
           </div>
           <div className="ir-hero__visual reveal-right">
             <HeroCollage 
-              images={['/img/img (1).jpg', '/img/staff.png', '/img/hero.png']} 
+              images={['/img/Managewithengineer.jpeg', '/img/staff.jpeg', '/img/managerandstaff.jpeg']} 
               badgeText="INVESTORS • GUE GROUP • " 
               badgeCenter="IR" 
             />
@@ -91,7 +139,7 @@ const InvestorRelations = () => {
           {/* ─── Financial Highlights ─────────────── */}
           <div className="section-head">
             <div className="badge reveal">Key Metrics</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Group Highlights</h2>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Group Overview</h2>
           </div>
 
           <div className="ir-highlights reveal-group">
@@ -108,8 +156,52 @@ const InvestorRelations = () => {
           {/* ─── Corporate Structure ───────────────── */}
           <div className="ir-section">
             <div className="section-head">
+              <div className="badge reveal">Why Invest</div>
+              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Why the Market Case Matters</h2>
+            </div>
+
+            <div className="ir-thesis-grid reveal-group">
+              {investmentThesis.map(({ title, desc }) => (
+                <article className="ir-thesis-card reveal" key={title}>
+                  <h3>{title}</h3>
+                  <p>{desc}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          <div className="ir-section">
+            <div className="section-head">
+              <div className="badge reveal">Return Profile</div>
+              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>What Investors Can Expect</h2>
+            </div>
+
+            <div className="ir-return-panel reveal">
+              <p>
+                Gue Group Limited is positioning equity capital toward operating businesses and platforms
+                that can compound over time. That means the return profile is tied to business performance,
+                growth in value, and the strength of the entry terms.
+              </p>
+              <div className="ir-return-grid">
+                {returnProfile.map(({ label, value }) => (
+                  <div className="ir-return-item" key={label}>
+                    <span>{label}</span>
+                    <strong>{value}</strong>
+                  </div>
+                ))}
+              </div>
+              <p className="ir-return-note">
+                If you want a target ROI or IRR range, it should be discussed against the specific equity
+                instrument, valuation, and timeline. This page intentionally avoids presenting guaranteed returns,
+                and equity participation is currently structured at up to 20% per investor.
+              </p>
+            </div>
+          </div>
+
+          <div className="ir-section">
+            <div className="section-head">
               <div className="badge reveal">Portfolio</div>
-              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Group Corporate Structure</h2>
+              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Portfolio Exposure Snapshot</h2>
             </div>
 
             <div className="ir-structure-node reveal">
@@ -118,17 +210,41 @@ const InvestorRelations = () => {
               <strong>Gue Group Limited</strong>
             </div>
 
-            <div className="ir-subs-grid reveal-group">
-              {subsidiaries.map((sub) => (
-                <div className="ir-sub-card reveal" key={sub.name}>
-                  <span className="ir-sub-card__sector">{sub.sector}</span>
-                  <h3>{sub.name}</h3>
-                  <p>{sub.focus}</p>
-                  <a href={sub.url} target="_blank" rel="noopener noreferrer" className="ir-sub-card__link">
-                    <span className="btn-arrow">Visit Website <ExternalLink size={13} /></span>
-                  </a>
-                </div>
+            <div className="ir-exposure-grid reveal-group">
+              <div className="ir-exposure-card reveal">
+                <span>Operating companies</span>
+                <strong>8</strong>
+              </div>
+              <div className="ir-exposure-card reveal">
+                <span>Strategic sectors</span>
+                <strong>7</strong>
+              </div>
+              <div className="ir-exposure-card reveal">
+                <span>Countries of operation</span>
+                <strong>2</strong>
+              </div>
+              <div className="ir-exposure-card reveal">
+                <span>Investment posture</span>
+                <strong>Equity growth capital</strong>
+              </div>
+            </div>
+
+            <div className="ir-thesis-grid reveal-group">
+              {portfolioExamples.map(({ name, desc }) => (
+                <article className="ir-thesis-card reveal" key={name}>
+                  <h3>{name}</h3>
+                  <p>{desc}</p>
+                </article>
               ))}
+            </div>
+
+            <div className="ir-portfolio-links reveal">
+              <Link to="/#subsidiaries" className="btn btn-outline-light">
+                <span className="btn-arrow">View full group structure</span>
+              </Link>
+              <Link to="/sectors" className="btn btn-outline-light">
+                <span className="btn-arrow">Explore sector coverage</span>
+              </Link>
             </div>
           </div>
 
@@ -137,7 +253,7 @@ const InvestorRelations = () => {
             <div className="badge">Financial Reports</div>
             <h2>Annual &amp; Interim Reports</h2>
             <p>Financial reports and corporate summaries are available upon request.</p>
-            <p>For access to financial reports, quarterly statements, and investor documentation, please contact our Investor Relations team.</p>
+            <p>For access to financial reports, quarterly statements, and investor documentation, please contact the Investor Relations team.</p>
             <Link to="/contact" className="btn btn-primary" onClick={addRipple}>
               <span className="btn-arrow">Request Financial Reports <ArrowRight size={16} /></span>
             </Link>

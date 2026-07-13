@@ -14,7 +14,7 @@ const TermsOfService = () => {
         <div className="policy-hero-container">
           <span className="policy-badge">Legal</span>
           <h1>Terms of Service</h1>
-          <p>Please read these terms carefully before using our services</p>
+          <p>Terms governing the use of the Gue Group Limited website</p>
         </div>
       </section>
 
@@ -40,7 +40,7 @@ const TermsOfService = () => {
             <h2>Permitted use</h2>
             <p>
               The Site is provided for informational purposes about Gue Group Limited and its subsidiaries.
-              You may view, download and print content from the Site for your personal, non-commercial
+              You may view and print content from the Site for your personal, non-commercial
               use provided you keep all copyright and other proprietary notices intact.
             </p>
 

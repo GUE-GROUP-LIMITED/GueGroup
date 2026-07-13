@@ -1,16 +1,89 @@
-# React + Vite
+# Gue Group Limited Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Production website for Gue Group Limited, built with React, Vite, and React Router.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19
+- Vite 7
+- React Router 6
+- CSS modules/files per page section
 
-## React Compiler
+## Local Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install dependencies:
 
-## Expanding the ESLint configuration
+```bash
+npm ci
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Production Build
+
+Run a full production build with static SEO generation and validation:
+
+```bash
+npm run build
+```
+
+The build pipeline performs:
+
+1. Vite production build.
+2. Route-level static HTML SEO generation (`scripts/postbuild-seo.mjs`).
+3. Static SEO verification (`scripts/verify-seo-routes.mjs`).
+4. Robots/sitemap verification (`scripts/verify-sitemap-robots.mjs`).
+
+## SEO Validation Commands
+
+Run all static SEO checks:
+
+```bash
+npm run seo:verify
+```
+
+Run the live deployment smoke check:
+
+```bash
+npm run seo:smoke-live
+```
+
+Notes:
+
+- On production/staging domains, `seo:smoke-live` enforces strict metadata assertions per route.
+- On localhost (for example `http://localhost:5173`), it runs availability-only checks because dev servers typically serve a single SPA shell for all routes.
+
+Optional environment variables for live smoke checks:
+
+- `SITE_URL` (default: `https://www.guegroup.com`)
+- `EXPECTED_CANONICAL_BASE` (default: `https://www.guegroup.com`)
+
+Example:
+
+```bash
+SITE_URL=https://www.guegroup.com EXPECTED_CANONICAL_BASE=https://www.guegroup.com npm run seo:smoke-live
+```
+
+Localhost example:
+
+```bash
+SITE_URL=http://localhost:5173 EXPECTED_CANONICAL_BASE=https://www.guegroup.com npm run seo:smoke-live
+```
+
+## Deployment
+
+- Vercel: `vercel.json` configured with filesystem-first routing plus SPA fallback.
+- Render: `render.yaml` configured as a static site publishing `dist`.
+
+Compatibility redirects:
+
+- Legacy `/subsidiaries` and `/subsidiaries/` URLs permanently redirect to `/#subsidiaries`.
+
+## CI Workflows
+
+- Static CI build + SEO verification: `.github/workflows/ci-seo.yml`
+- Live SEO smoke check (scheduled + manual): `.github/workflows/seo-live-smoke.yml`

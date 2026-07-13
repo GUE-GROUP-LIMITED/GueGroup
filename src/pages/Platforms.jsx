@@ -31,26 +31,52 @@ const Platforms = () => {
 
       <section className="platforms-hero">
         <div className="hero-container">
-          <span className="hero-badge">Strategic Platforms & Projects</span>
-          <h1>Long-Term Industrial Initiatives</h1>
+          <span className="hero-badge">Strategic Platforms</span>
+          <h1>Long-Term Group Building Blocks</h1>
           <p>
-            Gue Group Limited is developing strategic platforms to drive innovation, industrial growth,
-            and infrastructure development across Africa and global markets.
+            Gue Group Limited is shaping long-term platforms that support industrial growth,
+            operational scale, and future expansion across Africa and beyond.
           </p>
           <p>
-            These long-term initiatives represent the group's expansion direction in mobility,
-            manufacturing, energy, and industrial infrastructure.
+            These initiatives sit alongside the operating companies and point to where the Group is
+            building capability next.
           </p>
         </div>
       </section>
 
       <section className="platforms-content">
         <div className="platforms-container">
+          <div className="platforms-lead animate-on-scroll">
+            <div className="platforms-lead__copy">
+              <span className="section-label">Group roadmap</span>
+              <h2>Platforms are how the Group prepares for the next phase of execution.</h2>
+              <p>
+                Each platform is conceived as an operating capability, not just an idea. The aim is to
+                create repeatable systems that can support new business lines, infrastructure, and
+                partnerships over time.
+              </p>
+            </div>
+            <div className="platforms-lead__points">
+              <article>
+                <strong>Execution ready</strong>
+                <p>Built to move from strategy into delivery with clear operating ownership.</p>
+              </article>
+              <article>
+                <strong>Industry aligned</strong>
+                <p>Focused on the sectors where the Group already has credibility and demand.</p>
+              </article>
+              <article>
+                <strong>Partnership friendly</strong>
+                <p>Structured to support collaboration, co-development, and long-term scale.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="platforms-intro animate-on-scroll">
-            <h2>Future Strategic Platforms</h2>
+            <h2>Current Platform Concepts</h2>
             <p>
-              The following platforms are under development and represent Gue Group Limited's long-term
-              strategic direction for industrial development and infrastructure growth.
+              The following platform concepts are under development and represent the current strategic
+              direction for future expansion.
             </p>
           </div>
 
@@ -62,7 +88,7 @@ const Platforms = () => {
                 </svg>
               </div>
               <h3>Gue Mobility Limited</h3>
-              <p className="platform-subtitle">Transportation and Fleet Solutions</p>
+              <p className="platform-subtitle">Mobility and fleet systems</p>
               <ul className="platform-services">
                 <li>Fleet management platforms</li>
                 <li>Vehicle refurbishment programs</li>
@@ -82,7 +108,7 @@ const Platforms = () => {
                 </svg>
               </div>
               <h3>Gue Smart Farming Ltd</h3>
-              <p className="platform-subtitle">Industrial Production</p>
+              <p className="platform-subtitle">Agricultural production systems</p>
               <ul className="platform-services">
                 <li>Smart cultivation systems</li>
                 <li>Farm infrastructure development</li>
@@ -102,7 +128,7 @@ const Platforms = () => {
                 </svg>
               </div>
               <h3>Gue Educational Limited</h3>
-              <p className="platform-subtitle">Education and Workforce Development</p>
+              <p className="platform-subtitle">Education and workforce development</p>
               <ul className="platform-services">
                 <li>Technical and vocational programs</li>
                 <li>Workforce upskilling pathways</li>
@@ -121,7 +147,7 @@ const Platforms = () => {
                 </svg>
               </div>
               <h3>Gue Industrial Parks Ltd</h3>
-              <p className="platform-subtitle">Infrastructure Development</p>
+              <p className="platform-subtitle">Infrastructure and industrial estates</p>
               <ul className="platform-services">
                 <li>Industrial parks</li>
                 <li>Manufacturing clusters</li>
@@ -136,20 +162,19 @@ const Platforms = () => {
           </div>
 
           <div className="platforms-note animate-on-scroll">
-            <h3>Development Status</h3>
+            <h3>Development status</h3>
             <p>
-              These platforms are currently under development and represent the long-term strategic
-              direction of Gue Group Limited. They are designed to drive innovation, industrial development,
-              and infrastructure growth across Africa and international markets.
+              These platforms remain in development and are intended to support future group growth,
+              partner engagement, and broader operating capacity.
             </p>
           </div>
 
           <div className="platform-projects-cta animate-on-scroll">
             <h3>Partnership Opportunities</h3>
             <p>
-              Interested in collaborating on projects? We welcome partnerships with organizations
-              seeking integrated solutions across technology, mobility, engineering, infrastructure,
-              education, and smart agriculture.
+              Interested in collaborating on a platform or project? We welcome partnerships with
+              organizations seeking integrated solutions across mobility, agriculture, education,
+              and industrial infrastructure.
             </p>
             <a href="/contact" className="platform-cta-button">
               Discuss Your Project

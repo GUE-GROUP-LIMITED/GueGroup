@@ -18,10 +18,10 @@ const Contact = () => {
       <section className="page-hero contact-hero" ref={heroRef}>
         <div className="container contact-hero__inner">
           <div className="badge badge--light reveal">Gue Group Limited</div>
-          <h1 className="reveal" style={{ transitionDelay: '80ms' }}>Contact the Holding Company</h1>
+          <h1 className="reveal" style={{ transitionDelay: '80ms' }}>Contact the Group</h1>
           <p className="reveal" style={{ transitionDelay: '160ms' }}>
             Have a question about the group structure, a subsidiary, or a partnership opportunity?
-            Reach out and we will connect you with the right team.
+            Reach out and we’ll connect you with the right team.
           </p>
         </div>
       </section>
@@ -29,6 +29,31 @@ const Contact = () => {
       {/* ─── Content ──────────────────────────────── */}
       <section className="section contact-content" ref={formRef}>
         <div className="container">
+          <div className="contact-lead reveal-group">
+            <div className="contact-lead__copy reveal">
+              <div className="badge">Group access point</div>
+              <h2>Use this page to reach the right part of the business.</h2>
+              <p>
+                Whether the request is about partnerships, operations, careers, or general enquiries,
+                this is the quickest route into the Group.
+              </p>
+            </div>
+            <div className="contact-lead__cards">
+              <article className="reveal">
+                <strong>General enquiries</strong>
+                <p>Questions about the Group, its structure, or its operating companies.</p>
+              </article>
+              <article className="reveal">
+                <strong>Partnerships</strong>
+                <p>Requests related to collaboration, projects, or strategic opportunities.</p>
+              </article>
+              <article className="reveal">
+                <strong>Careers</strong>
+                <p>Applications and talent-related questions for open or future roles.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="contact-grid">
 
             {/* Left: info + map */}
@@ -74,7 +99,7 @@ const Contact = () => {
                   <MessageSquare size={22} strokeWidth={1.5} />
                 </div>
                 <div>
-                  <h2>Send us a Message</h2>
+                  <h2>Send Us a Message</h2>
                   <p>We typically respond within 24 hours.</p>
                 </div>
               </div>

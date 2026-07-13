@@ -1,25 +1,29 @@
 /* Policy Pages - Modern Clean Design */
 :root {
-    --teal-primary: #1a9a9a;
-    --teal-light: #e6f7f7;
-    --text-dark: #1a1a2e;
-    --text-gray: #64748b;
-    --text-light: #94a3b8;
-    --bg-white: #ffffff;
-    --bg-soft: #f8fafc;
-    --bg-dark: #0f172a;
-    --border-light: #e2e8f0;
+    --teal-primary: #CC2020;
+    --teal-light: rgba(204,32,32,.12);
+    --text-dark: #0F1A3A;
+    --text-gray: #4E6276;
+    --text-light: #6F8398;
+    --bg-white: #EDF0F5;
+    --bg-soft: #F8FAFD;
+    --bg-dark: #0F1A3A;
+    --border-light: rgba(26,43,94,.12);
 }
 
 /* Page Base */
 .policy-page {
     min-height: 100vh;
-    background: var(--bg-white);
+        background:
+            linear-gradient(180deg, rgba(255, 255, 255, 0.84) 0%, rgba(239, 243, 248, 0.96) 100%),
+            var(--bg-white);
 }
 
 /* Hero Section */
 .policy-hero {
-    background: linear-gradient(135deg, var(--bg-dark) 0%, #1e293b 100%);
+        background:
+            radial-gradient(circle at top right, rgba(204, 32, 32, 0.14), transparent 34%),
+            linear-gradient(135deg, #0F1A3A 0%, #1A2B5E 100%);
     padding: 160px 40px 80px;
     position: relative;
 }
@@ -31,7 +35,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: radial-gradient(circle at 70% 30%, rgba(26, 154, 154, 0.15), transparent 50%);
+    background: radial-gradient(circle at 70% 30%, rgba(204,32,32,0.15), transparent 50%);
 }
 
 .policy-hero-container {
@@ -44,8 +48,8 @@
 
 .policy-badge {
     display: inline-block;
-    background: var(--teal-light);
-    color: var(--teal-primary);
+    background: rgba(255,255,255,.12);
+    color: rgba(240,246,255,.9);
     padding: 10px 20px;
     border-radius: 50px;
     font-size: 0.9rem;
@@ -57,20 +61,20 @@
     font-family: 'Inter', sans-serif;
     font-size: clamp(2.25rem, 4vw, 3.5rem);
     font-weight: 700;
-    color: white;
+    color: #F0F6FF;
     margin-bottom: 16px;
     letter-spacing: -0.02em;
 }
 
 .policy-hero p {
     font-size: 1rem;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(240,246,255, 0.78);
 }
 
 /* Content Section */
 .policy-content {
     padding: 60px 40px 100px;
-    background: var(--bg-white);
+    background: transparent;
 }
 
 .policy-container {
@@ -80,11 +84,11 @@
 
 /* Content Card */
 .policy-card {
-    background: var(--bg-white);
+    background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,250,252,.94));
     border: 1px solid var(--border-light);
     border-radius: 24px;
     padding: 48px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 12px 34px rgba(26, 43, 94, 0.08);
     margin-top: -60px;
     position: relative;
     z-index: 10;
@@ -100,12 +104,12 @@
 }
 
 .policy-meta svg {
-    color: var(--teal-primary);
+    color: #CC2020;
 }
 
 .policy-meta span {
     font-size: 0.9rem;
-    color: var(--text-gray);
+    color: var(--text-light);
 }
 
 /* Typography */
@@ -166,6 +170,7 @@
     padding: 20px 24px;
     border-radius: 12px;
     margin-top: 16px;
+    border: 1px solid var(--border-light);
 }
 
 /* Back Link */

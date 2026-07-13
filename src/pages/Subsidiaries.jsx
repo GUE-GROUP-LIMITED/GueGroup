@@ -1,26 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import '../css/subsidiaries.css';
-import '../css/platforms.css';
 const Subsidiaries = () => {
-  const [heroIndex, setHeroIndex] = useState(0);
-  const heroImages = [
-    '/img/hero.png',
-    '/img/img%20(5).jpg',
-    '/img/img%20(4).jpg',
-    '/img/img%20(2).jpg'
-  ];
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setHeroIndex((prev) => (prev + 1) % heroImages.length);
-    }, 5000);
-
-    return () => clearInterval(timer);
-  }, [heroImages.length]);
-
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,
@@ -48,33 +31,18 @@ const Subsidiaries = () => {
 
       {/* Hero Section */}
       <section className="subs-hero">
-        <div className="subs-hero-slides" aria-hidden="true">
-          {heroImages.map((image, index) => (
-            <div
-              key={image}
-              className={`subs-hero-slide ${index === heroIndex ? 'active' : ''}`}
-              style={{ backgroundImage: `url(${image})` }}
-            />
-          ))}
-        </div>
-        <div className="subs-hero-overlay"></div>
         <div className="subs-hero-container">
           <div className="subs-hero-content animate-on-scroll">
-            <span className="subs-badge">HOLDING COMPANY STRUCTURE</span>
-            <h1>Our <span className="highlight">Subsidiaries</span></h1>
+            <span className="subs-badge">Holding company structure</span>
+            <h1>Subsidiaries are now presented on the home page</h1>
             <p className="subs-hero-desc">
-              Gue Group Limited is a multi-sector holding company that owns and operates seven fully structured subsidiaries across technology, mobility, engineering, real estate, manufacturing, education, and smart agriculture. Each subsidiary operates independently while contributing to an integrated ecosystem.
+              Gue Group Limited operates eight subsidiaries across technology, mobility, engineering,
+              real estate, manufacturing, education, and smart agriculture. The current structure is
+              presented on the home page and investor relations page.
             </p>
-            <div className="subs-hero-dots" aria-label="Hero image controls">
-              {heroImages.map((_, index) => (
-                <button
-                  key={index}
-                  type="button"
-                  className={`subs-dot ${index === heroIndex ? 'active' : ''}`}
-                  onClick={() => setHeroIndex(index)}
-                  aria-label={`Show hero image ${index + 1}`}
-                />
-              ))}
+            <div className="subs-hero-dots" aria-label="Quick actions">
+              <Link to="/#subsidiaries" className="subs-dot-link">View the home structure section</Link>
+              <Link to="/investor-relations" className="subs-dot-link">Go to investor relations</Link>
             </div>
           </div>
         </div>
@@ -82,24 +50,24 @@ const Subsidiaries = () => {
 
       <section className="subs-content">
         <div className="subs-container">
-
-          <div className="sectors-intro animate-on-scroll">
+          <div className="subs-bridge animate-on-scroll">
+            <h2>Structural view only</h2>
             <p>
-              Subsidiary operating details are presented on the Sectors and Investor Relations pages.
-              This page provides a structural view of the group.
+              This page exists as a compatibility entry point. For the current subsidiary lineup,
+              use the home page section or the investor relations page.
             </p>
           </div>
 
           <div className="page-cta animate-on-scroll">
             <div className="page-cta-inner">
-              <h3>Ready to work with our <span className="highlight">subsidiaries?</span></h3>
+              <h3>Need the right group contact?</h3>
               <p>
-                Connect with Gue Group Limited to find the right subsidiary for your specific needs.
+                Reach out and we’ll direct you to the operating company or group function that fits.
               </p>
               <div className="cta-buttons">
                 <Link to="/contact" className="cta-primary">Contact Gue Group Limited</Link>
-                <Link to="/investor-relations" className="cta-outline">
-                  Corporate Structure
+                <Link to="/" className="cta-outline">
+                  Back to Home
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                     <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>

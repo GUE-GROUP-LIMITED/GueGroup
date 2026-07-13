@@ -1,11 +1,15 @@
 .group-vision-page {
-  background: #f8fafc;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84) 0%, rgba(239, 243, 248, 0.96) 100%),
+    var(--c-light);
   min-height: 100vh;
 }
 
 .vision-hero {
   padding: 150px 40px 70px;
-  background: linear-gradient(140deg, #0f172a 0%, #1f2937 100%);
+  background:
+    radial-gradient(circle at top right, rgba(204, 32, 32, 0.14), transparent 34%),
+    linear-gradient(140deg, #0F1A3A 0%, #1A2B5E 100%);
 }
 
 .vision-container {
@@ -15,8 +19,8 @@
 
 .vision-badge {
   display: inline-block;
-  background: #ecfeff;
-  color: #0f766e;
+  background: rgba(255,255,255,.12);
+  color: rgba(240,246,255,.9);
   border-radius: 999px;
   padding: 8px 14px;
   font-size: 0.84rem;
@@ -33,7 +37,7 @@
 
 .vision-hero p {
   margin: 0 0 10px;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(240,246,255,0.8);
   max-width: 860px;
   line-height: 1.75;
 }
@@ -43,20 +47,21 @@
 }
 
 .vision-section {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,250,252,.94));
+  border: 1px solid rgba(26, 43, 94, 0.12);
+  border-radius: 22px;
   padding: 28px;
   margin-bottom: 20px;
+  box-shadow: 0 10px 24px rgba(26, 43, 94, 0.06);
 }
 
 .vision-section h2 {
   margin: 0 0 10px;
-  color: #0f172a;
+  color: #0F1A3A;
 }
 
 .vision-section p {
-  color: #475569;
+  color: #4E6276;
   line-height: 1.7;
 }
 
@@ -68,15 +73,15 @@
 }
 
 .platform-card {
-  border: 1px solid #e2e8f0;
+  border: 1px solid rgba(26, 43, 94, 0.12);
   border-radius: 14px;
-  background: #f8fafc;
+  background: linear-gradient(180deg, rgba(26,43,94,.05), rgba(255,255,255,.94));
   padding: 16px;
 }
 
 .platform-card h3 {
   margin: 0 0 8px;
-  color: #0f172a;
+  color: #0F1A3A;
   font-size: 1.08rem;
 }
 
@@ -87,21 +92,22 @@
 .platform-card ul {
   margin: 0;
   padding-left: 18px;
-  color: #475569;
+  color: #4E6276;
   line-height: 1.65;
 }
 
 .platform-note {
   margin-top: 16px;
-  background: #ecfeff;
-  border: 1px solid #a5f3fc;
+  background: linear-gradient(180deg, rgba(26,43,94,.06), rgba(255,255,255,.94));
+  border: 1px solid rgba(204,32,32,.18);
   border-radius: 12px;
   padding: 12px;
+  color: #4E6276;
 }
 
 .group-structure-block .structure-node {
   margin-top: 12px;
-  background: linear-gradient(130deg, #0f172a 0%, #1e293b 100%);
+  background: linear-gradient(130deg, #0F1A3A 0%, #1A2B5E 62%, #1A7A3C 100%);
   color: #ffffff;
   border-radius: 12px;
   padding: 16px;
@@ -122,22 +128,22 @@
 }
 
 .structure-grid div {
-  border: 1px solid #e2e8f0;
+  border: 1px solid rgba(26, 43, 94, 0.12);
   border-radius: 12px;
   padding: 14px;
-  background: #f8fafc;
+  background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,250,252,.94));
 }
 
 .structure-grid h3 {
   margin: 0 0 8px;
-  color: #0f172a;
+  color: #0F1A3A;
   font-size: 1rem;
 }
 
 .structure-grid ul {
   margin: 0;
   padding-left: 18px;
-  color: #475569;
+  color: #4E6276;
   line-height: 1.7;
 }
 

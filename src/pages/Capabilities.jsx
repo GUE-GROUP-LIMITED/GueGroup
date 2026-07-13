@@ -64,22 +64,47 @@ const Capabilities = () => {
 
       <section className="capabilities-hero">
         <div className="hero-container">
-          <span className="hero-badge">Our Capabilities</span>
-          <h1>Delivering Integrated Solutions</h1>
+          <span className="hero-badge">Group Capabilities</span>
+          <h1>Capabilities That Support the Operating Model</h1>
           <p>
             Gue Group Limited brings together expertise across technology, mobility, engineering,
-            infrastructure, education, and smart agriculture to deliver integrated solutions.
+            infrastructure, education, and smart agriculture to support growth across the Group.
           </p>
         </div>
       </section>
 
       <section className="capabilities-content">
         <div className="capabilities-container">
+          <div className="capabilities-lead animate-on-scroll">
+            <div className="capabilities-lead__copy">
+              <span className="section-label">Execution focus</span>
+              <h2>Capabilities are organized to translate strategy into operating capacity.</h2>
+              <p>
+                The Group’s capabilities sit behind the companies and platforms, creating the shared
+                systems that make delivery more repeatable and scalable.
+              </p>
+            </div>
+            <div className="capabilities-lead__cards">
+              <article>
+                <strong>Group-wide</strong>
+                <p>Shared capability areas that support multiple businesses and projects.</p>
+              </article>
+              <article>
+                <strong>Delivery-led</strong>
+                <p>Focused on implementation, not just planning or conceptual positioning.</p>
+              </article>
+              <article>
+                <strong>Future-ready</strong>
+                <p>Built to support new ventures, partnerships, and operating models over time.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="capabilities-intro animate-on-scroll">
-            <h2>What We Build</h2>
+            <h2>Core Capability Areas</h2>
             <p>
-              Gue Group Limited's core capabilities enable organizations to modernize operations, accelerate
-              growth, and build competitive advantage through cross-sector integration and execution excellence.
+              These capability areas help the Group modernize operations, build capacity, and deliver
+              cross-sector value through shared execution strengths.
             </p>
           </div>
 
@@ -94,7 +119,7 @@ const Capabilities = () => {
           </div>
 
           <div className="capabilities-focus animate-on-scroll">
-            <h2>Key Focus Areas</h2>
+            <h2>Capability Priorities</h2>
             <div className="focus-grid">
               <div className="focus-item">
                 <h4>Digital Transformation</h4>

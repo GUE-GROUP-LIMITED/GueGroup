@@ -7,7 +7,7 @@ const esg = {
     bullets: [
       'Publish a Group-level ESG baseline within 90 days',
       'Run three 90-day pilots across subsidiaries',
-      'Quarterly public updates and downloadable summaries'
+      'Quarterly public updates and stakeholder briefings'
     ]
   },
   kpis: [
@@ -41,9 +41,6 @@ const esg = {
       timeline: '60-90 days',
       budget: 'USD 5,000 - 15,000'
     }
-  ],
-  downloads: [
-  { id: 'baseline', label: 'Group ESG baseline (draft)', href: '/downloads/esg-baseline-draft.html', date: 'Nov 2025' }
   ],
   contact: { name: 'ESG Lead (TBD)', email: 'esg@guegroup.com' }
 };

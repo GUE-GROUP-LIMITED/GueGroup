@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep internal draft assets out of search results
+Disallow: /downloads/esg-baseline-draft.html
+Disallow: /downloads/*.md
+
+Sitemap: https://www.guegroup.com/sitemap.xml

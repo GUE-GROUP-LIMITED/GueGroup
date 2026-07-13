@@ -6,6 +6,8 @@ import { useEffect, useRef } from 'react';
  */
 export const useScrollReveal = (options = {}) => {
   const ref = useRef(null);
+  const threshold = options.threshold ?? 0.05;
+  const rootMargin = options.rootMargin ?? '0px 0px 200px 0px';
 
   useEffect(() => {
     const el = ref.current;
@@ -19,10 +21,10 @@ export const useScrollReveal = (options = {}) => {
         }
       },
       {
-        threshold: options.threshold ?? 0.05,
+        threshold,
         // Positive bottom margin triggers 200px before entry to prevent
         // bottom-of-page elements from being blocked by scroll limits.
-        rootMargin: options.rootMargin ?? '0px 0px 200px 0px',
+        rootMargin,
       }
     );
 
@@ -40,7 +42,7 @@ export const useScrollReveal = (options = {}) => {
       observer.disconnect();
       clearTimeout(fallback);
     };
-  }, []);
+  }, [threshold, rootMargin]);
 
   return ref;
 };

@@ -1,101 +1,80 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import FooterWave from './FooterWave';
+import { Link } from 'react-router-dom';
 import '../../css/footer.css';
 
-const PhoneIcon = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>);
-const MailIcon  = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>);
-const MapIcon   = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>);
-
-const LI = () => (<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>);
-const TW = () => (<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>);
-const FB = () => (<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>);
-const IG = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>);
-
 const Footer = () => {
-  const location = useLocation();
-
   return (
     <footer className="footer">
-      {/* Professional animated SVG wave divider — auto-injected on every page */}
-      <FooterWave />
       <div className="container">
-        {/* Brand bar */}
-        <div className="footer__brand-bar">
-          <div className="footer__logo-block">
-            <Link to="/" className="footer__logo">
-              <img src="/img/logo.png" alt="Gue Group Limited" />
-              <span>Gue Group Limited</span>
+        <div className="footer-top">
+          <div>
+            <Link to="/" className="footer-brand-mark" aria-label="GUE Group Home">
+              <img src="/img/logo.png" alt="GUE Group" />
             </Link>
-            <p className="footer__tagline">
-              Building Africa's integrated production-to-distribution ecosystem through a structured portfolio of specialist subsidiaries.
-            </p>
-            <span className="footer__accent-badge">Holding Company · Est. 2024</span>
-          </div>
-
-          </div>
-
-        {/* Link columns */}
-        <div className="footer__grid">
-          {/* Head Office */}
-          <div className="footer__col">
-            <h5>Head Office</h5>
-            <div className="footer__address-item">
-              <MapIcon />
-              <span>HVCH+482, Wannune 981107, Benue, Nigeria</span>
-            </div>
-            <div className="footer__address-item">
-              <PhoneIcon />
-              <a href="tel:+2349041157068">0904 115 7068</a>
-            </div>
-            <div className="footer__address-item">
-              <MailIcon />
-              <a href="mailto:info@guegroup.com">info@guegroup.com</a>
+            <div className="footer-brand-name">GUE <em>Group</em> Limited</div>
+            <div className="footer-brand-sub">INNOVATE · BUILD · TRANSFORM · NIGERIA</div>
+            <p className="footer-brand-desc">A multi-sector Nigerian holding company with eight active subsidiaries across technology, real estate, agriculture, manufacturing, education, and mobility.</p>
+            <div className="footer-legal">
+              RC 7501599 · Tax ID: 2520774824861<br />
+              Incorporated May 2024 · Nigeria<br />
+              Registered under CAMA 2020
             </div>
           </div>
 
-          {/* Company */}
-          <div className="footer__col">
-            <h5>Company</h5>
-            <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-            <Link to="/sectors">Sectors</Link>
-            <Link to="/sustainability">Sustainability</Link>
-            <Link to="/investor-relations">Investor Relations</Link>
-            <Link to="/careers">Careers</Link>
-            <Link to="/contact">Contact</Link>
+          <div className="footer-col">
+            <h4>Technology</h4>
+            <ul>
+              <li><a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer">Gue Cyber Nigeria</a></li>
+              <li><a href="https://www.guecyber.com" target="_blank" rel="noopener noreferrer">Gue Cyber Belgium</a></li>
+              <li><a href="https://www.gueengineering.com" target="_blank" rel="noopener noreferrer">GUE Engineering</a></li>
+              <li><a href="https://insights.guecyber.com" target="_blank" rel="noopener noreferrer">GueInsight</a></li>
+            </ul>
           </div>
 
-          {/* Subsidiaries */}
-          <div className="footer__col">
-            <h5>Subsidiary Websites</h5>
-            <a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer">Gue Cyber Limited</a>
-            <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">Gue Engineering Limited</a>
-            <a href="https://guemobility.com/" target="_blank" rel="noopener noreferrer">Gue Mobility Limited</a>
-            <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">Gue Realty Limited</a>
-            <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">Gue Industrial Parks Ltd</a>
-            <a href="https://guevte.com/" target="_blank" rel="noopener noreferrer">Gue Educational Limited</a>
-            <a href="https://guesmartfarming.com/" target="_blank" rel="noopener noreferrer">Gue Smart Farming Ltd</a>
+          <div className="footer-col">
+            <h4>Industry</h4>
+            <ul>
+              <li><a href="https://www.guerealty.com" target="_blank" rel="noopener noreferrer">GUE Realty</a></li>
+              <li><a href="https://www.guesmartfarming.com" target="_blank" rel="noopener noreferrer">GUE Smart Farming</a></li>
+              <li><a href="https://www.gueindustries.com" target="_blank" rel="noopener noreferrer">GUE Industrial Parks</a></li>
+              <li><a href="https://www.guemobility.com" target="_blank" rel="noopener noreferrer">GUE Mobility</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
+            <h4>Group</h4>
+            <ul>
+              <li><Link to="/about">About</Link></li>
+              <li><Link to="/about#leadership">Leadership</Link></li>
+              <li><Link to="/contact">Contact</Link></li>
+              <li><Link to="/careers">Careers</Link></li>
+              <li><a href="https://www.guevte.com" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><Link to="/sectors">Sectors</Link></li>
+              <li><Link to="/platforms">Platforms</Link></li>
+              <li><Link to="/capabilities">Capabilities</Link></li>
+              <li><Link to="/projects">Projects</Link></li>
+              <li><Link to="/insights">Insights</Link></li>
+            </ul>
           </div>
         </div>
 
-        {/* Bottom bar */}
-        <div className="footer__bottom">
-          <div className="footer__legal">
-            <Link to="/privacy-policy">Privacy Policy</Link>
-            <span>·</span>
-            <Link to="/terms-of-service">Terms of Use</Link>
-            <span>·</span>
-            <Link to="/cookie-policy">Cookies</Link>
+        <div className="footer-bottom">
+          <div className="footer-bottom__meta">
+            <span className="footer-copy">© {new Date().getFullYear()} Gue Group Limited (RC 7501599) · All rights reserved · Nigeria</span>
+            <span className="footer-copy footer-copy--motto">ONE GROUP · MANY SOLUTIONS · ENDLESS POSSIBILITIES</span>
           </div>
-
-          <p className="footer__copyright">©{new Date().getFullYear()} Gue Group Limited. All rights reserved.</p>
-
-          <div className="footer__social">
-            <a href="https://www.linkedin.com/company/gue-group" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><LI /></a>
-            <a href="https://twitter.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><TW /></a>
-            <a href="https://www.facebook.com/share/1BAP4613Dn/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FB /></a>
-            <a href="https://instagram.com/gueplc" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><IG /></a>
+          <div className="footer-legal-links" aria-label="Legal links">
+            <Link to="/privacy-policy">Privacy</Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/terms-of-service">Terms</Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/cookie-policy">Cookies</Link>
           </div>
         </div>
       </div>

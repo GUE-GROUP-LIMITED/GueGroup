@@ -1,7 +1,9 @@
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import '../css/insights.css';
+import '../css/insights-brand.css';
 
 const Insights = () => {
   useEffect(() => {
@@ -47,27 +49,52 @@ const Insights = () => {
   ];
 
   return (
-    <main className="insights-page">
+    <main className="insights-page insights-page--brand">
       <Navbar />
 
       <section className="insights-hero">
         <div className="hero-container">
-          <span className="hero-badge">Insights</span>
-          <h1>Industry Knowledge</h1>
+          <span className="hero-badge">Group Insights</span>
+          <h1>Ideas, Trends, and Execution Notes</h1>
           <p>
-            Gue Group Limited shares expertise on technology innovation, industrial development, and
-            infrastructure solutions shaping Africa's economic future.
+            Gue Group Limited shares perspective on technology innovation, industrial development,
+            and infrastructure themes shaping the Group’s long-term direction.
           </p>
         </div>
       </section>
 
       <section className="insights-content">
         <div className="insights-container">
+          <div className="insights-lead animate-on-scroll">
+            <div className="insights-lead__copy">
+              <span className="section-label">Editorial focus</span>
+              <h2>Insights are used to explain how the Group thinks, builds, and scales.</h2>
+              <p>
+                The articles and topic areas below are less about marketing and more about how the
+                business approaches growth, execution, and long-term opportunity.
+              </p>
+            </div>
+            <div className="insights-lead__cards">
+              <article>
+                <strong>Practical</strong>
+                <p>Centered on real operating themes rather than abstract commentary.</p>
+              </article>
+              <article>
+                <strong>Strategic</strong>
+                <p>Focused on the sectors, capabilities, and ideas that shape the Group.</p>
+              </article>
+              <article>
+                <strong>Forward-looking</strong>
+                <p>Built to capture where the business is moving next.</p>
+              </article>
+            </div>
+          </div>
+
           <div className="insights-intro animate-on-scroll">
-            <h2>Latest Insights</h2>
+            <h2>Latest Notes</h2>
             <p>
-              Explore industry analysis, technology innovations, and engineering developments
-              that are transforming African industries.
+              Explore selected commentary on technology, engineering, and infrastructure themes
+              relevant to Gue Group Limited.
             </p>
           </div>
 
@@ -80,12 +107,12 @@ const Insights = () => {
                 </div>
                 <h3>{insight.title}</h3>
                 <p>{insight.excerpt}</p>
-                <a href="#" className="read-more">
-                  Read More
+                <Link to="/contact" className="read-more">
+                  Request Full Brief
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                     <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
-                </a>
+                </Link>
               </article>
             ))}
           </div>

@@ -1,14 +1,12 @@
-import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, Leaf, Users, ShieldCheck,
+  ArrowRight, ShieldCheck,
   Building2, Target, BarChart3, ChevronRight
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
 import HeroCollage from '../components/home/HeroCollage';
 import { useRevealChildren } from '../hooks/useScrollReveal';
-import useParallax from '../hooks/useParallax';
 import '../css/about.css';
 
 /* ─── Ripple ─────────────────────────────────── */
@@ -55,15 +53,17 @@ const teamMembers = [
     name: 'Gabriel Aloho',
     role: 'Group Chairman',
     image: 'https://www.gabrielaloho.com/gabriel-big.png',
-    bio: 'Fullstack Developer and technology leader based in Belgium. MSc Information Security & Digital Forensics. Experienced in building mobile, web, desktop, and cross-platform software products.',
+    bio: 'Over 16 years of entrepreneurship beginning with Gabbito ICT World in Makurdi in 2010. MSc Information Security & Digital Forensics, University of East London (2025). IT consultant and software developer.',
     linkedin: 'https://www.linkedin.com/in/gabriel-aloho/',
+    website: 'https://www.gabrielaloho.com',
+    gueCyber: 'https://www.guecyber.com',
     level: 'Governance'
   },
   {
     name: 'Oglaya Jensen',
-    role: 'Founding Partner & Non-Executive Director',
+    role: 'Partner & Non-Executive Director',
     image: '/Team/team/Oglaya-Jensen1.jpeg',
-    bio: 'Founding partner of Gue Group Limited with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective.',
+    bio: 'Partner of Gue Group Limited with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective.',
     linkedin: 'https://www.linkedin.com/in/oglaya-jensen-9a8657237/',
     level: 'Governance'
   },
@@ -153,7 +153,7 @@ const TeamCard = ({ member }) => (
       <h4>{member.name}</h4>
       <span className="team-card__role">{member.role}</span>
       <p>{member.bio}</p>
-      {(member.linkedin || member.github || member.website || member.x) && (
+      {(member.linkedin || member.github || member.website || member.gueCyber || member.x) && (
         <div className="team-card__socials">
           {member.linkedin && (
             <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="team-card__li" aria-label="LinkedIn">
@@ -173,6 +173,12 @@ const TeamCard = ({ member }) => (
               <span>Website</span>
             </a>
           )}
+          {member.gueCyber && (
+            <a href={member.gueCyber} target="_blank" rel="noopener noreferrer" className="team-card__li team-card__li--web" aria-label="Gue Cyber">
+              <GlobeIcon size={16} />
+              <span>Gue Cyber</span>
+            </a>
+          )}
           {member.x && (
             <a href={member.x} target="_blank" rel="noopener noreferrer" className="team-card__li team-card__li--x" aria-label="X (Twitter)">
               <XIcon size={16} />
@@ -190,8 +196,6 @@ const About = () => {
   const originRef = useRevealChildren();
   const modelRef = useRevealChildren();
   const teamRef = useRevealChildren();
-  const esgRef = useRevealChildren();
-  const parallaxImg = useParallax(0.2);
 
   return (
     <main className="about-page">
@@ -203,19 +207,16 @@ const About = () => {
           <div className="about-page-hero__copy">
             <div className="badge badge--light reveal">Holding Company</div>
             <h1 className="reveal" style={{ transitionDelay: '80ms' }}>
-              Gue Group Limited —<br />
-              <span className="about-hero-accent">Building an Integrated</span><br />
-              Multi-Sector Holding Company
+              Gue Group Limited — <span className="about-hero-accent">The Holding Company Behind</span> 8 Operating Businesses
             </h1>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              A multi-sector holding company that owns and manages specialized subsidiaries
-              across technology, engineering, mobility, real estate, manufacturing,
-              education, and smart agriculture.
+              We provide governance, strategic direction, and capital discipline across
+              a portfolio of subsidiaries operating in technology, engineering, real estate,
+              mobility, agriculture, manufacturing, and education.
             </p>
             <p className="reveal" style={{ transitionDelay: '240ms' }}>
-              Our holding company model allows each subsidiary to operate with operational
-              independence while benefiting from centralized governance, strategic direction,
-              and financial stewardship.
+              Each operating company runs independently, while the Group sets portfolio
+              priorities, oversees risk, and drives long-term value creation.
             </p>
 
             {/* Timeline checkmarks */}
@@ -242,9 +243,9 @@ const About = () => {
             </div>
           </div>
 
-          <div className="about-page-hero__visual reveal-right" ref={parallaxImg}>
+          <div className="about-page-hero__visual reveal-right">
             <HeroCollage
-              images={['/img/img (2).jpg', '/img/img (3).jpg', '/img/hero.png']}
+              images={['/img/officetables.jpeg', '/img/staffoncomputer.jpeg', '/img/managerandstaff.jpeg']}
               badgeText="OUR HOLDING COMPANY • GUE GROUP • "
               badgeCenter="EST"
             />
@@ -272,6 +273,72 @@ const About = () => {
                 <h3>{name}</h3>
                 <p>{desc}</p>
               </div>
+            ))}
+          </div>
+
+          <div className="section-head center section-head--tight">
+            <div className="badge reveal">Corporate Timeline</div>
+            <h3 className="reveal" style={{ transitionDelay: '80ms' }}>The full journey from origin to group scale</h3>
+            <p className="reveal" style={{ transitionDelay: '160ms' }}>
+              A 16-year progression from a single IT business in Benue State to an incorporated
+              holding company with eight active subsidiaries across Nigeria and Belgium.
+            </p>
+          </div>
+
+          <div className="history-grid reveal-group">
+            {[
+              {
+                year: '2010',
+                title: 'Gabbito ICT World',
+                role: 'BN MK3593 · MAKURDI, BENUE STATE',
+                desc: 'Founded March 2010 as a cyber cafe, IT support, printing, and ICT services business in Makurdi. The entrepreneurial origin of the group.',
+                color: '#FF5A5F',
+              },
+              {
+                year: '2020',
+                title: 'Code-Snippet Enterprise',
+                role: 'BN 3167539 · ABUJA, NIGERIA',
+                desc: 'Registered August 2020 for software development and digital solutions. Later transitioned into GUE Engineering Limited.',
+                color: '#52D8FF',
+              },
+              {
+                year: '2024',
+                title: 'Gue Group Limited Incorporated',
+                role: 'RC 7501599 · MAY 2024',
+                desc: 'Holding company incorporated under CAMA 2020 to formalize the growing portfolio of operating companies.',
+                color: '#58D68D',
+              },
+              {
+                year: '2025',
+                title: 'Three Subsidiaries Incorporated',
+                role: 'MARCH 2025',
+                desc: 'Gue Cyber Limited, GUE Engineering Limited, and GUE Realty Ltd were incorporated as private limited companies.',
+                color: '#52D8FF',
+              },
+              {
+                year: '2026',
+                title: 'Five More Subsidiaries',
+                role: 'MARCH-APRIL 2026',
+                desc: 'Educational, Mobility, Smart Farming, Industrial Parks, and Gue Cyber Belgium were incorporated or registered.',
+                color: '#FFBF5A',
+              },
+              {
+                year: 'Now',
+                title: 'Eight Active Subsidiaries',
+                role: '2026 · ACTIVE',
+                desc: 'The group now operates eight subsidiaries across technology, real estate, agriculture, manufacturing, education, and mobility in Nigeria and Belgium.',
+                color: '#67E78D',
+              },
+            ].map((item) => (
+              <article className="history-item reveal" key={`${item.year}-${item.title}`}>
+                <div className="history-item__year">{item.year}</div>
+                <div className="history-item__body">
+                  <div className="history-item__dot" style={{ background: item.color }} aria-hidden="true" />
+                  <h3>{item.title}</h3>
+                  <div className="history-item__role" style={{ color: item.color }}>{item.role}</div>
+                  <p>{item.desc}</p>
+                </div>
+              </article>
             ))}
           </div>
         </div>
@@ -308,8 +375,11 @@ const About = () => {
       <section className="section" id="leadership" ref={teamRef}>
         <div className="container">
           <div className="section-head center">
-            <div className="badge reveal">Management &amp; Governance</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Group Board, Executives &amp; Subsidiary Leads</h2>
+            <div className="badge reveal">Group Leadership</div>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>The People Behind the Group</h2>
+            <p className="reveal" style={{ transitionDelay: '160ms' }}>
+              Group leadership is maintained at board and executive level for consistency across subsidiaries.
+            </p>
           </div>
 
           {/* Governance */}
@@ -347,39 +417,6 @@ const About = () => {
             <div className="team-grid reveal-group">
               {teamMembers.filter((m) => m.level === 'Operational').map((m) => (
                 <TeamCard key={m.role} member={m} />
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ═══ ESG / SUSTAINABILITY ════════════════════ */}
-      <section className="section section-dark" ref={esgRef}>
-        <div className="container">
-          <div className="about-esg">
-            <div className="about-esg__copy">
-              <div className="badge badge--light reveal">Sustainability</div>
-              <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our commitment to responsible growth</h2>
-              <p className="reveal" style={{ transitionDelay: '160ms' }}>
-                Environmental, Social, and Governance principles are embedded in everything we do.
-                From sustainable development projects to secure digital transformation initiatives.
-              </p>
-              <Link to="/sustainability" className="btn btn-accent reveal" style={{ transitionDelay: '240ms' }} onClick={addRipple}>
-                <span className="btn-arrow">Sustainability Report <ArrowRight size={16} /></span>
-              </Link>
-            </div>
-
-            <div className="about-esg__cards reveal-group">
-              {[
-                { Icon: Leaf, label: 'Environmental', desc: 'Green technology and sustainable practices embedded across all subsidiaries.' },
-                { Icon: Users, label: 'Social', desc: 'Community development and workforce training across our regions.' },
-                { Icon: ShieldCheck, label: 'Governance', desc: 'Transparent, ethical practices with clear reporting standards.' },
-              ].map(({ Icon, label, desc }) => (
-                <div className="esg-card reveal" key={label}>
-                  <div className="esg-card__icon"><Icon size={22} strokeWidth={1.5} /></div>
-                  <h4>{label}</h4>
-                  <p>{desc}</p>
-                </div>
               ))}
             </div>
           </div>
