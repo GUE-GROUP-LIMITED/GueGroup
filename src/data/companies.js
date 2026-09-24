@@ -191,7 +191,7 @@ const companies = [
     ],
     specialization: 'TVET and Technical Workforce Development',
     logo: '/img/logo.png',
-    url: 'https://www.guevte.com',
+    url: 'https://gue.edu.ng',
     accentColor: '#D97706',
   },
   {

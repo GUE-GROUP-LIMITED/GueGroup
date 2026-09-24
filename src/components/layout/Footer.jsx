@@ -48,7 +48,7 @@ const Footer = () => {
               <li><Link to="/about#leadership">Leadership</Link></li>
               <li><Link to="/contact">Contact</Link></li>
               <li><Link to="/careers">Careers</Link></li>
-              <li><a href="https://www.guevte.com" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
+              <li><a href="https://gue.edu.ng" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
               <li><a href="https://guemoni.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a></li>
             </ul>
           </div>
