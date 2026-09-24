@@ -257,6 +257,37 @@ const companies = [
     url: 'https://www.guecyber.com',
     accentColor: '#22D3EE',
   },
+  {
+    name: 'GUEMONI LIMITED',
+    slug: 'gue-moni',
+    rc: 'RC 9853276',
+    taxId: '2620731247808',
+    regDate: 'September 12, 2026',
+    regCountry: 'Nigeria',
+    founded: '2026',
+    category: 'Financial Inclusion',
+    stage: 'Launching',
+    tagline: 'Financial Inclusion and Business Advisory',
+    description: 'Financial inclusion and business advisory company serving as a UBA Moni aggregator in Tarka Local Government, Benue State. Oversees 10 agents and helps bring accessible financial services to rural communities across Tarka.',
+    image: '/img/img%20(4).jpg',
+    imageAlt: 'Community-focused financial services and business advisory',
+    services: [
+      'UBA Moni Aggregator Services',
+      'Agent Network Oversight — 10 Agents',
+      'Rural Financial Inclusion',
+      'Business Advisory Services',
+      'Agency Banking Support in Tarka',
+    ],
+    keyStats: [
+      { label: 'Registration', value: 'RC 9853276' },
+      { label: 'UBA Moni', value: 'Aggregator' },
+      { label: 'Agent Network', value: '10 Agents' },
+    ],
+    specialization: 'Financial Inclusion and Business Advisory',
+    logo: '/img/logo.png',
+    url: 'https://guemoni.com',
+    accentColor: '#D97706',
+  },
 ];
 
 export default companies;

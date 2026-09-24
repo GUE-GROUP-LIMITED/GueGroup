@@ -15,7 +15,7 @@
   background:
     linear-gradient(120deg, rgba(7, 16, 36, 0.62) 0%, rgba(12, 30, 62, 0.52) 48%, rgba(10, 45, 30, 0.42) 100%),
     radial-gradient(circle at top right, rgba(204, 32, 32, 0.12), transparent 34%),
-    url('/img/managerwithstaffinuniform.jpeg');
+    url('/img/headofficeBanner.jpeg');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;

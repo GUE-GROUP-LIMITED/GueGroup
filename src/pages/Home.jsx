@@ -29,10 +29,7 @@ const Arrow = () => (
 const Home = () => {
   const [heroImageIndex, setHeroImageIndex] = useState(0);
   const heroPhotos = [
-    '/img/officetables.jpeg',
-    '/img/managerwithstaffinuniform.jpeg',
-    '/img/manageratcompanybillboard.jpeg',
-    '/img/officebuildingfront.jpeg',
+    '/img/headofficeBanner.jpeg',
   ];
 
   const REVEAL_SEL = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
@@ -117,7 +114,7 @@ const Home = () => {
 
             <h1 className="home-hero__title reveal" style={{ transitionDelay: '80ms' }}>
               One Group.<br />
-              <span className="line-red">Eight Companies.</span><br />
+              <span className="line-red">Nine Companies.</span><br />
               <span className="line-green">Endless Possibilities.</span>
             </h1>
 
@@ -145,6 +142,7 @@ const Home = () => {
               <span className="sector-pill pill-g">Smart Farming</span>
               <span className="sector-pill pill-g">Industrial Parks</span>
               <span className="sector-pill pill-g">Education</span>
+              <span className="sector-pill pill-g">Financial Inclusion</span>
             </div>
           </div>
         </div>
@@ -152,7 +150,7 @@ const Home = () => {
 
       <div className="home-trust">
         <span className="home-trust__item">CAC Registered · RC 7501599</span>
-        <span className="home-trust__item">8 Active Subsidiaries</span>
+        <span className="home-trust__item">9 Active Subsidiaries</span>
         <span className="home-trust__item">Nigeria &amp; Belgium</span>
         <span className="home-trust__item">Incorporated May 2024</span>
         <span className="home-trust__item">Tax ID: 2520774824861</span>
@@ -162,13 +160,13 @@ const Home = () => {
         <div className="container">
           <div className="section-head">
             <div className="badge reveal">Group at a Glance</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Building Across Seven Sectors</h2>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Building Across Eight Sectors</h2>
           </div>
 
           <div className="home-glance-grid reveal-group">
             {[
-              { value: '8', label: 'Active Subsidiaries', color: '#CC2020' },
-              { value: '7', label: 'Sectors', color: '#1A7A3C' },
+              { value: '9', label: 'Active Subsidiaries', color: '#CC2020' },
+              { value: '8', label: 'Sectors', color: '#1A7A3C' },
               { value: '2', label: 'Countries', color: '#4A6FA5' },
               { value: '2010', label: 'Origin Year', color: '#D97706' },
               { value: 'N+', label: 'Nigerian Operations', color: '#22C55E' },
@@ -185,7 +183,7 @@ const Home = () => {
             <div className="badge reveal">About the Group</div>
             <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Gue Group Limited</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              Gue Group Limited (RC 7501599) is the holding company for a portfolio of eight active
+              Gue Group Limited (RC 7501599) is the holding company for a portfolio of nine active
               subsidiaries incorporated under the Companies and Allied Matters Act 2020. The Group was
               established in May 2024 to formalize a business portfolio that traces its roots to
               Gabbito ICT World, founded in Makurdi, Benue State in 2010.
@@ -207,8 +205,8 @@ const Home = () => {
 
           <div className="home-stats reveal-group">
             {[
-              { num: '8', suffix: '', label: 'Subsidiaries', Icon: Building2 },
-              { num: '7', suffix: '', label: 'Strategic Sectors', Icon: Target },
+              { num: '9', suffix: '', label: 'Subsidiaries', Icon: Building2 },
+              { num: '8', suffix: '', label: 'Strategic Sectors', Icon: Target },
               { num: '15', suffix: '+', label: 'Years of Experience', Icon: Clock },
               { num: '2', suffix: '+', label: 'Countries of Operation', Icon: Globe },
             ].map(({ num, suffix, label, Icon }, i) => (
@@ -273,7 +271,7 @@ const Home = () => {
         <div className="container">
           <div className="section-head center">
             <div className="badge reveal">Subsidiary Portfolio</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our Eight Companies</h2>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our Nine Companies</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
               Each subsidiary is independently incorporated, sector-focused, and operated with
               its own management while aligned under Gue Group's holding structure.

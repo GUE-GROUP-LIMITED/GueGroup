@@ -62,7 +62,7 @@ const Contact = () => {
 
               <div className="contact-details">
                 {[
-                  { Icon: MapPin,  label: 'Address',  value: 'HVCH+482, Wannune 981107, Benue, Nigeria' },
+                  { Icon: MapPin,  label: 'Address',  value: 'Suite 19, Paper House & Office Suites, No. 14 Balewa Crescent, High Level, Makurdi, Benue State, Nigeria' },
                   { Icon: Phone,   label: 'Phone',    value: '0904 115 7068', href: 'tel:+2349041157068' },
                   { Icon: Mail,    label: 'Email',    value: 'info@guegroup.com', href: 'mailto:info@guegroup.com' },
                   { Icon: Clock,   label: 'Hours',    value: 'Mon – Fri, 9am – 5pm WAT' },
@@ -80,7 +80,7 @@ const Contact = () => {
 
               <div className="contact-map">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.4370000000002!2d8.8791214!3d7.5706547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105a0d00562206df%3A0xb7d16a7cb60abbf7!2sChief%20Magistrate%20Court!5e0!3m2!1sen!2sgb!4v1234567890"
+                  src="https://www.google.com/maps?q=14+Balewa+Street,+High+Level,+Makurdi+970101,+Benue,+Nigeria&output=embed"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}

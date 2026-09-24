@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Shield, Truck, Wrench, Building, Factory,
-  GraduationCap, Sprout, Check, ArrowRight, ExternalLink
+  GraduationCap, Sprout, Landmark, Check, ArrowRight, ExternalLink
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
@@ -11,7 +11,7 @@ import { useRevealChildren } from '../hooks/useScrollReveal';
 import companies from '../data/companies';
 import '../css/sectors.css';
 
-const SECTOR_ICONS = { Shield, Truck, Wrench, Building, Factory, GraduationCap, Sprout };
+const SECTOR_ICONS = { Shield, Truck, Wrench, Building, Factory, GraduationCap, Sprout, Landmark };
 
 const sectorItems = [
   { Icon: Shield,        title: 'Technology',       subtitle: 'Digital Systems and Cyber Infrastructure',    image: '/img/img%20(3).jpg', imageAlt: 'Digital systems team', summary: 'We design secure digital foundations with AI systems, cybersecurity, cloud engineering, and enterprise IT support.', services: ['Artificial Intelligence Systems', 'Cybersecurity Solutions', 'Cloud and DevOps Engineering', 'Enterprise IT Consulting'], subsidiarySlug: 'gue-cyber', companyLabel: 'Gue Cyber Limited' },
@@ -21,6 +21,7 @@ const sectorItems = [
   { Icon: Factory,       title: 'Manufacturing',     subtitle: 'Production Systems and Industrial Output',     image: '/img/img%20(5).jpg', imageAlt: 'Manufacturing', summary: 'We support manufacturing with production systems, fabrication capability, and industrial supply chain support.', services: ['Production Systems', 'Equipment Fabrication', 'Industrial Supply', 'Manufacturing Support'], subsidiarySlug: 'gue-industrial-parks', websiteUrl: 'https://www.gueindustries.com/', companyLabel: 'Gue Industrial Parks Ltd' },
   { Icon: GraduationCap, title: 'Education',         subtitle: 'Workforce Development and Technical Training', image: '/img/img%20(4).jpg', imageAlt: 'Training', summary: 'We build education pathways that strengthen technical skills, digital literacy, and long-term workforce readiness.', services: ['Technical Training', 'Workforce Upskilling', 'STEM Education Initiatives', 'Capacity Development'], subsidiarySlug: 'gue-educational', companyLabel: 'Gue Educational Limited' },
   { Icon: Sprout,        title: 'Smart Agriculture', subtitle: 'Agro-Industrial Value Chains',                image: '/img/img%20(1).jpg', imageAlt: 'Agriculture', summary: 'We operate integrated farming systems across poultry, goat and cattle rearing, fish farming, and agricultural input supply.', services: ['Poultry Production (Chicken)', 'Goat and Cattle Farming', 'Fish Farming and Aquaculture', 'Agricultural Inputs Supply'], subsidiarySlug: 'gue-smart-farming', companyLabel: 'Gue Smart Farming Ltd' },
+  { Icon: Landmark,      title: 'Financial Inclusion', subtitle: 'Agency Banking and Business Advisory',        image: '/img/img%20(4).jpg', imageAlt: 'Financial inclusion and business advisory', summary: 'We expand access to financial services in rural communities through UBA Moni agency banking and practical business advisory support.', services: ['UBA Moni Aggregator Services', 'Agent Network Oversight', 'Rural Financial Inclusion', 'Business Advisory Services'], subsidiarySlug: 'gue-moni', companyLabel: 'GUEMONI LIMITED' },
 ];
 
 const addRipple = (e) => {
@@ -47,7 +48,7 @@ const Sectors = () => {
         <div className="container sectors-hero__inner">
           <div className="badge badge--light reveal">Holding Company Portfolio</div>
           <h1 className="reveal" style={{ transitionDelay: '80ms' }}>
-            Our <span style={{ color: 'var(--c-accent)' }}>7 Operating Sectors</span>
+            Our <span style={{ color: 'var(--c-accent)' }}>8 Operating Sectors</span>
           </h1>
           <p className="reveal" style={{ transitionDelay: '160ms' }}>
             These sectors are the operating platforms inside Gue Group's holding-company structure.
@@ -80,11 +81,11 @@ const Sectors = () => {
 
             <div className="sectors-lead__stats" aria-label="Group sector highlights">
               <div className="sectors-lead__stat">
-                <strong>8</strong>
+                <strong>9</strong>
                 <span>Active subsidiaries</span>
               </div>
               <div className="sectors-lead__stat">
-                <strong>7</strong>
+                <strong>8</strong>
                 <span>Operating sectors</span>
               </div>
               <div className="sectors-lead__stat">

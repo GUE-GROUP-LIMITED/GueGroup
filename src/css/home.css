@@ -62,8 +62,10 @@
 .home-hero__slide {
   position: absolute;
   inset: 0;
-  background-size: cover;
+  background-size: contain;
   background-position: center;
+  background-repeat: no-repeat;
+  background-color: #07111D;
   opacity: 0;
   transform: scale(1.03);
   transition: opacity 0.9s ease, transform 6s ease;

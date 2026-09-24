@@ -34,7 +34,7 @@ const SEO_BY_PATH = {
   },
   "/sectors": {
     title: "Sectors | Gue Group Limited",
-    description: "Explore the strategic sectors where Gue Group operates, including technology, engineering, real estate, agriculture, manufacturing, education, and mobility.",
+    description: "Explore the strategic sectors where Gue Group operates, including technology, financial inclusion, engineering, real estate, agriculture, manufacturing, education, and mobility.",
   },
   "/platforms": {
     title: "Platforms | Gue Group Limited",

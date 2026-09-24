@@ -36,7 +36,7 @@ const Subsidiaries = () => {
             <span className="subs-badge">Holding company structure</span>
             <h1>Subsidiaries are now presented on the home page</h1>
             <p className="subs-hero-desc">
-              Gue Group Limited operates eight subsidiaries across technology, mobility, engineering,
+              Gue Group Limited operates nine subsidiaries across technology, financial inclusion, mobility, engineering,
               real estate, manufacturing, education, and smart agriculture. The current structure is
               presented on the home page and investor relations page.
             </p>

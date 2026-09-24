@@ -7,21 +7,21 @@
 
 /* ─── Design Tokens ─────────────────────────── */
 :root {
-  --c-primary:      #1A2B5E;
-  --c-primary-dark: #0F1A3A;
-  --c-accent:       #CC2020;
-  --c-green:        #1A7A3C;
-  --c-green-light:  #22C55E;
-  --c-accent-lime:  #E2FB6C;
-  --c-charcoal:     #2D3F4A;
+  --c-primary:      #0B2A50;
+  --c-primary-dark: #071A33;
+  --c-accent:       #D71920;
+  --c-green:        #0B8F4D;
+  --c-green-light:  #22A861;
+  --c-accent-lime:  #F7F8FA;
+  --c-charcoal:     #202A33;
   --c-muted:        #5A6B78;
   --c-light:        #EDF0F5;
   --c-white:        #FFFFFF;
   --c-black:        #0D0D0D;
 
   /* UI shades */
-  --c-border:       rgba(26,43,94,.12);
-  --c-overlay:      rgba(15,26,58,.88);
+  --c-border:       rgba(11,42,80,.14);
+  --c-overlay:      rgba(7,26,51,.88);
 
   /* Typography */
   --font-base: 'Inter', 'Segoe UI', sans-serif;

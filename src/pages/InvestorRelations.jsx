@@ -23,7 +23,7 @@ const addRipple = (e) => {
 };
 
 const financialHighlights = [
-  { Icon: Building2, label: 'Operating Subsidiaries', value: '8',                   trend: 'Growing' },
+  { Icon: Building2, label: 'Operating Subsidiaries', value: '9',                   trend: 'Growing' },
   { Icon: Layers,    label: 'Holding Company',         value: 'Gue Group Limited',  trend: 'Structured' },
   { Icon: Globe,     label: 'Regional Presence',       value: 'Nigeria & Belgium',  trend: 'Expanding' },
   { Icon: TrendingUp,label: 'Strategic Themes',        value: '4',                  trend: 'Scaling' },
@@ -111,7 +111,7 @@ const InvestorRelations = () => {
             </p>
             <div className="ir-hero__chips reveal" style={{ transitionDelay: '200ms' }}>
               <span>Up to 20% Equity Participation</span>
-              <span>8 Operating Companies</span>
+              <span>9 Operating Companies</span>
               <span>Nigeria &amp; Belgium</span>
             </div>
             <div className="ir-hero__actions reveal" style={{ transitionDelay: '240ms' }}>
@@ -213,11 +213,11 @@ const InvestorRelations = () => {
             <div className="ir-exposure-grid reveal-group">
               <div className="ir-exposure-card reveal">
                 <span>Operating companies</span>
-                <strong>8</strong>
+                <strong>9</strong>
               </div>
               <div className="ir-exposure-card reveal">
                 <span>Strategic sectors</span>
-                <strong>7</strong>
+                <strong>8</strong>
               </div>
               <div className="ir-exposure-card reveal">
                 <span>Countries of operation</span>
@@ -295,7 +295,7 @@ const InvestorRelations = () => {
                 {[
                   { Icon: Mail,   label: 'Email', value: 'ir@guegroup.com',      href: 'mailto:ir@guegroup.com' },
                   { Icon: Phone,  label: 'Phone', value: '0904 115 7068',        href: 'tel:+2349041157068' },
-                  { Icon: MapPin, label: 'Office', value: 'Wannune, Benue, Nigeria' },
+                  { Icon: MapPin, label: 'Office', value: 'Suite 19, Paper House & Office Suites, No. 14 Balewa Crescent, High Level, Makurdi, Benue State, Nigeria' },
                 ].map(({ Icon, label, value, href }) => (
                   <div className="ir-contact__item" key={label}>
                     <div className="ir-contact__icon"><Icon size={16} strokeWidth={1.5} /></div>

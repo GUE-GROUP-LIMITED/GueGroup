@@ -281,7 +281,7 @@ const About = () => {
             <h3 className="reveal" style={{ transitionDelay: '80ms' }}>The full journey from origin to group scale</h3>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
               A 16-year progression from a single IT business in Benue State to an incorporated
-              holding company with eight active subsidiaries across Nigeria and Belgium.
+              holding company with nine active subsidiaries across Nigeria and Belgium.
             </p>
           </div>
 
@@ -324,9 +324,9 @@ const About = () => {
               },
               {
                 year: 'Now',
-                title: 'Eight Active Subsidiaries',
+                title: 'Nine Active Subsidiaries',
                 role: '2026 · ACTIVE',
-                desc: 'The group now operates eight subsidiaries across technology, real estate, agriculture, manufacturing, education, and mobility in Nigeria and Belgium.',
+                desc: 'The group now operates nine subsidiaries across technology, financial inclusion, real estate, agriculture, manufacturing, education, and mobility in Nigeria and Belgium.',
                 color: '#67E78D',
               },
             ].map((item) => (

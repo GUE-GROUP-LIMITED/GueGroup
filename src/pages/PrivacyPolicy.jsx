@@ -157,8 +157,9 @@ const PrivacyPolicy = () => {
             </p>
             <address>
               Gue Group Limited<br />
-              HVCH+482, Wannune 981107<br />
-              Benue, Nigeria
+              Suite 19, Paper House &amp; Office Suites<br />
+              No. 14 Balewa Crescent, High Level<br />
+              Makurdi, Benue State, Nigeria
             </address>
 
             <Link to="/" className="back-link">

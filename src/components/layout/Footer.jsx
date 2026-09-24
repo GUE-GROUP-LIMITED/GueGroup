@@ -13,7 +13,7 @@ const Footer = () => {
             </Link>
             <div className="footer-brand-name">GUE <em>Group</em> Limited</div>
             <div className="footer-brand-sub">INNOVATE · BUILD · TRANSFORM · NIGERIA</div>
-            <p className="footer-brand-desc">A multi-sector Nigerian holding company with eight active subsidiaries across technology, real estate, agriculture, manufacturing, education, and mobility.</p>
+            <p className="footer-brand-desc">A multi-sector Nigerian holding company with nine active subsidiaries across technology, financial inclusion, real estate, agriculture, manufacturing, education, and mobility.</p>
             <div className="footer-legal">
               RC 7501599 · Tax ID: 2520774824861<br />
               Incorporated May 2024 · Nigeria<br />
@@ -49,6 +49,7 @@ const Footer = () => {
               <li><Link to="/contact">Contact</Link></li>
               <li><Link to="/careers">Careers</Link></li>
               <li><a href="https://www.guevte.com" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
+              <li><a href="https://guemoni.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a></li>
             </ul>
           </div>
 

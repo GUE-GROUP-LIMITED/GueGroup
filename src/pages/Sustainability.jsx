@@ -146,7 +146,7 @@ const Sustainability = () => {
 
             <div className="sustainability-lead__stats" aria-label="Sustainability group highlights">
               <div className="sustainability-lead__stat">
-                <strong>8</strong>
+                <strong>9</strong>
                 <span>Active subsidiaries</span>
               </div>
               <div className="sustainability-lead__stat">
@@ -154,7 +154,7 @@ const Sustainability = () => {
                 <span>Countries of operation</span>
               </div>
               <div className="sustainability-lead__stat">
-                <strong>7</strong>
+                <strong>8</strong>
                 <span>Strategic sectors</span>
               </div>
             </div>
