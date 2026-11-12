@@ -23,9 +23,9 @@ const addRipple = (e) => {
 };
 
 const financialHighlights = [
-  { Icon: Building2, label: 'Operating Subsidiaries', value: '9',                   trend: 'Growing' },
+  { Icon: Building2, label: 'Operating Subsidiaries', value: '8',                   trend: 'Growing' },
   { Icon: Layers,    label: 'Holding Company',         value: 'Gue Group Limited',  trend: 'Structured' },
-  { Icon: Globe,     label: 'Regional Presence',       value: 'Nigeria & Belgium',  trend: 'Expanding' },
+  { Icon: Globe,     label: 'Regional Presence',       value: 'Nigeria',            trend: 'Expanding' },
   { Icon: TrendingUp,label: 'Strategic Themes',        value: '4',                  trend: 'Scaling' },
 ];
 
@@ -111,8 +111,8 @@ const InvestorRelations = () => {
             </p>
             <div className="ir-hero__chips reveal" style={{ transitionDelay: '200ms' }}>
               <span>Up to 20% Equity Participation</span>
-              <span>9 Operating Companies</span>
-              <span>Nigeria &amp; Belgium</span>
+              <span>8 Operating Companies</span>
+              <span>Nigeria</span>
             </div>
             <div className="ir-hero__actions reveal" style={{ transitionDelay: '240ms' }}>
               <Link to="/contact" className="btn btn-accent" onClick={addRipple}>
@@ -213,15 +213,15 @@ const InvestorRelations = () => {
             <div className="ir-exposure-grid reveal-group">
               <div className="ir-exposure-card reveal">
                 <span>Operating companies</span>
-                <strong>9</strong>
+                <strong>8</strong>
               </div>
               <div className="ir-exposure-card reveal">
                 <span>Strategic sectors</span>
                 <strong>8</strong>
               </div>
               <div className="ir-exposure-card reveal">
-                <span>Countries of operation</span>
-                <strong>2</strong>
+                <span>Country of operation</span>
+                <strong>1</strong>
               </div>
               <div className="ir-exposure-card reveal">
                 <span>Investment posture</span>

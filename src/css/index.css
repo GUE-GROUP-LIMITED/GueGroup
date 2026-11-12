@@ -7,21 +7,22 @@
 
 /* ─── Design Tokens ─────────────────────────── */
 :root {
-  --c-primary:      #0B2A50;
-  --c-primary-dark: #071A33;
-  --c-accent:       #D71920;
-  --c-green:        #0B8F4D;
-  --c-green-light:  #22A861;
-  --c-accent-lime:  #F7F8FA;
-  --c-charcoal:     #202A33;
-  --c-muted:        #5A6B78;
-  --c-light:        #EDF0F5;
+  --c-primary:      #18181B;
+  --c-primary-dark: #09090B;
+  --c-accent:       #059669;
+  --c-brand-red:    #D71920;
+  --c-green:        #059669;
+  --c-green-light:  #10B981;
+  --c-accent-lime:  #FAFAFA;
+  --c-charcoal:     #18181B;
+  --c-muted:        #71717A;
+  --c-light:        #F4F4F5;
   --c-white:        #FFFFFF;
   --c-black:        #0D0D0D;
 
   /* UI shades */
-  --c-border:       rgba(11,42,80,.14);
-  --c-overlay:      rgba(7,26,51,.88);
+  --c-border:       #E4E4E7;
+  --c-overlay:      rgba(24,24,27,.82);
 
   /* Typography */
   --font-base: 'Inter', 'Segoe UI', sans-serif;
@@ -110,8 +111,8 @@ body {
   font-family: var(--font-base);
   font-weight: var(--fw-reg);
   line-height: 1.65;
-  color: #C4D4E8;
-  background: #07111D;
+  color: #3F3F46;
+  background: #FAFAFA;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -147,7 +148,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: var(--fw-black);
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #F0F6FF;
+  color: #18181B;
 }
 
 h1 { font-size: clamp(2.5rem, 6vw, var(--text-7xl)); }
@@ -158,7 +159,7 @@ h5 { font-size: var(--text-xl); }
 h6 { font-size: var(--text-lg); }
 
 p {
-  color: #A8BCCE;
+  color: #71717A;
   font-size: var(--text-base);
   line-height: 1.7;
   margin-bottom: var(--sp-4);

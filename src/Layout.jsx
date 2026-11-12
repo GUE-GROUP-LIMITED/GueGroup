@@ -8,15 +8,12 @@ const Home = lazy(() => import("./pages/Home"));
 const About = lazy(() => import("./pages/About"));
 const Sectors = lazy(() => import("./pages/Sectors"));
 const Sustainability = lazy(() => import("./pages/Sustainability"));
-const Insights = lazy(() => import("./pages/Insights"));
 const InvestorRelations = lazy(() => import("./pages/InvestorRelations"));
 const Careers = lazy(() => import("./pages/Careers"));
 const Contact = lazy(() => import("./pages/Contact"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const TermsOfService = lazy(() => import("./pages/TermsOfService"));
 const CookiePolicy = lazy(() => import("./pages/CookiePolicy"));
-const Platforms = lazy(() => import("./pages/Platforms"));
-const Capabilities = lazy(() => import("./pages/Capabilities"));
 const Projects = lazy(() => import("./pages/Projects"));
 
 const SITE_URL = "https://www.guegroup.com";
@@ -30,19 +27,11 @@ const SEO_BY_PATH = {
   },
   "/about": {
     title: "About Gue Group Limited | Governance, Leadership and History",
-    description: "Learn about Gue Group Limited, its leadership structure, corporate history, and mission as a multi-sector holding company operating across Nigeria and Belgium.",
+    description: "Learn about Gue Group Limited, its leadership structure, corporate history, and mission as a multi-sector holding company operating across Nigeria.",
   },
   "/sectors": {
     title: "Sectors | Gue Group Limited",
     description: "Explore the strategic sectors where Gue Group operates, including technology, financial inclusion, engineering, real estate, agriculture, manufacturing, education, and mobility.",
-  },
-  "/platforms": {
-    title: "Platforms | Gue Group Limited",
-    description: "Review the digital and operational platforms that support Gue Group's subsidiaries and group-wide execution.",
-  },
-  "/capabilities": {
-    title: "Capabilities | Gue Group Limited",
-    description: "See Gue Group's capabilities across software, cybersecurity, engineering, real estate, agriculture, manufacturing, education, and mobility services.",
   },
   "/projects": {
     title: "Projects | Gue Group Limited",
@@ -51,10 +40,6 @@ const SEO_BY_PATH = {
   "/sustainability": {
     title: "Sustainability | Gue Group Limited",
     description: "Read Gue Group's sustainability priorities and ESG direction for responsible growth across all subsidiaries.",
-  },
-  "/insights": {
-    title: "Insights | Gue Group Limited",
-    description: "Access insights, updates, and strategic perspectives from Gue Group and its subsidiaries.",
   },
   "/investor-relations": {
     title: "Investor Relations | Gue Group Limited",
@@ -207,17 +192,15 @@ const UILayout = () => {
           />
           <Route path="about" element={<About />} />
           <Route path="sectors" element={<Sectors />} />
-          <Route path="platforms" element={<Platforms />} />
-          <Route path="capabilities" element={<Capabilities />} />
           <Route path="projects" element={<Projects />} />
           <Route path="sustainability" element={<Sustainability />} />
-          <Route path="insights" element={<Insights />} />
           <Route path="investor-relations" element={<InvestorRelations />} />
           <Route path="careers" element={<Careers />} />
           <Route path="contact" element={<Contact />} />
           <Route path="privacy-policy" element={<PrivacyPolicy />} />
           <Route path="terms-of-service" element={<TermsOfService />} />
           <Route path="cookie-policy" element={<CookiePolicy />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
     </div>

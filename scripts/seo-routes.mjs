@@ -12,7 +12,7 @@ export const routes = [
     path: "/about",
     title: "About Gue Group Limited | Governance, Leadership and History",
     description:
-      "Learn about Gue Group Limited, its leadership structure, corporate history, and mission as a multi-sector holding company operating across Nigeria and Belgium.",
+      "Learn about Gue Group Limited, its leadership structure, corporate history, and mission as a multi-sector holding company operating across Nigeria.",
     schema: {
       "@context": "https://schema.org",
       "@type": "AboutPage",
@@ -24,21 +24,7 @@ export const routes = [
     path: "/sectors",
     title: "Sectors | Gue Group Limited",
     description:
-      "Explore the strategic sectors where Gue Group operates, including technology, engineering, real estate, agriculture, manufacturing, education, and mobility.",
-    schema: null,
-  },
-  {
-    path: "/platforms",
-    title: "Platforms | Gue Group Limited",
-    description:
-      "Review the digital and operational platforms that support Gue Group's subsidiaries and group-wide execution.",
-    schema: null,
-  },
-  {
-    path: "/capabilities",
-    title: "Capabilities | Gue Group Limited",
-    description:
-      "See Gue Group's capabilities across software, cybersecurity, engineering, real estate, agriculture, manufacturing, education, and mobility services.",
+      "Explore Gue Group's eight sectors: technology, engineering, real estate, mobility, manufacturing, education, smart agriculture, and financial inclusion.",
     schema: null,
   },
   {
@@ -53,12 +39,6 @@ export const routes = [
     title: "Sustainability | Gue Group Limited",
     description:
       "Read Gue Group's sustainability priorities and ESG direction for responsible growth across all subsidiaries.",
-    schema: null,
-  },
-  {
-    path: "/insights",
-    title: "Insights | Gue Group Limited",
-    description: "Access insights, updates, and strategic perspectives from Gue Group and its subsidiaries.",
     schema: null,
   },
   {

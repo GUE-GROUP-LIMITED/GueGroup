@@ -1,0 +1,726 @@
+/* Shared light-neutral and emerald treatment for routed site pages. */
+main.home-page,
+main.about-page,
+main.sectors-page,
+main.projects-page,
+main.insights-page,
+main.ir-page,
+main.careers-page,
+main.contact-page,
+main.policy-page {
+  color: #3F3F46;
+  background: #FAFAFA;
+}
+
+main.sectors-page .sectors-hero,
+main.projects-page .projects-hero,
+main.ir-page .ir-hero,
+main.careers-page .careers-hero,
+main.policy-page .policy-hero {
+  position: relative;
+  isolation: isolate;
+  color: #18181B;
+  background: #FAFAFA;
+  background-image: none;
+}
+
+main.sectors-page .sectors-hero::before,
+main.projects-page .projects-hero::before,
+main.ir-page .ir-hero::before,
+main.careers-page .careers-hero::before,
+main.policy-page .policy-hero::before,
+main.sectors-page .sectors-hero::after,
+main.projects-page .projects-hero::after,
+main.ir-page .ir-hero::after,
+main.careers-page .careers-hero::after,
+main.policy-page .policy-hero::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+main.sectors-page .sectors-hero::before,
+main.projects-page .projects-hero::before,
+main.ir-page .ir-hero::before,
+main.careers-page .careers-hero::before,
+main.policy-page .policy-hero::before {
+  top: -230px;
+  left: 50%;
+  width: min(700px, 85vw);
+  height: 520px;
+  background: rgba(5, 150, 105, .09);
+  transform: translateX(-50%);
+}
+
+main.sectors-page .sectors-hero::after,
+main.projects-page .projects-hero::after,
+main.ir-page .ir-hero::after,
+main.careers-page .careers-hero::after,
+main.policy-page .policy-hero::after {
+  top: 100px;
+  left: 10%;
+  width: 300px;
+  height: 260px;
+  background: rgba(5, 150, 105, .035);
+}
+
+main.sectors-page .sectors-hero h1,
+main.projects-page .projects-hero h1,
+main.ir-page .ir-hero h1,
+main.careers-page .careers-hero h1,
+main.policy-page .policy-hero h1 {
+  color: #18181B;
+}
+
+main.sectors-page .sectors-hero p,
+main.projects-page .projects-hero p,
+main.ir-page .ir-hero p,
+main.careers-page .careers-hero p,
+main.policy-page .policy-hero p {
+  color: #71717A;
+}
+
+main.sectors-page .sectors-hero .badge,
+main.projects-page .projects-hero .hero-badge,
+main.ir-page .ir-hero .badge,
+main.careers-page .careers-hero .badge,
+main.policy-page .policy-hero .badge {
+  color: #047857;
+}
+
+main.sectors-page .sectors-hero .badge::before,
+main.projects-page .projects-hero .hero-badge::before,
+main.ir-page .ir-hero .badge::before,
+main.careers-page .careers-hero .badge::before,
+main.policy-page .policy-hero .badge::before {
+  background: #059669;
+}
+
+main.sectors-page .sectors-cta,
+main.projects-page .projects-cta,
+main.careers-page .careers-apply,
+main.ir-page .ir-reports,
+main.ir-page .ir-contact,
+main.contact-page .contact-content,
+main.insights-page .sustainability-esg-spotlight,
+main.careers-page .section.section-dark {
+  color: #3F3F46;
+  background: #FAFAFA;
+  border-top: 1px solid #E4E4E7;
+}
+
+main.sectors-page .sectors-cta h2,
+main.projects-page .projects-cta h2,
+main.careers-page .careers-apply h2,
+main.ir-page .ir-reports h2,
+main.ir-page .ir-contact h2,
+main.contact-page .contact-content h2,
+main.insights-page .sustainability-esg-spotlight h2,
+main.careers-page .section.section-dark h2,
+main.sectors-page .sectors-cta p,
+main.projects-page .projects-cta p,
+main.careers-page .careers-apply p,
+main.ir-page .ir-reports p,
+main.ir-page .ir-contact p,
+main.contact-page .contact-content p,
+main.insights-page .sustainability-esg-spotlight p,
+main.careers-page .section.section-dark p {
+  color: #18181B;
+}
+
+main.sectors-page .sectors-lead__inner,
+main.sectors-page .sectors-lead__stat,
+main.sectors-page .sector-card,
+main.sectors-page .sectors-hero__icon-item,
+main.projects-page .projects-lead,
+main.projects-page .projects-lead__cards article,
+main.projects-page .category-section,
+main.projects-page .project-item,
+main.ir-page .ir-highlight,
+main.ir-page .ir-thesis-card,
+main.ir-page .ir-return-panel,
+main.ir-page .ir-return-item,
+main.ir-page .ir-exposure-card,
+main.ir-page .ir-sub-card,
+main.ir-page .ir-gov-card,
+main.careers-page .careers-lead,
+main.careers-page .careers-lead__cards article,
+main.careers-page .careers-card,
+main.careers-page .benefit-card,
+main.contact-page .contact-lead,
+main.contact-page .contact-lead__cards article,
+main.contact-page .contact-details,
+main.contact-page .contact-detail,
+main.contact-page .contact-form-wrap,
+main.policy-page .policy-card,
+main.insights-page .esg-card,
+main.insights-page .sustainability-lead,
+main.insights-page .topic-item,
+main.insights-page .insight-card,
+main.insights-page .insights-lead,
+main.insights-page .insights-lead__cards article {
+  color: #3F3F46;
+  background: #FFFFFF;
+  border-color: #E4E4E7;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, .06);
+}
+
+main.sectors-page .sectors-lead__inner h2,
+main.sectors-page .sectors-lead__stat h3,
+main.sectors-page .sector-card h3,
+main.sectors-page .sectors-hero__icon-item h3,
+main.projects-page .projects-lead h2,
+main.projects-page .projects-lead__cards article h3,
+main.projects-page .category-section h2,
+main.projects-page .project-item h3,
+main.ir-page .ir-highlight h3,
+main.ir-page .ir-thesis-card h3,
+main.ir-page .ir-return-panel h3,
+main.ir-page .ir-return-item h3,
+main.ir-page .ir-exposure-card h3,
+main.ir-page .ir-sub-card h3,
+main.ir-page .ir-gov-card h3,
+main.careers-page .careers-lead h2,
+main.careers-page .careers-lead__cards article h3,
+main.careers-page .careers-card h3,
+main.careers-page .benefit-card h3,
+main.contact-page .contact-lead h2,
+main.contact-page .contact-lead__cards article h3,
+main.contact-page .contact-details h3,
+main.contact-page .contact-detail h3,
+main.contact-page .contact-form-wrap h2,
+main.policy-page .policy-card h2,
+main.policy-page .policy-card h3,
+main.insights-page .esg-card h3,
+main.insights-page .sustainability-lead h2,
+main.insights-page .topic-item h3,
+main.insights-page .insight-card h3,
+main.insights-page .insights-lead h2,
+main.insights-page .insights-lead__cards article h3 {
+  color: #18181B;
+}
+
+main.sectors-page .sectors-lead__inner p,
+main.sectors-page .sectors-lead__stat p,
+main.sectors-page .sector-card p,
+main.projects-page .projects-lead p,
+main.projects-page .projects-lead__cards article p,
+main.projects-page .project-item p,
+main.ir-page .ir-highlight p,
+main.ir-page .ir-thesis-card p,
+main.ir-page .ir-return-panel p,
+main.ir-page .ir-return-item p,
+main.ir-page .ir-exposure-card p,
+main.ir-page .ir-sub-card p,
+main.ir-page .ir-gov-card p,
+main.careers-page .careers-lead p,
+main.careers-page .careers-lead__cards article p,
+main.careers-page .careers-card p,
+main.careers-page .benefit-card p,
+main.contact-page .contact-lead p,
+main.contact-page .contact-lead__cards article p,
+main.contact-page .contact-details p,
+main.contact-page .contact-detail p,
+main.contact-page .contact-form-wrap p,
+main.policy-page .policy-card p,
+main.insights-page .esg-card p,
+main.insights-page .sustainability-lead p,
+main.insights-page .topic-item p,
+main.insights-page .insight-card p,
+main.insights-page .insights-lead p,
+main.insights-page .insights-lead__cards article p {
+  color: #71717A;
+}
+
+main.sectors-page .sectors-cta .btn,
+main.projects-page .projects-cta .btn,
+main.careers-page .careers-apply .btn,
+main.ir-page .ir-contact .btn,
+main.contact-page .contact-content .btn,
+main.policy-page .policy-hero .btn {
+  color: #FFFFFF;
+  background: #059669;
+  border-color: #059669;
+}
+
+main.sectors-page .sectors-cta .btn:hover,
+main.projects-page .projects-cta .btn:hover,
+main.careers-page .careers-apply .btn:hover,
+main.ir-page .ir-contact .btn:hover,
+main.contact-page .contact-content .btn:hover,
+main.policy-page .policy-hero .btn:hover {
+  color: #FFFFFF;
+  background: #047857;
+  border-color: #047857;
+}
+
+@media (max-width: 768px) {
+  main.sectors-page .sectors-hero::before,
+  main.projects-page .projects-hero::before,
+  main.ir-page .ir-hero::before,
+  main.careers-page .careers-hero::before,
+  main.policy-page .policy-hero::before {
+    width: 90vw;
+    height: 360px;
+  }
+}
+
+/* Light surfaces outside the photographic heroes. */
+main.home-page .home-story,
+main.home-page .home-portfolio,
+main.home-page .home-cta-banner {
+  color: #3F3F46;
+  background: #F4F4F5;
+  border-color: #E4E4E7;
+}
+
+main.home-page .home-glance-card,
+main.home-page .home-story-card,
+main.home-page .portfolio-card,
+main.about-page .origin-card,
+main.about-page .model-pillar,
+main.sectors-page .sectors-cta__inner,
+main.projects-page .projects-intro,
+main.sustainability-page .insights-focus,
+main.sustainability-page .sustainability-lead__stat {
+  color: #3F3F46;
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, .06);
+}
+
+main.home-page .home-story h2,
+main.home-page .home-story h3,
+main.home-page .home-portfolio h2,
+main.home-page .portfolio-card h3,
+main.home-page .home-cta-banner h2,
+main.about-page .origin-card h3,
+main.about-page .model-pillar h3,
+main.about-page .history-item h3,
+main.sectors-page .sectors-cta__inner h3,
+main.projects-page .projects-cta h3,
+main.projects-page .category-section h3,
+main.projects-page .project-item h4,
+main.careers-page .careers-apply h3,
+main.careers-page .benefit-card h4,
+main.sustainability-page .esg-card h4,
+main.sustainability-page .topic-item h4 {
+  color: #18181B;
+}
+
+main.home-page .home-story p,
+main.home-page .home-portfolio p,
+main.home-page .home-cta-banner p,
+main.home-page .home-glance-label,
+main.home-page .portfolio-card__meta,
+main.about-page .section-head p,
+main.about-page .origin-card p,
+main.about-page .model-pillar p,
+main.about-page .history-item p,
+main.about-page .history-item__year,
+main.sectors-page .sectors-cta__inner p,
+main.projects-page .projects-cta p,
+main.careers-page .careers-apply p,
+main.sustainability-page .about-esg__copy p,
+main.sustainability-page .esg-card p,
+main.ir-page .ir-contact__label {
+  color: #52525B;
+}
+
+main.home-page .home-glance-value,
+main.about-page .history-item__role {
+  color: #047857 !important;
+}
+
+main.home-page .home-story-link,
+main.home-page .portfolio-card__link,
+main.home-page .portfolio-card__tag {
+  color: #047857;
+}
+
+main.home-page .portfolio-card__tag {
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.home-page .hstat-row strong,
+main.home-page .hstat-row span {
+  color: #3F3F46;
+}
+
+main.home-page .hstat-row__icon,
+main.about-page .model-pillar__icon,
+main.careers-page .careers-card__icon,
+main.careers-page .benefit-card__icon,
+main.sustainability-page .esg-card__icon,
+main.ir-page .ir-contact__icon {
+  color: #047857;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.home-page .hstat-row__icon svg {
+  color: #047857;
+}
+
+main.about-page .origin-card__num,
+main.about-page .model-pillar__num,
+main.sectors-page .sector-card__num {
+  color: #71717A;
+}
+
+main.about-page .origin-card__year {
+  color: #047857;
+  background: #ECFDF5;
+}
+
+main.about-page .history-item__body {
+  border-color: #D4D4D8;
+}
+
+main.home-page > section .badge,
+main.about-page > section .badge,
+main.sectors-page > section .badge,
+main.careers-page > section .badge,
+main.ir-page > section .badge,
+main.sustainability-page .sustainability-esg-spotlight .badge {
+  color: #047857;
+}
+
+main.home-page .home-story .btn-outline-light,
+main.home-page .home-portfolio .btn-outline-light,
+main.home-page .home-cta-banner .btn-outline-light,
+main.sectors-page .sectors-cta .btn-outline-light,
+main.ir-page .btn-outline-light {
+  color: #047857;
+  background: #FFFFFF;
+  border-color: #A7F3D0;
+}
+
+main.sectors-page .sectors-cta .btn-outline-light:hover,
+main.ir-page .btn-outline-light:hover,
+main.home-page .btn-outline-light:hover {
+  color: #065F46;
+  background: #ECFDF5;
+}
+
+main.ir-page .ir-hero__chips span,
+main.ir-page .ir-hero__chips span:first-child,
+main.ir-page .ir-structure-node {
+  color: #3F3F46;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.ir-page .ir-structure-node span,
+main.ir-page .ir-contact__item a,
+main.ir-page .ir-contact__item span {
+  color: #3F3F46;
+}
+
+main.projects-page .projects-cta .cta-button {
+  color: #FFFFFF;
+  background: #047857;
+}
+
+main.sustainability-page .sustainability-esg-spotlight::before {
+  background: none;
+}
+
+/* The collage is also used on routes that do not load the home stylesheet. */
+:where(main.careers-page, main.ir-page) .hero-collage-v2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 520px;
+  margin-left: auto;
+}
+
+:where(main.careers-page, main.ir-page) .hc-top {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+:where(main.careers-page, main.ir-page) .hc-img {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .12);
+}
+
+:where(main.careers-page, main.ir-page) .hc-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+:where(main.careers-page, main.ir-page) .hc-img--small {
+  width: 42%;
+  height: 190px;
+  border-top-left-radius: 40px;
+}
+
+:where(main.careers-page, main.ir-page) .hc-img--tall {
+  flex: 1;
+  height: 250px;
+  border-top-right-radius: 40px;
+}
+
+:where(main.careers-page, main.ir-page) .hc-img--wide {
+  height: 200px;
+  border-radius: 20px 20px 40px 40px;
+}
+
+:where(main.careers-page, main.ir-page) .spin-badge {
+  position: absolute;
+  bottom: -28px;
+  left: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 88px;
+  color: #FFFFFF;
+  background: #18181B;
+  border: 4px solid #FFFFFF;
+  border-radius: 50%;
+}
+
+:where(main.careers-page, main.ir-page) .spin-badge__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: spin 12s linear infinite;
+}
+
+:where(main.careers-page, main.ir-page) .spin-badge__text {
+  fill: #10B981;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+:where(main.careers-page, main.ir-page) .spin-badge__center {
+  z-index: 1;
+  color: #FFFFFF;
+  font-size: var(--text-xl);
+  font-weight: var(--fw-black);
+}
+
+/* Avoid stacking two large vertical paddings in the careers hero. */
+main.careers-page .careers-hero {
+  padding-block: calc(var(--nav-h) + 32px) 48px;
+}
+
+main.careers-page .careers-hero__inner {
+  padding-block: 0;
+}
+
+/* Fade the moving text before it reaches the clipped ticker edges. */
+main.sectors-page .ticker {
+  background: #F4F4F5;
+  border-block: 1px solid #E4E4E7;
+}
+
+main.sectors-page .ticker__item {
+  color: #3F3F46;
+}
+
+main.sectors-page .ticker::before,
+main.sectors-page .ticker::after {
+  width: 120px;
+}
+
+main.sectors-page .ticker::before {
+  background: linear-gradient(to right, #F4F4F5 15%, transparent);
+}
+
+main.sectors-page .ticker::after {
+  background: linear-gradient(to left, #F4F4F5 15%, transparent);
+}
+
+@media (max-width: 640px) {
+  main.careers-page .careers-hero {
+    padding-block: calc(var(--nav-h) + 24px) 40px;
+  }
+
+  main.sectors-page .ticker::before,
+  main.sectors-page .ticker::after {
+    width: 64px;
+  }
+}
+
+/* Keep the remaining homepage and About sections in the same palette. */
+main.home-page .portfolio-card__accent {
+  background: #059669;
+}
+
+main.home-page .portfolio-card__logo {
+  color: #047857;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.home-page .portfolio-card__tag {
+  color: #047857;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.about-page .leader-spotlight {
+  color: #3F3F46;
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, .06);
+}
+
+main.about-page .leader-spotlight h3 {
+  color: #18181B;
+}
+
+main.about-page .leader-spotlight p {
+  color: #71717A;
+}
+
+main.about-page .leader-spotlight__avatar {
+  color: #047857;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+main.about-page .leader-spotlight__role {
+  color: #047857;
+}
+
+main.about-page .leader-spotlight__links a {
+  color: #52525B;
+  border-color: #E4E4E7;
+}
+
+main.about-page .leader-spotlight__links a:hover {
+  color: #047857;
+  border-color: #A7F3D0;
+}
+
+main.about-page .history-item__dot {
+  background: #059669 !important;
+}
+
+main.about-page .team-card__role {
+  color: #047857;
+  background: #ECFDF5;
+}
+
+/* Keep sustainability photography, but remove the red/navy/green overlay mix. */
+main.sustainability-page .insights-hero-overlay {
+  background: linear-gradient(115deg, rgba(24, 24, 27, .82), rgba(24, 24, 27, .58));
+}
+
+main.sustainability-page .insights-hero .hero-badge {
+  color: #047857;
+  border-color: #A7F3D0;
+}
+
+main.sustainability-page .insights-dot.active {
+  background: #059669;
+  border-color: #059669;
+}
+
+main.sustainability-page .insights-content {
+  background: #FAFAFA;
+}
+
+main.sustainability-page .sustainability-lead__stat strong {
+  color: #047857;
+}
+
+main.sustainability-page .sustainability-lead__stat span {
+  color: #3F3F46;
+}
+
+main.sustainability-page .topic-item:nth-child(n) {
+  border-top-color: #059669;
+}
+
+main.sustainability-page .insights-focus h2::before {
+  background: #059669;
+}
+
+main.sustainability-page .about-esg__copy h2 {
+  color: #18181B;
+}
+
+main.sustainability-page .about-esg__copy p {
+  color: #71717A;
+}
+
+main.sustainability-page .esg-card h4 {
+  color: #18181B;
+}
+
+main.sustainability-page .esg-card p {
+  color: #71717A;
+}
+
+main.sustainability-page .esg-card__icon {
+  color: #047857;
+  background: #ECFDF5;
+}
+
+/* Primary actions share the emerald treatment across light page surfaces. */
+main.sectors-page .btn-primary,
+main.projects-page .btn-primary,
+main.careers-page .btn-primary,
+main.contact-page .btn-primary,
+main.policy-page .btn-primary,
+main.sustainability-page .btn-primary,
+main.ir-page .btn-primary {
+  color: #FFFFFF;
+  background: #059669;
+  border-color: #059669;
+}
+
+main.sectors-page .btn-primary:hover,
+main.projects-page .btn-primary:hover,
+main.careers-page .btn-primary:hover,
+main.contact-page .btn-primary:hover,
+main.policy-page .btn-primary:hover,
+main.sustainability-page .btn-primary:hover,
+main.ir-page .btn-primary:hover {
+  color: #FFFFFF;
+  background: #047857;
+  border-color: #047857;
+}
+
+main.home-page .home-story .btn-outline-light,
+main.home-page .home-portfolio .btn-outline-light,
+main.home-page .home-cta-banner .btn-outline-light,
+main.sectors-page .sectors-cta .btn-outline-light,
+main.projects-page .btn-outline-light,
+main.careers-page .btn-outline-light,
+main.ir-page .ir-contact .btn-outline-light,
+main.policy-page .btn-outline-light {
+  color: #047857;
+  background: #FFFFFF;
+  border-color: #A7F3D0;
+}
+
+main.home-page .home-story .btn-outline-light:hover,
+main.home-page .home-portfolio .btn-outline-light:hover,
+main.home-page .home-cta-banner .btn-outline-light:hover,
+main.sectors-page .sectors-cta .btn-outline-light:hover,
+main.projects-page .btn-outline-light:hover,
+main.careers-page .btn-outline-light:hover,
+main.ir-page .ir-contact .btn-outline-light:hover,
+main.policy-page .btn-outline-light:hover {
+  color: #065F46;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}

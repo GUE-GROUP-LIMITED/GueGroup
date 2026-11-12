@@ -140,18 +140,18 @@ const Sustainability = () => {
               <h2>Sustainability across the operating companies</h2>
               <p>
                 At Gue Group, sustainability is part of how each business is structured, governed,
-                and scaled across Nigeria and Belgium.
+                and scaled across Nigeria.
               </p>
             </div>
 
             <div className="sustainability-lead__stats" aria-label="Sustainability group highlights">
               <div className="sustainability-lead__stat">
-                <strong>9</strong>
+                <strong>8</strong>
                 <span>Active subsidiaries</span>
               </div>
               <div className="sustainability-lead__stat">
-                <strong>2</strong>
-                <span>Countries of operation</span>
+                <strong>1</strong>
+                <span>Country of operation</span>
               </div>
               <div className="sustainability-lead__stat">
                 <strong>8</strong>
@@ -203,4 +203,3 @@ const Sustainability = () => {
 };
 
 export default Sustainability;
-

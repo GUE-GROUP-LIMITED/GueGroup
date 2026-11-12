@@ -35,9 +35,9 @@ const Home = () => {
   /* Typewriter on hero subtitle */
   const typed = useTypewriter(
     [
-      'Eight companies. Seven sectors. One Group.',
-      'Technology · Real Estate · Agriculture · Industry · Education · Mobility.',
-      'Built in Nigeria. Operating across two continents.',
+      'Eight companies. Eight sectors. One Group.',
+      'Technology · Engineering · Real Estate · Mobility · Manufacturing · Education · Agriculture · Financial Inclusion.',
+      'A Nigerian holding company with eight operating sectors.',
     ],
     { typeSpeed: 65, deleteSpeed: 30, pauseTime: 2400 }
   );
@@ -75,7 +75,7 @@ const Home = () => {
     return () => obs.disconnect();
   }, []);
 
-  const featured = companies.slice(0, 6);
+  const featured = companies;
 
   return (
     <main className="home-page">
@@ -119,12 +119,12 @@ const Home = () => {
             {/* Stats */}
             <div className="home-hero__stats reveal" style={{ transitionDelay: '400ms' }}>
               <div className="hstat">
-                <strong data-count="7" data-suffix="">7</strong>
+                <strong data-count="8" data-suffix="">8</strong>
                 <span>Subsidiaries</span>
               </div>
               <div className="hstat">
-                <strong data-count="7" data-suffix="">7</strong>
-                <span>Strategic Sectors</span>
+                <strong data-count="8" data-suffix="">8</strong>
+                <span>Operating Sectors</span>
               </div>
               <div className="hstat">
                 <strong>2024</strong>
@@ -196,10 +196,10 @@ const Home = () => {
 
           <div className="home-stats reveal-group">
             {[
-              { num: '7',  suffix: '',  label: 'Subsidiaries', Icon: Building2 },
-              { num: '7',  suffix: '',  label: 'Strategic Sectors', Icon: Target },
+              { num: '8',  suffix: '',  label: 'Subsidiaries', Icon: Building2 },
+              { num: '8',  suffix: '',  label: 'Operating Sectors', Icon: Target },
               { num: '15', suffix: '+', label: 'Years of Experience', Icon: Clock },
-              { num: '2',  suffix: '+', label: 'Countries of Operation', Icon: Globe },
+              { num: '1',  suffix: '',  label: 'Country of Operation', Icon: Globe },
             ].map(({ num, suffix, label, Icon }, i) => (
               <div className="hstat-row reveal" key={label} style={{ transitionDelay: `${i * 90}ms` }}>
                 <div className="hstat-row__icon" aria-hidden="true">

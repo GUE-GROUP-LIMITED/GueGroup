@@ -1,11 +1,9 @@
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, ShieldCheck,
-  Building2, Target, BarChart3, ChevronRight
+  ArrowRight, Building2, Target, BarChart3, ChevronRight, ShieldCheck
 } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
 import Footer from '../components/layout/Footer';
-import HeroCollage from '../components/home/HeroCollage';
 import { useRevealChildren } from '../hooks/useScrollReveal';
 import '../css/about.css';
 
@@ -53,17 +51,17 @@ const teamMembers = [
     name: 'Gabriel Aloho',
     role: 'Group Chairman',
     image: 'https://www.gabrielaloho.com/gabriel-big.png',
-    bio: 'Over 16 years of entrepreneurship beginning with Gabbito ICT World in Makurdi in 2010. MSc Information Security & Digital Forensics, University of East London (2025). IT consultant and software developer.',
+    bio: 'Over 16 years of entrepreneurship beginning with Gabbito ICT World in Makurdi in 2010. MSc in Information Security & Digital Forensics (2025). IT consultant and software developer.',
     linkedin: 'https://www.linkedin.com/in/gabriel-aloho/',
     website: 'https://www.gabrielaloho.com',
-    gueCyber: 'https://www.guecyber.com',
+    gueCyber: 'https://cyber.guegroup.com',
     level: 'Governance'
   },
   {
     name: 'Oglaya Jensen',
     role: 'Partner & Non-Executive Director',
     image: '/Team/team/Oglaya-Jensen1.jpeg',
-    bio: 'Partner of Gue Group Limited with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, Oglaya brings a global perspective.',
+    bio: 'Partner of Gue Group Limited with deep experience in hospitality and textile industries.',
     linkedin: 'https://www.linkedin.com/in/oglaya-jensen-9a8657237/',
     level: 'Governance'
   },
@@ -205,35 +203,33 @@ const About = () => {
       <section className="page-hero about-page-hero" ref={heroRef}>
         <div className="container about-page-hero__inner">
           <div className="about-page-hero__copy">
-            <div className="badge badge--light reveal">Holding Company</div>
+            <div className="badge badge--light reveal">About Gue Group</div>
             <h1 className="reveal" style={{ transitionDelay: '80ms' }}>
-              Gue Group Limited — <span className="about-hero-accent">The Holding Company Behind</span> 8 Operating Businesses
+              A group built to <span className="about-hero-accent">move communities forward.</span>
             </h1>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              We provide governance, strategic direction, and capital discipline across
-              a portfolio of subsidiaries operating in technology, engineering, real estate,
-              mobility, agriculture, manufacturing, and education.
-            </p>
-            <p className="reveal" style={{ transitionDelay: '240ms' }}>
-              Each operating company runs independently, while the Group sets portfolio
-              priorities, oversees risk, and drives long-term value creation.
+              Gue Group Limited is a Nigerian holding company providing strategic direction
+              and oversight to a diverse portfolio of specialist businesses.
             </p>
 
-            {/* Timeline checkmarks */}
-            <div className="about-timeline reveal" style={{ transitionDelay: '320ms' }}>
+            <div className="about-page-hero__highlights reveal" style={{ transitionDelay: '240ms' }}>
               {[
-                '2010: Gue Cyber began as an IT support enterprise',
-                '2020: Code-Snippet Enterprise launched, later became Gue Engineering Limited',
-                '2024: Gue Group Limited was incorporated as the holding company',
-              ].map((item) => (
-                <div className="about-timeline__item" key={item}>
-                  <div className="about-timeline__check"><ShieldCheck size={16} /></div>
-                  <span>{item}</span>
+                { Icon: ShieldCheck, title: 'Group governance', desc: 'Clear oversight and responsible direction across the group.' },
+                { Icon: Building2, title: 'Specialist businesses', desc: 'Independent subsidiaries focused on their sectors.' },
+                { Icon: Target, title: 'Shared strategic direction', desc: 'A coordinated approach to priorities and opportunity.' },
+                { Icon: BarChart3, title: 'Long-term growth', desc: 'Building resilient businesses for lasting value.' },
+              ].map(({ Icon, title, desc }) => (
+                <div className="about-highlight" key={title}>
+                  <span className="about-highlight__icon"><Icon size={18} /></span>
+                  <div>
+                    <h2>{title}</h2>
+                    <p>{desc}</p>
+                  </div>
                 </div>
               ))}
             </div>
 
-            <div className="about-page-hero__actions reveal" style={{ transitionDelay: '400ms' }}>
+            <div className="about-page-hero__actions reveal" style={{ transitionDelay: '320ms' }}>
               <Link to="/sectors" className="btn btn-accent" onClick={addRipple}>
                 <span className="btn-arrow">Explore Sectors <ArrowRight size={16} /></span>
               </Link>
@@ -243,12 +239,38 @@ const About = () => {
             </div>
           </div>
 
-          <div className="about-page-hero__visual reveal-right">
-            <HeroCollage
-              images={['/img/officetables.jpeg', '/img/staffoncomputer.jpeg', '/img/managerandstaff.jpeg']}
-              badgeText="OUR HOLDING COMPANY • GUE GROUP • "
-              badgeCenter="EST"
-            />
+          <div className="about-page-hero__visual reveal-right" role="region" aria-labelledby="portfolio-panel-title">
+            <div className="portfolio-panel">
+              <div className="portfolio-panel__heading">
+                <div>
+                  <span className="portfolio-panel__eyebrow">Our portfolio</span>
+                  <h2 id="portfolio-panel-title">One group. Eight businesses.</h2>
+                </div>
+                <span className="portfolio-panel__count">08</span>
+              </div>
+              <div className="portfolio-panel__companies">
+                {[
+                  'Gue Cyber',
+                  'Gue Educational',
+                  'GUE Engineering',
+                  'GUE Smart Farming',
+                  'GUE Industrial Parks',
+                  'Gue Mobility',
+                  'Guemoni',
+                  'GUE Realty',
+                ].map((company, index) => (
+                  <div className="portfolio-company" key={company}>
+                    <span className="portfolio-company__number">{String(index + 1).padStart(2, '0')}</span>
+                    <span>{company}</span>
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </div>
+                ))}
+              </div>
+              <div className="portfolio-panel__foot">
+                <span className="portfolio-panel__status" />
+                <span>Independent businesses, aligned by a shared vision</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -263,9 +285,9 @@ const About = () => {
 
           <div className="origin-grid reveal-group">
             {[
-              { num: '01', year: '2010', name: 'Gue Cyber Limited', desc: 'Started life as an IT support enterprise, then pivoted into cybersecurity in 2025 and moved into LLC status as the business matured.' },
-              { num: '02', year: '2020', name: 'Gue Engineering Limited', desc: 'Began as Code-Snippet Enterprise, a software engineering venture, then evolved into a broader engineering platform and became an LLC in 2025.' },
-              { num: '03', year: '2024', name: 'Gue Group Limited', desc: 'Incorporated as the holding company to coordinate governance, capital, and majority ownership across the portfolio as new platforms were added.' },
+              { num: '01', year: '2010', name: 'Gabbito ICT World', desc: 'Established in Makurdi as an enterprise providing IT support, printing, and ICT services. It was the business origin that later became Gue Cyber Limited.' },
+              { num: '02', year: '2024', name: 'Gue Group Limited', desc: 'Incorporated as the holding company before Gabbito ICT World was converted into Gue Cyber Limited.' },
+              { num: '03', year: '2025', name: 'Gabbito becomes Gue Cyber', desc: 'Following the creation of Gue Group, Gabbito ICT World was converted into Gue Cyber Limited, bringing its established IT and ICT services into the Group as a subsidiary.' },
             ].map(({ num, year, name, desc }) => (
               <div className="origin-card reveal" key={num}>
                 <div className="origin-card__num">{num}</div>
@@ -281,7 +303,7 @@ const About = () => {
             <h3 className="reveal" style={{ transitionDelay: '80ms' }}>The full journey from origin to group scale</h3>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
               A 16-year progression from a single IT business in Benue State to an incorporated
-              holding company with nine active subsidiaries across Nigeria and Belgium.
+              holding company with eight active subsidiaries across Nigeria.
             </p>
           </div>
 
@@ -310,23 +332,23 @@ const About = () => {
               },
               {
                 year: '2025',
-                title: 'Three Subsidiaries Incorporated',
+                title: 'Gabbito ICT World Becomes Gue Cyber',
                 role: 'MARCH 2025',
-                desc: 'Gue Cyber Limited, GUE Engineering Limited, and GUE Realty Ltd were incorporated as private limited companies.',
+                desc: 'After Gue Group was established, Gabbito ICT World was converted into Gue Cyber Limited and joined the Group as a subsidiary. GUE Engineering Limited and GUE Realty Ltd were also incorporated.',
                 color: '#52D8FF',
               },
               {
                 year: '2026',
                 title: 'Five More Subsidiaries',
                 role: 'MARCH-APRIL 2026',
-                desc: 'Educational, Mobility, Smart Farming, Industrial Parks, and Gue Cyber Belgium were incorporated or registered.',
+                desc: 'GUE Educational Limited, GUE Mobility Limited, GUE Smart Farming Ltd, GUE Industrial Parks Ltd, and GUEMONI Limited were incorporated.',
                 color: '#FFBF5A',
               },
               {
                 year: 'Now',
-                title: 'Nine Active Subsidiaries',
+                title: 'Eight Active Subsidiaries',
                 role: '2026 · ACTIVE',
-                desc: 'The group now operates nine subsidiaries across technology, financial inclusion, real estate, agriculture, manufacturing, education, and mobility in Nigeria and Belgium.',
+                desc: 'The group now operates eight subsidiaries across technology, financial inclusion, real estate, agriculture, manufacturing, education, and mobility in Nigeria.',
                 color: '#67E78D',
               },
             ].map((item) => (

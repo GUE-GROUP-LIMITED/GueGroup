@@ -6,7 +6,7 @@ const team = [
   {
     name: 'Gabriel Aloho',
     role: 'Group Chairman',
-    bio: 'Technology entrepreneur and software developer with 16+ years building IT businesses across Nigeria and Belgium. MSc Information Security & Digital Forensics, University of East London (2025). Chair of the Board of Directors, Gue Group Limited.',
+    bio: 'Technology entrepreneur and software developer with 16+ years building IT businesses in Nigeria. MSc in Information Security & Digital Forensics (2025). Chair of the Board of Directors, Gue Group Limited.',
     photo: 'https://www.gabrielaloho.com/gabriel-big.png',
     linkedin: 'https://www.linkedin.com/in/gabriel-aloho/',
     website: 'https://www.gabrielaloho.com',
@@ -14,7 +14,7 @@ const team = [
   {
     name: 'Oglaya Jensen',
     role: 'Partner & Non-Executive Director',
-    bio: 'Partner of Gue Group Limited with deep experience in hospitality and textile industries. Born and raised in Amsterdam, the Netherlands, bringing a global perspective to the Group.',
+    bio: 'Partner of Gue Group Limited with deep experience in hospitality and textile industries.',
     photo: '/Team/team/Oglaya-Jensen1.jpeg',
     linkedin: 'https://www.linkedin.com/in/oglaya-jensen-9a8657237/',
   },

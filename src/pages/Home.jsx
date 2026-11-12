@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Building2, Target, Clock, Globe } from 'lucide-react';
 import Navbar from '../components/layout/Navbar';
@@ -27,11 +27,6 @@ const Arrow = () => (
 );
 
 const Home = () => {
-  const [heroImageIndex, setHeroImageIndex] = useState(0);
-  const heroPhotos = [
-    '/img/headofficeBanner.jpeg',
-  ];
-
   const REVEAL_SEL = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
   const heroReveal = useRevealChildren(REVEAL_SEL);
   const overviewRef = useRevealChildren(REVEAL_SEL);
@@ -64,28 +59,18 @@ const Home = () => {
     return () => obs.disconnect();
   }, []);
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setHeroImageIndex((prev) => (prev + 1) % heroPhotos.length);
-    }, 5000);
-
-    return () => clearInterval(timer);
-  }, [heroPhotos.length]);
-
   const featured = companies;
 
   const portfolioTagsBySlug = {
     'gue-cyber': ['Cybersecurity', 'IT Support', 'CBT Center'],
-    'gue-engineering': ['Software', 'AI & DevOps', 'UBA Moni'],
+    'gue-engineering': ['Software', 'AI Automation', 'Cloud & DevOps'],
     'gue-realty': ['Real Estate', 'Investment', 'Development'],
     'gue-smart-farming': ['Agriculture', 'Feed Mill', 'Aquaculture'],
     'gue-industrial-parks': ['Manufacturing', 'Consumer Goods', 'AfCFTA'],
-    'gue-educational': ['TVET', 'NBTE Accredited', 'LMS'],
+    'gue-educational': ['Skills Training', 'Digital Learning', 'Education'],
     'gue-mobility': ['Mobility', 'Fleet', 'Smart Tech'],
-    'gue-cyber-belgium': ['IT Consulting', 'Belgium', 'GueInsight'],
   };
 
-  const getCountryCode = (country) => (country === 'Belgium' ? 'BE' : 'NG');
   const getPortfolioTags = (co) => portfolioTagsBySlug[co.slug] || [co.category, co.stage, co.regCountry];
 
   return (
@@ -93,35 +78,25 @@ const Home = () => {
       <Navbar />
 
       <section className="home-hero" ref={heroReveal}>
-        <div className="home-hero__slides" aria-hidden="true">
-          {heroPhotos.map((photo, index) => (
-            <div
-              key={photo}
-              className={`home-hero__slide ${index === heroImageIndex ? 'active' : ''}`}
-              style={{ backgroundImage: `url(${photo})` }}
-            />
-          ))}
-        </div>
-        <div className="home-hero__bg" aria-hidden="true" />
-        <div className="home-hero__grid" aria-hidden="true" />
+        <div className="home-hero__glow home-hero__glow--green" aria-hidden="true" />
+        <div className="home-hero__glow home-hero__glow--accent" aria-hidden="true" />
 
         <div className="container">
-          <div className="home-hero__inner">
+          <div className="home-hero__content">
             <div className="home-hero__eyebrow reveal" style={{ transitionDelay: '0ms' }}>
               <span className="hero-dot" aria-hidden="true" />
-              <span>NG GUE GROUP LIMITED · RC 7501599 · INCORPORATED MAY 2024</span>
+              <span>NIGERIAN HOLDING COMPANY · ESTABLISHED 2024</span>
             </div>
 
             <h1 className="home-hero__title reveal" style={{ transitionDelay: '80ms' }}>
               One Group.<br />
-              <span className="line-red">Nine Companies.</span><br />
-              <span className="line-green">Endless Possibilities.</span>
+              <span>Eight Companies.</span>
             </h1>
 
             <p className="home-hero__desc reveal" style={{ transitionDelay: '240ms' }}>
-              Gue Group Limited is a Nigerian multi-sector holding company with active subsidiaries across
-              technology, cybersecurity, engineering, real estate, smart farming, industrial manufacturing,
-              education, and mobility, operating across Nigeria and Belgium.
+              Our story began with Gabbito ICT World in 2010. After Gue Group was formed in 2024,
+              the enterprise became Gue Cyber Limited in 2025. Today, eight Nigerian companies
+              make up the Group.
             </p>
 
             <div className="home-hero__actions reveal" style={{ transitionDelay: '320ms' }}>
@@ -133,28 +108,29 @@ const Home = () => {
               </Link>
             </div>
 
-            <div className="hero-sectors reveal" style={{ transitionDelay: '400ms' }}>
-              <span className="sector-pill pill-r">Technology</span>
-              <span className="sector-pill pill-r">Cybersecurity</span>
-              <span className="sector-pill pill-n">Engineering</span>
-              <span className="sector-pill pill-n">Real Estate</span>
-              <span className="sector-pill pill-n">Mobility</span>
-              <span className="sector-pill pill-g">Smart Farming</span>
-              <span className="sector-pill pill-g">Industrial Parks</span>
-              <span className="sector-pill pill-g">Education</span>
-              <span className="sector-pill pill-g">Financial Inclusion</span>
+            <div className="home-hero__preview reveal" aria-label="Gue Group at a glance" style={{ transitionDelay: '400ms' }}>
+              <div className="home-hero__preview-heading">
+                <span>GUE GROUP</span>
+                <span>PORTFOLIO AT A GLANCE</span>
+              </div>
+              <div className="home-hero__preview-grid">
+                {[
+                  { value: '08', label: 'Operating companies', Icon: Building2 },
+                  { value: '08', label: 'Distinct sectors', Icon: Target },
+                  { value: 'NG', label: 'Home market', Icon: Globe },
+                  { value: '2010', label: 'Business roots', Icon: Clock },
+                ].map(({ value, label, Icon }) => (
+                  <div className="home-hero__preview-card" key={label}>
+                    <span className="home-hero__preview-icon"><Icon size={17} strokeWidth={1.8} /></span>
+                    <strong>{value}</strong>
+                    <span>{label}</span>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
       </section>
-
-      <div className="home-trust">
-        <span className="home-trust__item">CAC Registered · RC 7501599</span>
-        <span className="home-trust__item">9 Active Subsidiaries</span>
-        <span className="home-trust__item">Nigeria &amp; Belgium</span>
-        <span className="home-trust__item">Incorporated May 2024</span>
-        <span className="home-trust__item">Tax ID: 2520774824861</span>
-      </div>
 
       <section className="section home-overview" id="about" ref={overviewRef}>
         <div className="container">
@@ -165,12 +141,12 @@ const Home = () => {
 
           <div className="home-glance-grid reveal-group">
             {[
-              { value: '9', label: 'Active Subsidiaries', color: '#CC2020' },
+              { value: '8', label: 'Active Subsidiaries', color: '#CC2020' },
               { value: '8', label: 'Sectors', color: '#1A7A3C' },
-              { value: '2', label: 'Countries', color: '#4A6FA5' },
+              { value: '1', label: 'Country of Operation', color: '#4A6FA5' },
               { value: '2010', label: 'Origin Year', color: '#D97706' },
               { value: 'N+', label: 'Nigerian Operations', color: '#22C55E' },
-              { value: 'E+', label: 'European Presence', color: '#0EA5E9' },
+              { value: 'NG', label: 'Nigeria Focus', color: '#0EA5E9' },
             ].map(({ value, label, color }) => (
               <article className="home-glance-card reveal" key={label}>
                 <div className="home-glance-value" style={{ color }}>{value}</div>
@@ -183,15 +159,16 @@ const Home = () => {
             <div className="badge reveal">About the Group</div>
             <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Gue Group Limited</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
-              Gue Group Limited (RC 7501599) is the holding company for a portfolio of nine active
+              Gue Group Limited (RC 7501599) is the holding company for a portfolio of eight active
               subsidiaries incorporated under the Companies and Allied Matters Act 2020. The Group was
-              established in May 2024 to formalize a business portfolio that traces its roots to
-              Gabbito ICT World, founded in Makurdi, Benue State in 2010.
+              established in May 2024. The group's history began with Gabbito ICT World, an IT
+              support and ICT services enterprise founded in Makurdi in 2010; after the Group was
+              created, Gabbito was converted into Gue Cyber Limited in 2025.
             </p>
             <p className="reveal" style={{ transitionDelay: '240ms' }}>
               Over 16 years, the group's businesses evolved from a single IT support operation into
               a diversified group spanning technology, real estate, agriculture, manufacturing,
-              education, and mobility, with an international presence in Belgium through Gue Cyber.
+              education, and mobility, serving communities and businesses across Nigeria.
             </p>
             <p className="reveal" style={{ transitionDelay: '320ms' }}>
               The Group's mission is to build sustainable, Nigeria-led businesses that create employment,
@@ -205,10 +182,10 @@ const Home = () => {
 
           <div className="home-stats reveal-group">
             {[
-              { num: '9', suffix: '', label: 'Subsidiaries', Icon: Building2 },
+              { num: '8', suffix: '', label: 'Subsidiaries', Icon: Building2 },
               { num: '8', suffix: '', label: 'Strategic Sectors', Icon: Target },
               { num: '15', suffix: '+', label: 'Years of Experience', Icon: Clock },
-              { num: '2', suffix: '+', label: 'Countries of Operation', Icon: Globe },
+              { num: '1', suffix: '', label: 'Country of Operation', Icon: Globe },
             ].map(({ num, suffix, label, Icon }, i) => (
               <div className="hstat-row reveal" key={label} style={{ transitionDelay: `${i * 90}ms` }}>
                 <div className="hstat-row__icon" aria-hidden="true">
@@ -248,7 +225,7 @@ const Home = () => {
               <h3>Corporate History</h3>
               <p>
                 The group journey began in 2010 and evolved into a formal holding structure in 2024,
-                with subsidiary expansion across Nigeria and Belgium through 2026.
+                with subsidiary expansion across Nigeria through 2026.
               </p>
               <Link to="/about" className="home-story-link">
                 View About Page <Arrow />
@@ -271,7 +248,7 @@ const Home = () => {
         <div className="container">
           <div className="section-head center">
             <div className="badge reveal">Subsidiary Portfolio</div>
-            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our Nine Companies</h2>
+            <h2 className="reveal" style={{ transitionDelay: '80ms' }}>Our Eight Companies</h2>
             <p className="reveal" style={{ transitionDelay: '160ms' }}>
               Each subsidiary is independently incorporated, sector-focused, and operated with
               its own management while aligned under Gue Group's holding structure.
@@ -284,7 +261,7 @@ const Home = () => {
                 <div className="portfolio-card__accent" aria-hidden="true" />
                 <div className="portfolio-card__body">
                   <div className="portfolio-card__header">
-                    <div className="portfolio-card__logo" aria-hidden="true">{getCountryCode(co.regCountry)}</div>
+                    <div className="portfolio-card__logo" aria-hidden="true">NG</div>
                     <div>
                       <h3>{co.name}</h3>
                       <div className="portfolio-card__meta">

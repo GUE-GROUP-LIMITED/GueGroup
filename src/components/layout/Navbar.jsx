@@ -1,10 +1,13 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { ArrowRight, ChevronDown } from 'lucide-react';
+import companies from '../../data/companies';
 import '../../css/nav.css';
 
 const Navbar = () => {
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [subsidiariesOpen, setSubsidiariesOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -15,17 +18,18 @@ const Navbar = () => {
 
   useEffect(() => {
     setMenuOpen(false);
+    setSubsidiariesOpen(false);
   }, [location.pathname, location.hash]);
 
   const navLinks = useMemo(
     () => [
       { label: 'About', to: '/about' },
       { label: 'Subsidiaries', to: { pathname: '/', hash: '#subsidiaries' } },
-      { label: 'Leadership', to: '/about#leadership' },
+      { label: 'Projects', to: '/projects' },
+      { label: 'Sustainability', to: '/sustainability' },
+      { label: 'Investors', to: '/investor-relations' },
+      { label: 'Careers', to: '/careers' },
       { label: 'Contact', to: '/contact' },
-      { label: 'Explore', to: '/sectors', mobileOnly: true },
-      { label: 'Sustainability', to: '/sustainability', optional: true },
-      { label: 'Investors', to: '/investor-relations', optional: true },
     ],
     []
   );
@@ -37,8 +41,8 @@ const Navbar = () => {
   };
 
   return (
-    <header>
-      <nav className={`main-nav ${scrolled ? 'scrolled' : ''}`}>
+    <header className={`main-header ${scrolled ? 'scrolled' : ''}`}>
+      <nav className={`main-nav ${scrolled ? 'scrolled' : ''}`} aria-label="Main navigation">
         <Link to="/" className="nav-brand" aria-label="GUE Group Home">
           <div className="nav-logo">
             <img src="/img/logo.png" alt="GUE Group" />
@@ -49,36 +53,86 @@ const Navbar = () => {
           </div>
         </Link>
 
+        <ul id="primary-navigation" className={`nav-links ${menuOpen ? 'open' : ''}`}>
+          <li>
+            <Link to="/about" className={isActive('/about') ? 'active' : ''}>About</Link>
+          </li>
+          <li
+            className={`nav-mega ${subsidiariesOpen ? 'open' : ''}`}
+            onMouseLeave={() => setSubsidiariesOpen(false)}
+          >
+            <button
+              className={`nav-mega__trigger ${location.pathname === '/' && location.hash === '#subsidiaries' ? 'active' : ''}`}
+              type="button"
+              aria-expanded={subsidiariesOpen}
+              aria-controls="subsidiaries-menu"
+              onClick={() => setSubsidiariesOpen((open) => !open)}
+            >
+              Subsidiaries <ChevronDown size={15} aria-hidden="true" />
+            </button>
+            <div
+              id="subsidiaries-menu"
+              className="nav-mega__panel"
+            >
+              <div className="nav-mega__heading">
+                <div>
+                  <span className="nav-mega__eyebrow">GUE GROUP PORTFOLIO</span>
+                  <h2>Our operating companies</h2>
+                </div>
+                <span className="nav-mega__count">8 companies · 8 sectors</span>
+              </div>
+              <div className="nav-mega__grid">
+                {companies.map((company) => (
+                  <a
+                    className="nav-mega__item"
+                    href={company.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    key={company.slug}
+                  >
+                    <span className="nav-mega__item-icon" aria-hidden="true">
+                      {company.name.slice(0, 1)}
+                    </span>
+                    <span className="nav-mega__item-copy">
+                      <strong>{company.name}</strong>
+                      <span>{company.category} · {company.tagline}</span>
+                    </span>
+                    <ArrowRight className="nav-mega__arrow" size={15} aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+              <div className="nav-mega__footer">
+                <span>Explore the businesses and sectors that make up Gue Group.</span>
+                <Link to={{ pathname: '/', hash: '#subsidiaries' }}>
+                  View group overview <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </li>
+          {navLinks.slice(2).map((link) => (
+            <li key={link.label}>
+              <Link to={link.to} className={isActive(link.to) ? 'active' : ''}>
+                {link.label}
+              </Link>
+            </li>
+          ))}
+          <li className="nav-mobile-cta">
+            <Link to="/contact">Partner With Us</Link>
+          </li>
+        </ul>
+
         <button
           className={`nav-toggle ${menuOpen ? 'open' : ''}`}
+          type="button"
           onClick={() => setMenuOpen((v) => !v)}
-          aria-label="Toggle navigation"
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
         >
           <span />
           <span />
           <span />
         </button>
-
-        <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
-          {navLinks.map((link) => {
-            const to = link.to;
-            return (
-              <li
-                key={link.label}
-                className={`${link.optional ? 'optional' : ''} ${link.mobileOnly ? 'mobile-only' : ''}`.trim()}
-              >
-                <Link
-                  to={to}
-                  className={isActive(link.to) ? 'active' : ''}
-                >
-                  {link.label}
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-
         <Link to="/contact" className="nav-cta">Partner With Us</Link>
       </nav>
     </header>

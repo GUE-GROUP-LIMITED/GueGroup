@@ -290,12 +290,18 @@ footer::before{
   content:'';position:absolute;top:0;left:0;right:0;height:3px;
   background:linear-gradient(90deg,var(--red) 0%,var(--navy) 40%,var(--green) 75%,transparent 100%);
 }
-.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px;flex-wrap:wrap}
-.footer-brand-name{font-family:var(--fh);font-weight:800;font-size:1rem;color:var(--white);margin-bottom:6px}
+.footer-top{max-width:1280px;margin:0 auto 56px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 32px;text-align:left}
+.footer-brand{grid-column:span 2;padding-right:28px}
+.footer-brand-lockup{display:inline-flex;align-items:center;gap:12px;margin-bottom:18px}
+.footer-brand-lockup img{width:48px;height:48px;object-fit:contain}
+.footer-brand-name{font-family:var(--fh);font-weight:800;font-size:1.12rem;color:var(--white);margin-bottom:0}
 .footer-brand-name em{font-style:normal;color:#CC4040}
 .footer-brand-sub{font-family:var(--fm);font-size:.6rem;color:var(--gray);margin-bottom:14px;letter-spacing:.04em}
-.footer-brand-desc{font-size:.78rem;color:var(--gray);line-height:1.7;margin-bottom:14px;max-width:240px}
-.footer-legal{font-family:var(--fm);font-size:.6rem;color:rgba(255,255,255,0.35);line-height:1.8}
+.footer-brand-desc{font-size:.88rem;color:var(--gray);line-height:1.7;margin-bottom:18px;max-width:390px}
+.footer-brand-legal{font-family:var(--fm);font-size:.56rem;color:rgba(255,255,255,.4);line-height:1.7;margin-bottom:20px}
+.footer-cta{display:inline-flex;align-items:center;gap:12px;padding:9px 14px;border:1px solid rgba(195,215,234,.3);border-radius:8px;color:var(--white);font-size:.84rem;font-weight:600;transition:background .2s,border-color .2s}
+.footer-cta:hover{background:rgba(255,255,255,.08);border-color:rgba(195,215,234,.65)}
+.footer-link-group+.footer-link-group{margin-top:26px}
 .footer-col h4{font-family:var(--fm);font-size:.62rem;color:var(--gray);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
 .footer-col a{font-size:.78rem;color:var(--gray);transition:color .2s}
@@ -311,11 +317,13 @@ footer::before{
 @media(max-width:900px){
   .nav-links{display:none}
   .contact-grid{grid-template-columns:1fr}
-  .footer-top{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-brand{grid-column:span 2}
   .timeline-wrap{flex-direction:column}
 }
 @media(max-width:600px){
   .footer-top{grid-template-columns:1fr}
+  .footer-brand{grid-column:auto;padding-right:0}
   .form-row{grid-template-columns:1fr}
 }
 </style>
@@ -337,6 +345,8 @@ footer::before{
     <li><a href="#leadership">Leadership</a></li>
     <li><a href="#history">History</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><a href="/careers">Careers</a></li>
+    <li><a href="/projects">Projects</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Partner With Us</a>
 </nav>
@@ -358,7 +368,7 @@ footer::before{
     <p class="hero-sub">
       Gue Group Limited is a Nigerian multi-sector holding company with active subsidiaries
       across technology, cybersecurity, engineering, real estate, smart farming, industrial
-      manufacturing, education, and mobility — operating across Nigeria and Belgium.
+      manufacturing, education, and mobility — operating in Nigeria.
     </p>
     <div class="hero-actions">
       <a href="#subsidiaries" class="btn-red">Explore Our Companies →</a>
@@ -381,7 +391,7 @@ footer::before{
 <div class="trust">
   <span class="trust-item">CAC Registered · RC 7501599</span>
   <span class="trust-item">8 Active Subsidiaries</span>
-  <span class="trust-item">Nigeria & Belgium</span>
+  <span class="trust-item">Nigeria</span>
   <span class="trust-item">Incorporated May 2024</span>
   <span class="trust-item">Tax ID: 2520774824861</span>
 </div>
@@ -389,19 +399,19 @@ footer::before{
 <!-- ══ STATS ══ -->
 <div class="section">
   <div class="mono">// Group at a Glance</div>
-  <div class="sh">Building Across Seven Sectors</div>
+  <div class="sh">Building Across Eight Sectors</div>
   <div class="stats-grid">
     <div class="stat-card">
       <div class="stat-num" style="color:#CC2020">8</div>
       <div class="stat-label">Active Subsidiaries</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num" style="color:#1A7A3C">7</div>
+      <div class="stat-num" style="color:#1A7A3C">8</div>
       <div class="stat-label">Sectors</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num" style="color:#4A6FA5">2</div>
-      <div class="stat-label">Countries</div>
+      <div class="stat-num" style="color:#4A6FA5">1</div>
+      <div class="stat-label">Country of Operation</div>
     </div>
     <div class="stat-card">
       <div class="stat-num" style="color:#D97706">2010</div>
@@ -412,8 +422,8 @@ footer::before{
       <div class="stat-label">Nigerian Operations</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num" style="color:#0EA5E9">€+</div>
-      <div class="stat-label">European Presence</div>
+      <div class="stat-num" style="color:#0EA5E9">NG</div>
+      <div class="stat-label">Nigeria Focus</div>
     </div>
   </div>
 
@@ -423,15 +433,14 @@ footer::before{
     <div class="sh">Gue Group Limited</div>
     <p style="color:var(--gray-l);font-size:1rem;line-height:1.85;margin-bottom:20px">
       Gue Group Limited (RC 7501599) is the holding company for a portfolio of eight active subsidiaries
-      incorporated under the Companies and Allied Matters Act 2020. The Group was established in May 2024
-      to formalise a business portfolio that traces its roots to Gabbito ICT World, founded in Makurdi,
-      Benue State in 2010.
+      incorporated under the Companies and Allied Matters Act 2020. The Group was established in May 2024.
+      Its history began with Gabbito ICT World, an IT support and ICT services enterprise founded in Makurdi
+      in 2010; after Gue Group was created, Gabbito was converted into Gue Cyber Limited in 2025.
     </p>
     <p style="color:var(--gray-l);font-size:1rem;line-height:1.85;margin-bottom:20px">
       Over 16 years, the group's businesses evolved from a single IT support operation into a
-      diversified group spanning technology, real estate, agriculture, manufacturing, education,
-      mobility, and financial services — operating across Nigeria with an international presence
-      in Belgium through Gue Cyber.
+      diversified group spanning technology, software engineering, real estate, mobility,
+      manufacturing, education, smart agriculture, and financial inclusion — operating in Nigeria.
     </p>
     <p style="color:var(--gray-l);font-size:1rem;line-height:1.85">
       The Group's mission is to build sustainable, Nigeria-led businesses that create employment,
@@ -459,13 +468,13 @@ footer::before{
             <div class="card-rc">RC 8341363 · TAX ID 2520712608582 · NIGERIA</div>
           </div>
         </div>
-        <p class="card-desc">IT support, cybersecurity training, phishing awareness, CBT infrastructure and computer-based testing services from Wannune, Benue State. Traces its origins to Gabbito ICT World (2010).</p>
+        <p class="card-desc">Formed in 2025 when Gabbito ICT World, an IT support and ICT services enterprise established in 2010, was converted into a Gue Group subsidiary. Gue Cyber provides IT support, cybersecurity training, and CBT services.</p>
         <div class="card-tags">
           <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">Cybersecurity</span>
           <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">IT Support</span>
           <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">CBT Center</span>
         </div>
-        <a href="https://www.guecyber.ng" target="_blank" rel="noreferrer" class="card-link" style="color:#00B4D8">guecyber.ng →</a>
+        <a href="https://cyber.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#00B4D8">Visit website →</a>
       </div>
     </div>
 
@@ -480,13 +489,13 @@ footer::before{
             <div class="card-rc">RC 8342226 · TAX ID 2520784002292 · NIGERIA</div>
           </div>
         </div>
-        <p class="card-desc">Software development, AI automation, SaaS products, DevOps, cloud engineering, IT training, and UBA Moni agency banking. Certified UBA Moni Super Agent in Tarka, Benue State.</p>
+        <p class="card-desc">Software development, AI-powered automation, SaaS products, DevOps and cloud engineering, and technology training.</p>
         <div class="card-tags">
           <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">Software</span>
           <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">AI & DevOps</span>
-          <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">UBA Moni</span>
+          <span class="card-tag" style="background:rgba(0,180,216,0.1);color:#00B4D8;border:1px solid rgba(0,180,216,0.25)">Cloud & DevOps</span>
         </div>
-        <a href="https://www.gueengineering.com" target="_blank" rel="noreferrer" class="card-link" style="color:#00B4D8">gueengineering.com →</a>
+        <a href="https://eng.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#00B4D8">Visit website →</a>
       </div>
     </div>
 
@@ -507,7 +516,7 @@ footer::before{
           <span class="card-tag" style="background:rgba(26,122,60,0.1);color:#22A050;border:1px solid rgba(26,122,60,0.3)">Investment</span>
           <span class="card-tag" style="background:rgba(26,122,60,0.1);color:#22A050;border:1px solid rgba(26,122,60,0.3)">Development</span>
         </div>
-        <a href="https://www.guerealty.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22A050">guerealty.com →</a>
+        <a href="https://realty.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22A050">Visit website →</a>
       </div>
     </div>
 
@@ -528,7 +537,7 @@ footer::before{
           <span class="card-tag" style="background:rgba(34,197,94,0.08);color:#22C55E;border:1px solid rgba(34,197,94,0.25)">Feed Mill</span>
           <span class="card-tag" style="background:rgba(34,197,94,0.08);color:#22C55E;border:1px solid rgba(34,197,94,0.25)">Aquaculture</span>
         </div>
-        <a href="https://www.guesmartfarming.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22C55E">guesmartfarming.com →</a>
+        <a href="https://farm.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22C55E">Visit website →</a>
       </div>
     </div>
 
@@ -549,7 +558,7 @@ footer::before{
           <span class="card-tag" style="background:rgba(100,116,139,0.1);color:#94A3B8;border:1px solid rgba(100,116,139,0.3)">Consumer Goods</span>
           <span class="card-tag" style="background:rgba(100,116,139,0.1);color:#94A3B8;border:1px solid rgba(100,116,139,0.3)">AfCFTA</span>
         </div>
-        <a href="https://www.gueindustries.com" target="_blank" rel="noreferrer" class="card-link" style="color:#94A3B8">gueindustries.com →</a>
+        <a href="https://ind.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#94A3B8">Visit website →</a>
       </div>
     </div>
 
@@ -564,13 +573,13 @@ footer::before{
             <div class="card-rc">RC 9451933 · TAX ID 2620760246226 · NIGERIA</div>
           </div>
         </div>
-        <p class="card-desc">NBTE-accredited TVET training, NOS ICT programmes at NSQ Levels 2–4, digital learning platform (LMS), vocational certification, and workforce development services.</p>
+        <p class="card-desc">Technical and vocational training, digital learning through an LMS, management of two schools, and workforce development. Its Skills Training Center offers five NBTE-approved trades.</p>
         <div class="card-tags">
           <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">TVET</span>
-          <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">NBTE Accredited</span>
+          <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">Skills Center</span>
           <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">LMS</span>
         </div>
-        <a href="https://www.guevte.com" target="_blank" rel="noreferrer" class="card-link" style="color:#F59E0B">guevte.com →</a>
+        <a href="https://edu.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#F59E0B">Visit website →</a>
       </div>
     </div>
 
@@ -585,34 +594,34 @@ footer::before{
             <div class="card-rc">RC 9449993 · TAX ID 2620725088929 · NIGERIA</div>
           </div>
         </div>
-        <p class="card-desc">Automobile repairs, vehicle refurbishment and reconditioning, parts procurement, fleet management, vehicle leasing, transportation logistics, and smart mobility systems.</p>
+        <p class="card-desc">Electric-vehicle solutions, automobile repairs, vehicle refurbishment and reconditioning, parts procurement, fleet management, transportation logistics, and smart mobility systems.</p>
         <div class="card-tags">
           <span class="card-tag" style="background:rgba(14,165,233,0.1);color:#22D3EE;border:1px solid rgba(14,165,233,0.25)">Mobility</span>
           <span class="card-tag" style="background:rgba(14,165,233,0.1);color:#22D3EE;border:1px solid rgba(14,165,233,0.25)">Fleet</span>
           <span class="card-tag" style="background:rgba(14,165,233,0.1);color:#22D3EE;border:1px solid rgba(14,165,233,0.25)">Smart Tech</span>
         </div>
-        <a href="https://www.guemobility.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22D3EE">guemobility.com →</a>
+        <a href="https://mobility.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22D3EE">Visit website →</a>
       </div>
     </div>
 
-    <!-- Gue Cyber Belgium -->
-    <div class="portfolio-card" style="border-color:rgba(34,211,238,0.2)">
-      <div class="card-accent-bar" style="background:linear-gradient(90deg,#CC2020,#22D3EE)"></div>
+    <!-- GUEMONI -->
+    <div class="portfolio-card" style="border-color:rgba(217,119,6,0.25)">
+      <div class="card-accent-bar" style="background:linear-gradient(90deg,#CC2020,#D97706)"></div>
       <div class="card-body">
         <div class="card-header">
-          <div class="card-logo" style="background:rgba(34,211,238,0.1);color:#22D3EE">🇧🇪</div>
+          <div class="card-logo" style="background:rgba(217,119,6,0.1);color:#F59E0B">🏦</div>
           <div>
-            <div class="card-name">Gue Cyber (Belgium)</div>
-            <div class="card-rc">KBO 1037.163.392 · NACE 62100 · BELGIUM</div>
+            <div class="card-name">GUEMONI LIMITED</div>
+            <div class="card-rc">RC 9853276 · TAX ID 2620731247808 · NIGERIA</div>
           </div>
         </div>
-        <p class="card-desc">IT consultancy and software development zelfstandige (eenmanszaak) registered in Belgium (May 2026). NACE 62100/62200/62900. Also operates GueInsight — a threat intelligence platform.</p>
+        <p class="card-desc">UBA Moni agency banking and business advisory in Tarka, Benue State, supporting rural access to financial services through an agent network.</p>
         <div class="card-tags">
-          <span class="card-tag" style="background:rgba(34,211,238,0.08);color:#22D3EE;border:1px solid rgba(34,211,238,0.2)">IT Consulting</span>
-          <span class="card-tag" style="background:rgba(34,211,238,0.08);color:#22D3EE;border:1px solid rgba(34,211,238,0.2)">Belgium</span>
-          <span class="card-tag" style="background:rgba(34,211,238,0.08);color:#22D3EE;border:1px solid rgba(34,211,238,0.2)">GueInsight</span>
+          <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">Financial Inclusion</span>
+          <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">Agency Banking</span>
+          <span class="card-tag" style="background:rgba(217,119,6,0.1);color:#F59E0B;border:1px solid rgba(217,119,6,0.3)">Business Advisory</span>
         </div>
-        <a href="https://www.guecyber.com" target="_blank" rel="noreferrer" class="card-link" style="color:#22D3EE">guecyber.com →</a>
+        <a href="https://moni.guegroup.com" target="_blank" rel="noreferrer" class="card-link" style="color:#F59E0B">Visit website →</a>
       </div>
     </div>
 
@@ -638,7 +647,7 @@ footer::before{
       <div class="leader-links">
         <a href="https://www.gabrielaloho.com" target="_blank" rel="noreferrer" class="leader-link">Website</a>
         <a href="https://www.linkedin.com/in/gabriel-aloho" target="_blank" rel="noreferrer" class="leader-link">LinkedIn</a>
-        <a href="https://www.guecyber.com" target="_blank" rel="noreferrer" class="leader-link">Gue Cyber</a>
+        <a href="https://cyber.guegroup.com" target="_blank" rel="noreferrer" class="leader-link">Gue Cyber</a>
       </div>
     </div>
   </div>
@@ -648,7 +657,7 @@ footer::before{
 <div id="history" class="section section-alt">
   <div class="mono">// Corporate History</div>
   <div class="sh">From Makurdi to a Multi-Sector Group</div>
-  <p class="sp">A 16-year journey from a single IT business in Benue State to an incorporated holding company with eight subsidiaries across two continents.</p>
+  <p class="sp">A 16-year journey from a single IT business in Benue State to an incorporated holding company with eight subsidiaries operating in Nigeria.</p>
 
   <div class="timeline-wrap">
     <div class="timeline">
@@ -685,18 +694,27 @@ footer::before{
         <div class="tl-year">2025</div>
         <div class="tl-body">
           <div class="tl-dot" style="background:#00B4D8"></div>
-          <div class="tl-co">Three Subsidiaries Incorporated</div>
+          <div class="tl-co">Gabbito ICT World Becomes Gue Cyber</div>
           <div class="tl-role" style="color:#00B4D8">MARCH 2025</div>
-          <div class="tl-desc">Gue Cyber Limited (RC 8341363), GUE Engineering Limited (RC 8342226), and GUE Realty Ltd (RC 8371222) incorporated as private limited companies.</div>
+          <div class="tl-desc">After Gue Group was established, Gabbito ICT World was converted into Gue Cyber Limited and joined the Group as a subsidiary. GUE Engineering Limited and GUE Realty Ltd were also incorporated.</div>
         </div>
       </div>
       <div class="tl">
         <div class="tl-year">2026</div>
         <div class="tl-body">
           <div class="tl-dot" style="background:#D97706"></div>
-          <div class="tl-co">Five More Subsidiaries</div>
+          <div class="tl-co">Four More Subsidiaries</div>
           <div class="tl-role" style="color:#F59E0B">MARCH–APRIL 2026</div>
-          <div class="tl-desc">GUE Educational Limited (RC 9451933), GUE Mobility Limited (RC 9449993), GUE Smart Farming Ltd (RC 9478818), GUE Industrial Parks Ltd (RC 9482491), and Gue Cyber Belgium (KBO 1037.163.392) all incorporated or registered.</div>
+          <div class="tl-desc">GUE Educational Limited (RC 9451933), GUE Mobility Limited (RC 9449993), GUE Smart Farming Ltd (RC 9478818), and GUE Industrial Parks Ltd (RC 9482491) incorporated.</div>
+        </div>
+      </div>
+      <div class="tl">
+        <div class="tl-year">2026</div>
+        <div class="tl-body">
+          <div class="tl-dot" style="background:#D97706"></div>
+          <div class="tl-co">GUEMONI LIMITED Incorporated</div>
+          <div class="tl-role" style="color:#F59E0B">SEPTEMBER 2026 · RC 9853276</div>
+          <div class="tl-desc">GUEMONI LIMITED joined the Group to focus on UBA Moni agency banking and financial inclusion.</div>
         </div>
       </div>
       <div class="tl">
@@ -705,7 +723,7 @@ footer::before{
           <div class="tl-dot" style="background:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,0.2)"></div>
           <div class="tl-co">Eight Active Subsidiaries</div>
           <div class="tl-role" style="color:#22C55E">2026 · ACTIVE</div>
-          <div class="tl-desc">The group now operates 8 subsidiaries across technology, real estate, agriculture, manufacturing, education, mobility, and financial services — in Nigeria and Belgium.</div>
+          <div class="tl-desc">The group now operates eight subsidiaries across technology, software engineering, real estate, manufacturing, education, mobility, agriculture, and financial inclusion in Nigeria.</div>
         </div>
       </div>
     </div>
@@ -731,7 +749,7 @@ footer::before{
         <span class="ci-icon">📍</span>
         <div>
           <div class="ci-label">Registered Office</div>
-          <div class="ci-val">Nigeria (Head Office) · Belgium (European Presence)</div>
+          <div class="ci-val">Nigeria</div>
         </div>
       </div>
       <div class="contact-info-item">
@@ -780,47 +798,67 @@ footer::before{
 <!-- ══ FOOTER ══ -->
 <footer>
   <div class="footer-top">
-    <div>
-      <div class="footer-brand-name">GUE <em>Group</em> Limited</div>
+    <div class="footer-brand">
+      <a class="footer-brand-lockup" href="/" aria-label="GUE Group home">
+        <img src="/img/logo.png" alt=""/>
+        <span class="footer-brand-name">GUE <em>Group</em> Limited</span>
+      </a>
       <div class="footer-brand-sub">INNOVATE · BUILD · TRANSFORM · NIGERIA</div>
-      <p class="footer-brand-desc">A multi-sector Nigerian holding company with eight active subsidiaries across technology, real estate, agriculture, manufacturing, education, and mobility.</p>
-      <div class="footer-legal">
-        RC 7501599 · Tax ID: 2520774824861<br/>
-        Incorporated May 2024 · Nigeria<br/>
-        Registered under CAMA 2020
-      </div>
+      <p class="footer-brand-desc">A Nigerian multi-sector group building businesses across technology, industry, real estate, mobility, education, financial inclusion, and agriculture.</p>
+      <p class="footer-brand-legal">RC 7501599 · Tax ID: 2520774824861 · Incorporated May 2024</p>
+      <a class="footer-cta" href="/contact">Contact Gue Group <span aria-hidden="true">→</span></a>
     </div>
 
-    <div class="footer-col">
+    <nav class="footer-col" aria-label="Company">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/about#leadership">Leadership</a></li>
+        <li><a href="/careers">Careers</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Technology and industry">
+      <div class="footer-link-group">
       <h4>Technology</h4>
       <ul>
-        <li><a href="https://www.guecyber.ng" target="_blank">Gue Cyber Nigeria</a></li>
-        <li><a href="https://www.guecyber.com" target="_blank">Gue Cyber Belgium</a></li>
-        <li><a href="https://www.gueengineering.com" target="_blank">GUE Engineering</a></li>
-        <li><a href="https://insights.guecyber.com" target="_blank">GueInsight</a></li>
+        <li><a href="https://cyber.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Cyber</a></li>
+        <li><a href="https://eng.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Engineering</a></li>
       </ul>
-    </div>
-
-    <div class="footer-col">
+      </div>
+      <div class="footer-link-group">
       <h4>Industry</h4>
-      <ul>
-        <li><a href="https://www.guerealty.com" target="_blank">GUE Realty</a></li>
-        <li><a href="https://www.guesmartfarming.com" target="_blank">GUE Smart Farming</a></li>
-        <li><a href="https://www.gueindustries.com" target="_blank">GUE Industrial Parks</a></li>
-        <li><a href="https://www.guemobility.com" target="_blank">GUE Mobility</a></li>
-      </ul>
-    </div>
+      <ul><li><a href="https://ind.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Industrial Parks</a></li></ul>
+      </div>
+    </nav>
 
-    <div class="footer-col">
-      <h4>Group</h4>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#leadership">Leadership</a></li>
-        <li><a href="#history">History</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="https://www.guevte.com" target="_blank">GUE Educational</a></li>
-      </ul>
-    </div>
+    <nav class="footer-col" aria-label="Real estate and mobility">
+      <div class="footer-link-group">
+      <h4>Real Estate</h4>
+      <ul><li><a href="https://realty.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Realty</a></li></ul>
+      </div>
+      <div class="footer-link-group">
+      <h4>Mobility</h4>
+      <ul><li><a href="https://mobility.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Mobility</a></li></ul>
+      </div>
+    </nav>
+
+    <nav class="footer-col" aria-label="Education, finance, and agriculture">
+      <div class="footer-link-group">
+      <h4>Education</h4>
+      <ul><li><a href="https://edu.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Educational</a></li></ul>
+      </div>
+      <div class="footer-link-group">
+      <h4>Financial Inclusion</h4>
+      <ul><li><a href="https://moni.guegroup.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a></li></ul>
+      </div>
+      <div class="footer-link-group">
+      <h4>Agriculture</h4>
+      <ul><li><a href="https://farm.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Smart Farming</a></li></ul>
+      </div>
+    </nav>
   </div>
 
   <div class="footer-bottom">

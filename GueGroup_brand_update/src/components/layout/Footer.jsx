@@ -28,9 +28,9 @@ const Footer = () => {
               <span>Gue Group Limited</span>
             </Link>
             <p className="footer__tagline">
-              A Nigerian multi-sector holding company with eight active subsidiaries across
-              technology, real estate, agriculture, manufacturing, education, and mobility —
-              operating in Nigeria and Belgium.
+              A Nigerian holding company with eight subsidiaries across technology, engineering,
+              real estate, mobility, manufacturing, education, smart agriculture, and financial
+              inclusion.
             </p>
             <span className="footer__accent-badge">Holding Company · RC 7501599 · Est. 2024</span>
             <p style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.35)', fontFamily: 'monospace', marginTop: '10px', lineHeight: 1.7 }}>
@@ -65,24 +65,30 @@ const Footer = () => {
             <h5>Company</h5>
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>
-            <Link to="/sectors">Sectors</Link>
             <Link to="/sustainability">Sustainability</Link>
             <Link to="/investor-relations">Investor Relations</Link>
             <Link to="/careers">Careers</Link>
+            <Link to="/projects">Projects</Link>
             <Link to="/contact">Contact</Link>
           </div>
 
           {/* Subsidiaries */}
           <div className="footer__col">
-            <h5>Subsidiary Websites</h5>
-            <a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer">Gue Cyber Limited — Nigeria</a>
-            <a href="https://www.guecyber.com" target="_blank" rel="noopener noreferrer">Gue Cyber — Belgium</a>
-            <a href="https://www.gueengineering.com/" target="_blank" rel="noopener noreferrer">GUE Engineering Limited</a>
-            <a href="https://www.guemobility.com/" target="_blank" rel="noopener noreferrer">GUE Mobility Limited</a>
-            <a href="https://www.guerealty.com/" target="_blank" rel="noopener noreferrer">GUE Realty Ltd</a>
-            <a href="https://www.gueindustries.com/" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
-            <a href="https://www.guevte.com/" target="_blank" rel="noopener noreferrer">GUE Educational Limited</a>
-            <a href="https://www.guesmartfarming.com/" target="_blank" rel="noopener noreferrer">GUE Smart Farming Ltd</a>
+            <h5>Technology</h5>
+            <a href="https://cyber.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Cyber Limited</a>
+            <a href="https://eng.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Engineering Limited</a>
+            <h5>Industry</h5>
+            <a href="https://ind.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Industrial Parks Ltd</a>
+            <h5>Real Estate</h5>
+            <a href="https://realty.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Realty Ltd</a>
+            <h5>Mobility</h5>
+            <a href="https://mobility.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Mobility Limited</a>
+            <h5>Education</h5>
+            <a href="https://edu.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Educational Limited</a>
+            <h5>Financial Inclusion</h5>
+            <a href="https://moni.guegroup.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a>
+            <h5>Agriculture</h5>
+            <a href="https://farm.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Smart Farming Ltd</a>
           </div>
         </div>
 

@@ -65,92 +65,51 @@
   line-height: 1.7;
 }
 
-.platform-grid {
+.operating-companies-grid {
   margin-top: 20px;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
-.platform-card {
+.operating-company-card {
   border: 1px solid rgba(26, 43, 94, 0.12);
   border-radius: 14px;
   background: linear-gradient(180deg, rgba(26,43,94,.05), rgba(255,255,255,.94));
   padding: 16px;
 }
 
-.platform-card h3 {
+.operating-company-card > span {
+  display: inline-block;
+  color: #A8232A;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.operating-company-card h3 {
   margin: 0 0 8px;
   color: #0F1A3A;
   font-size: 1.08rem;
 }
 
-.platform-card p {
+.operating-company-card p {
   margin: 0 0 8px;
 }
 
-.platform-card ul {
-  margin: 0;
-  padding-left: 18px;
-  color: #4E6276;
-  line-height: 1.65;
+.operating-company-card a {
+  color: #A8232A;
+  font-weight: 700;
+  text-decoration: none;
 }
 
-.platform-note {
-  margin-top: 16px;
-  background: linear-gradient(180deg, rgba(26,43,94,.06), rgba(255,255,255,.94));
-  border: 1px solid rgba(204,32,32,.18);
-  border-radius: 12px;
-  padding: 12px;
-  color: #4E6276;
-}
-
-.group-structure-block .structure-node {
-  margin-top: 12px;
-  background: linear-gradient(130deg, #0F1A3A 0%, #1A2B5E 62%, #1A7A3C 100%);
-  color: #ffffff;
-  border-radius: 12px;
-  padding: 16px;
-}
-
-.group-structure-block .structure-node span {
-  display: block;
-  opacity: 0.75;
-  font-size: 0.8rem;
-  margin-bottom: 4px;
-}
-
-.structure-grid {
-  margin-top: 14px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.structure-grid div {
-  border: 1px solid rgba(26, 43, 94, 0.12);
-  border-radius: 12px;
-  padding: 14px;
-  background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,250,252,.94));
-}
-
-.structure-grid h3 {
-  margin: 0 0 8px;
-  color: #0F1A3A;
-  font-size: 1rem;
-}
-
-.structure-grid ul {
-  margin: 0;
-  padding-left: 18px;
-  color: #4E6276;
-  line-height: 1.7;
+.operating-company-card a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 920px) {
-  .platform-grid,
-  .structure-grid {
-    grid-template-columns: 1fr;
+  .operating-companies-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -163,5 +122,9 @@
 
   .vision-section {
     padding: 20px;
+  }
+
+  .operating-companies-grid {
+    grid-template-columns: 1fr;
   }
 }

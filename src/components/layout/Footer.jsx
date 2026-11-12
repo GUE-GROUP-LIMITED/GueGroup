@@ -7,62 +7,86 @@ const Footer = () => {
     <footer className="footer">
       <div className="container">
         <div className="footer-top">
-          <div>
-            <Link to="/" className="footer-brand-mark" aria-label="GUE Group Home">
-              <img src="/img/logo.png" alt="GUE Group" />
+          <section className="footer-brand" aria-label="Gue Group">
+            <Link to="/" className="footer-brand-lockup" aria-label="GUE Group Home">
+              <span className="footer-brand-mark">
+                <img src="/img/logo.png" alt="" />
+              </span>
+              <span className="footer-brand-name">GUE <em>Group</em> Limited</span>
             </Link>
-            <div className="footer-brand-name">GUE <em>Group</em> Limited</div>
-            <div className="footer-brand-sub">INNOVATE · BUILD · TRANSFORM · NIGERIA</div>
-            <p className="footer-brand-desc">A multi-sector Nigerian holding company with nine active subsidiaries across technology, financial inclusion, real estate, agriculture, manufacturing, education, and mobility.</p>
-            <div className="footer-legal">
-              RC 7501599 · Tax ID: 2520774824861<br />
-              Incorporated May 2024 · Nigeria<br />
-              Registered under CAMA 2020
-            </div>
-          </div>
+            <p className="footer-brand-sub">INNOVATE · BUILD · TRANSFORM · NIGERIA</p>
+            <p className="footer-brand-desc">
+              A Nigerian multi-sector group building businesses across technology, industry,
+              real estate, mobility, education, financial inclusion, and agriculture.
+            </p>
+            <p className="footer-brand-legal">
+              RC 7501599 · Tax ID: 2520774824861 · Incorporated May 2024
+            </p>
+            <Link to="/contact" className="footer-cta">Contact Gue Group <span aria-hidden="true">→</span></Link>
+          </section>
 
-          <div className="footer-col">
-            <h4>Technology</h4>
-            <ul>
-              <li><a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer">Gue Cyber Nigeria</a></li>
-              <li><a href="https://www.guecyber.com" target="_blank" rel="noopener noreferrer">Gue Cyber Belgium</a></li>
-              <li><a href="https://www.gueengineering.com" target="_blank" rel="noopener noreferrer">GUE Engineering</a></li>
-              <li><a href="https://insights.guecyber.com" target="_blank" rel="noopener noreferrer">GueInsight</a></li>
-            </ul>
-          </div>
-
-          <div className="footer-col">
-            <h4>Industry</h4>
-            <ul>
-              <li><a href="https://www.guerealty.com" target="_blank" rel="noopener noreferrer">GUE Realty</a></li>
-              <li><a href="https://www.guesmartfarming.com" target="_blank" rel="noopener noreferrer">GUE Smart Farming</a></li>
-              <li><a href="https://www.gueindustries.com" target="_blank" rel="noopener noreferrer">GUE Industrial Parks</a></li>
-              <li><a href="https://www.guemobility.com" target="_blank" rel="noopener noreferrer">GUE Mobility</a></li>
-            </ul>
-          </div>
-
-          <div className="footer-col">
-            <h4>Group</h4>
+          <nav className="footer-col" aria-label="Company">
+            <h4>Company</h4>
             <ul>
               <li><Link to="/about">About</Link></li>
               <li><Link to="/about#leadership">Leadership</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
               <li><Link to="/careers">Careers</Link></li>
-              <li><a href="https://gue.edu.ng" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
-              <li><a href="https://guemoni.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a></li>
-            </ul>
-          </div>
-
-          <div className="footer-col">
-            <h4>Explore</h4>
-            <ul>
-              <li><Link to="/sectors">Sectors</Link></li>
-              <li><Link to="/platforms">Platforms</Link></li>
-              <li><Link to="/capabilities">Capabilities</Link></li>
               <li><Link to="/projects">Projects</Link></li>
-              <li><Link to="/insights">Insights</Link></li>
+              <li><Link to="/contact">Contact</Link></li>
             </ul>
-          </div>
+          </nav>
+
+          <nav className="footer-col" aria-label="Technology and industry">
+            <div className="footer-link-group">
+              <h4>Technology</h4>
+              <ul>
+                <li><a href="https://cyber.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Cyber</a></li>
+                <li><a href="https://eng.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Engineering</a></li>
+              </ul>
+            </div>
+            <div className="footer-link-group">
+              <h4>Industry</h4>
+              <ul>
+                <li><a href="https://ind.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Industrial Parks</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <nav className="footer-col" aria-label="Real estate and mobility">
+            <div className="footer-link-group">
+              <h4>Real Estate</h4>
+              <ul>
+                <li><a href="https://realty.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Realty</a></li>
+              </ul>
+            </div>
+            <div className="footer-link-group">
+              <h4>Mobility</h4>
+              <ul>
+                <li><a href="https://mobility.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Mobility</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <nav className="footer-col" aria-label="Education, finance, and agriculture">
+            <div className="footer-link-group">
+              <h4>Education</h4>
+              <ul>
+                <li><a href="https://edu.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Educational</a></li>
+              </ul>
+            </div>
+            <div className="footer-link-group">
+              <h4>Financial Inclusion</h4>
+              <ul>
+                <li><a href="https://moni.guegroup.com" target="_blank" rel="noopener noreferrer">GUEMONI Limited</a></li>
+              </ul>
+            </div>
+            <div className="footer-link-group">
+              <h4>Agriculture</h4>
+              <ul>
+                <li><a href="https://farm.guegroup.com" target="_blank" rel="noopener noreferrer">GUE Smart Farming</a></li>
+              </ul>
+            </div>
+          </nav>
         </div>
 
         <div className="footer-bottom">

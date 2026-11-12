@@ -14,13 +14,13 @@ import '../css/sectors.css';
 const SECTOR_ICONS = { Shield, Truck, Wrench, Building, Factory, GraduationCap, Sprout, Landmark };
 
 const sectorItems = [
-  { Icon: Shield,        title: 'Technology',       subtitle: 'Digital Systems and Cyber Infrastructure',    image: '/img/img%20(3).jpg', imageAlt: 'Digital systems team', summary: 'We design secure digital foundations with AI systems, cybersecurity, cloud engineering, and enterprise IT support.', services: ['Artificial Intelligence Systems', 'Cybersecurity Solutions', 'Cloud and DevOps Engineering', 'Enterprise IT Consulting'], subsidiarySlug: 'gue-cyber', companyLabel: 'Gue Cyber Limited' },
-  { Icon: Truck,         title: 'Mobility',          subtitle: 'Fleet, Transport and Smart Movement',         image: '/img/img%20(2).jpg', imageAlt: 'Mobility operations', summary: 'We develop mobility solutions that improve fleet efficiency, transport operations, and movement of goods and people.', services: ['Fleet Management', 'Vehicle Refurbishment', 'Commercial Transport Solutions', 'Smart Mobility Systems'], subsidiarySlug: 'gue-mobility', companyLabel: 'Gue Mobility Limited' },
-  { Icon: Wrench,        title: 'Engineering',       subtitle: 'Technical Services and Industrial Execution',  image: '/img/img%20(1).jpg', imageAlt: 'Engineering team', summary: 'We deliver engineering services that support infrastructure delivery, technical procurement, and industrial reliability.', services: ['Industrial Engineering Services', 'Process Optimization', 'Plant Setup Support', 'Technical Procurement'], subsidiarySlug: 'gue-engineering', companyLabel: 'Gue Engineering Limited' },
-  { Icon: Building,      title: 'Real Estate',       subtitle: 'Land Development and Built Assets',           image: '/img/hero.png',       imageAlt: 'Real estate development', summary: 'We create value through industrial real estate, property development, and logistics-ready land strategies.', services: ['Industrial Real Estate Development', 'Property Asset Management', 'Strategic Land Development', 'Commercial Infrastructure'], subsidiarySlug: 'gue-realty', companyLabel: 'Gue Realty Limited' },
-  { Icon: Factory,       title: 'Manufacturing',     subtitle: 'Production Systems and Industrial Output',     image: '/img/img%20(5).jpg', imageAlt: 'Manufacturing', summary: 'We support manufacturing with production systems, fabrication capability, and industrial supply chain support.', services: ['Production Systems', 'Equipment Fabrication', 'Industrial Supply', 'Manufacturing Support'], subsidiarySlug: 'gue-industrial-parks', websiteUrl: 'https://www.gueindustries.com/', companyLabel: 'Gue Industrial Parks Ltd' },
-  { Icon: GraduationCap, title: 'Education',         subtitle: 'Workforce Development and Technical Training', image: '/img/img%20(4).jpg', imageAlt: 'Training', summary: 'We build education pathways that strengthen technical skills, digital literacy, and long-term workforce readiness.', services: ['Technical Training', 'Workforce Upskilling', 'STEM Education Initiatives', 'Capacity Development'], subsidiarySlug: 'gue-educational', companyLabel: 'Gue Educational Limited' },
-  { Icon: Sprout,        title: 'Smart Agriculture', subtitle: 'Agro-Industrial Value Chains',                image: '/img/img%20(1).jpg', imageAlt: 'Agriculture', summary: 'We operate integrated farming systems across poultry, goat and cattle rearing, fish farming, and agricultural input supply.', services: ['Poultry Production (Chicken)', 'Goat and Cattle Farming', 'Fish Farming and Aquaculture', 'Agricultural Inputs Supply'], subsidiarySlug: 'gue-smart-farming', companyLabel: 'Gue Smart Farming Ltd' },
+  { Icon: Shield,        title: 'Technology',       subtitle: 'Cybersecurity, IT Support and CBT Services',   image: '/img/img%20(3).jpg', imageAlt: 'Digital systems team', summary: 'Gue Cyber provides IT support, cybersecurity awareness and training, computer-based testing, and related digital services.', services: ['IT Support and System Maintenance', 'Cybersecurity Awareness Training', 'CBT Testing Services', 'Printing and Digital Services'], subsidiarySlug: 'gue-cyber', companyLabel: 'Gue Cyber Limited' },
+  { Icon: Truck,         title: 'Mobility',          subtitle: 'Electric Vehicles, Fleet and Smart Movement', image: '/img/img%20(2).jpg', imageAlt: 'Mobility operations', summary: 'Gue Mobility provides electric-vehicle solutions, vehicle refurbishment and assembly, fleet services, logistics, and smart mobility systems.', services: ['Electric Vehicle Solutions', 'Vehicle Refurbishment and Assembly', 'Fleet Management', 'Logistics and Smart Mobility Systems'], subsidiarySlug: 'gue-mobility', companyLabel: 'Gue Mobility Limited' },
+  { Icon: Wrench,        title: 'Engineering',       subtitle: 'Software Engineering, AI and Cloud',           image: '/img/img%20(1).jpg', imageAlt: 'Engineering team', summary: 'GUE Engineering develops software and SaaS products, builds AI-powered automation, and delivers DevOps, cloud engineering, and technology training.', services: ['Custom Software Development', 'AI-Powered Workflow Automation', 'SaaS and Open-Source Solutions', 'DevOps and Cloud Engineering'], subsidiarySlug: 'gue-engineering', companyLabel: 'Gue Engineering Limited' },
+  { Icon: Building,      title: 'Real Estate',       subtitle: 'Property Marketing, Development and Management', image: '/img/hero.png', imageAlt: 'Real estate development', summary: 'Gue Realty supports property marketing, investment, development, appraisal, and asset management for residential and commercial real estate.', services: ['Real Estate Marketing and Sales', 'Property Investment', 'Residential and Commercial Development', 'Appraisal and Asset Management'], subsidiarySlug: 'gue-realty', companyLabel: 'Gue Realty Limited' },
+  { Icon: Factory,       title: 'Manufacturing',     subtitle: 'Consumer Goods Production and Packaging',      image: '/img/img%20(5).jpg', imageAlt: 'Manufacturing', summary: 'Gue Industrial Parks focuses on manufacturing, processing, and packaging consumer goods, food products, and animal feeds.', services: ['Household Consumer Goods', 'Baby and Adult Food Products', 'Animal Feeds', 'Contract Manufacturing and Packaging'], subsidiarySlug: 'gue-industrial-parks', websiteUrl: 'https://ind.guegroup.com', companyLabel: 'Gue Industrial Parks Ltd' },
+  { Icon: GraduationCap, title: 'Education',         subtitle: 'Skills Training, Digital Learning and Education Management', image: '/img/img%20(4).jpg', imageAlt: 'Training', summary: 'Gue Educational manages education and skills initiatives, including its Skills Training Center, which offers five NBTE-approved trades, alongside digital learning and workforce development.', services: ['Skills Training Center — Five NBTE-Approved Trades', 'Technical and Vocational Training', 'Digital Learning and LMS', 'School Management and Workforce Development'], subsidiarySlug: 'gue-educational', companyLabel: 'Gue Educational Limited' },
+  { Icon: Sprout,        title: 'Smart Agriculture', subtitle: 'Crop Production, Livestock and Aquaculture',  image: '/img/img%20(1).jpg', imageAlt: 'Agriculture', summary: 'Gue Smart Farming combines crop production, livestock, aquaculture, smart farming technology, agricultural processing, and export.', services: ['Crop Production', 'Livestock Farming', 'Aquaculture', 'Processing, Packaging and Export'], subsidiarySlug: 'gue-smart-farming', companyLabel: 'Gue Smart Farming Ltd' },
   { Icon: Landmark,      title: 'Financial Inclusion', subtitle: 'Agency Banking and Business Advisory',        image: '/img/img%20(4).jpg', imageAlt: 'Financial inclusion and business advisory', summary: 'We expand access to financial services in rural communities through UBA Moni agency banking and practical business advisory support.', services: ['UBA Moni Aggregator Services', 'Agent Network Oversight', 'Rural Financial Inclusion', 'Business Advisory Services'], subsidiarySlug: 'gue-moni', companyLabel: 'GUEMONI LIMITED' },
 ];
 
@@ -52,7 +52,7 @@ const Sectors = () => {
           </h1>
           <p className="reveal" style={{ transitionDelay: '160ms' }}>
             These sectors are the operating platforms inside Gue Group's holding-company structure.
-            Each one is designed to create value through focused operating capabilities across Nigeria and Belgium.
+            Each one is designed to create value through focused operating capabilities across Nigeria.
           </p>
 
           {/* Sector icon grid */}
@@ -81,7 +81,7 @@ const Sectors = () => {
 
             <div className="sectors-lead__stats" aria-label="Group sector highlights">
               <div className="sectors-lead__stat">
-                <strong>9</strong>
+                <strong>8</strong>
                 <span>Active subsidiaries</span>
               </div>
               <div className="sectors-lead__stat">
@@ -89,8 +89,8 @@ const Sectors = () => {
                 <span>Operating sectors</span>
               </div>
               <div className="sectors-lead__stat">
-                <strong>2</strong>
-                <span>Countries of operation</span>
+                <strong>1</strong>
+                <span>Country of operation</span>
               </div>
             </div>
           </div>
