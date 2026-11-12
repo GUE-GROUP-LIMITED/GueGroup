@@ -439,6 +439,7 @@
   .nav-mega.open .nav-mega__panel,
   .nav-mega:focus-within .nav-mega__panel {
     display: block;
+    transform: none;
   }
 
   .nav-mega__grid {

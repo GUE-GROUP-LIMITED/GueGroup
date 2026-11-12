@@ -211,7 +211,7 @@
   transition: color var(--dur-fast) ease;
 }
 
-a.contact-detail__value:hover { color: #CC2020; }
+a.contact-detail__value:hover { color: #047857; }
 
 .contact-map {
   border-radius: var(--r-xl);

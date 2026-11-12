@@ -37,9 +37,9 @@
 }
 
 .sectors-hero__icon-item:hover {
-  background: linear-gradient(90deg, rgba(204,32,32,.10), rgba(26,43,94,.08));
-  border-color: rgba(204,32,32,.35);
-  color: #0F1A3A;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+  color: #047857;
 }
 
 .sectors-lead {
