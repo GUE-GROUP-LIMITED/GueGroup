@@ -116,7 +116,6 @@ const Sectors = () => {
                     </div>
                   </div>
                   <div className="sector-card__body">
-                    <span className="sector-card__num">0{i + 1}</span>
                     <h2>{sector.title}</h2>
                     <p className="sector-card__sub">{sector.subtitle}</p>
                     <p>{sector.summary}</p>

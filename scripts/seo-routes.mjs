@@ -1,4 +1,5 @@
 export const siteUrl = "https://www.guegroup.com";
+import companies from "../src/data/companies.js";
 
 export const routes = [
   {
@@ -20,6 +21,18 @@ export const routes = [
       inLanguage: "en-NG",
     },
   },
+  {
+    path: "/businesses",
+    title: "Our Businesses | Gue Group Limited",
+    description: "Explore Gue Group's eight operating companies across technology, engineering, real estate, agriculture, manufacturing, education, mobility, and financial inclusion.",
+    schema: null,
+  },
+  ...companies.map((company) => ({
+    path: `/businesses/${company.slug}`,
+    title: `${company.name} | Gue Group Limited`,
+    description: company.description,
+    schema: null,
+  })),
   {
     path: "/sectors",
     title: "Sectors | Gue Group Limited",

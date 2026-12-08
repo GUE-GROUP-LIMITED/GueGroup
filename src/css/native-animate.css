@@ -1,9 +1,9 @@
 :root {
-  --background-color: #07111D;
+  --background-color: #f3f1e9;
   /* Background color for the entire website, including individual sections */
-  --default-color: #C4D4E8;
+  --default-color: #1c2520;
   /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #F0F6FF;
+  --heading-color: #1c2520;
   /* Color for headings, subheadings and title throughout the website */
   --accent-color: #059669;
   /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */

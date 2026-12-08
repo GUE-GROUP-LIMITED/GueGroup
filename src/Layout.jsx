@@ -2,6 +2,8 @@ import React, { lazy, Suspense, useEffect } from "react";
 import Statecontext from "./state/Statecontext";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import Suspenser from "./components/layout/Suspenser";
+import companies from "./data/companies";
+import SiteMotion from "./components/layout/SiteMotion";
 
 const AppBody = lazy(() => import("./components/layout/AppBody"));
 const Home = lazy(() => import("./pages/Home"));
@@ -15,6 +17,7 @@ const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const TermsOfService = lazy(() => import("./pages/TermsOfService"));
 const CookiePolicy = lazy(() => import("./pages/CookiePolicy"));
 const Projects = lazy(() => import("./pages/Projects"));
+const Businesses = lazy(() => import("./pages/Businesses"));
 
 const SITE_URL = "https://www.guegroup.com";
 const DEFAULT_TITLE = "Gue Group Limited | Integrated Multi-Sector Holding Company";
@@ -28,6 +31,10 @@ const SEO_BY_PATH = {
   "/about": {
     title: "About Gue Group Limited | Governance, Leadership and History",
     description: "Learn about Gue Group Limited, its leadership structure, corporate history, and mission as a multi-sector holding company operating across Nigeria.",
+  },
+  "/businesses": {
+    title: "Our Businesses | Gue Group Limited",
+    description: "Explore Gue Group's eight operating companies across technology, engineering, real estate, agriculture, manufacturing, education, mobility, and financial inclusion.",
   },
   "/sectors": {
     title: "Sectors | Gue Group Limited",
@@ -106,7 +113,8 @@ const RouteSeo = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const seo = SEO_BY_PATH[pathname] || {
+    const business = pathname.startsWith("/businesses/") ? companies.find((company) => pathname === `/businesses/${company.slug}`) : null;
+    const seo = (business ? { title: `${business.name} | Gue Group Limited`, description: business.description } : SEO_BY_PATH[pathname]) || {
       title: DEFAULT_TITLE,
       description: DEFAULT_DESCRIPTION,
     };
@@ -179,6 +187,7 @@ const UILayout = () => {
   return (
     <div>
       <RouteSeo />
+      <SiteMotion />
       <ScrollToTop />
       <header></header>
       <Suspense fallback={<Suspenser />}>
@@ -191,6 +200,8 @@ const UILayout = () => {
             element={<Navigate to={{ pathname: '/', hash: '#subsidiaries' }} replace />}
           />
           <Route path="about" element={<About />} />
+          <Route path="businesses" element={<Businesses />} />
+          <Route path="businesses/:slug" element={<Businesses />} />
           <Route path="sectors" element={<Sectors />} />
           <Route path="projects" element={<Projects />} />
           <Route path="sustainability" element={<Sustainability />} />

@@ -1,0 +1,38 @@
+:root{--motion-ease:cubic-bezier(.2,.7,.2,1)}
+.gg-motion-pending{opacity:0}
+html{scroll-padding-top:100px}
+.gg-button,.gg-menu-button,.rp-filter button{transition:background .25s,color .25s,box-shadow .3s,transform .3s var(--motion-ease)}
+.gg-button:active,.gg-menu-button:active,.rp-filter button:active{transform:scale(.97)}
+.gg-text-link svg,.gg-button svg,.gg-footer__headline svg,.gg-menu__cta svg{transition:transform .35s var(--motion-ease)}
+.gg-text-link:hover svg,.gg-button:hover svg,.gg-footer__headline:hover svg,.gg-menu__cta:hover svg{transform:translate(3px,-3px)}
+.gg-text-link{transition:color .25s}
+.gg-menu__links a{transition:color .25s,padding .35s var(--motion-ease),opacity .45s var(--motion-ease),transform .55s var(--motion-ease)}
+.gg-menu:not(.gg-menu--open) .gg-menu__links a{opacity:0;transform:translateY(15px)}
+.gg-menu--open .gg-menu__links a:nth-child(2){transition-delay:30ms}
+.gg-menu--open .gg-menu__links a:nth-child(3){transition-delay:60ms}
+.gg-menu--open .gg-menu__links a:nth-child(4){transition-delay:90ms}
+.gg-menu--open .gg-menu__links a:nth-child(5){transition-delay:120ms}
+.gg-menu--open .gg-menu__links a:nth-child(6){transition-delay:150ms}
+.gg-menu--open .gg-menu__links a:nth-child(7){transition-delay:180ms}
+.gg-menu--open .gg-menu__links a:nth-child(8){transition-delay:210ms}
+.rp-field :is(input,select,textarea){transition:border-color .25s,box-shadow .25s,background .25s}
+.rp-field :is(input,select,textarea):focus{outline:none;border-color:var(--gg-green);background:#fff;box-shadow:0 0 0 3px rgba(11,107,75,.12)}
+.rp-field:focus-within label{color:var(--gg-green)}
+.gg-footer__nav a,.rp-socials a{transition:color .25s,transform .3s var(--motion-ease)}
+.gg-footer__nav a:hover{transform:translateX(4px)}
+.rp-filter button:hover{background:#dae4d5}
+.rp-filter button[aria-pressed=true]:hover{background:var(--gg-green)}
+@media(hover:hover) and (pointer:fine){
+ .gg-button:hover{box-shadow:0 8px 22px rgba(28,37,32,.14)}
+ .rp-team article{transition:transform .35s var(--motion-ease),box-shadow .35s var(--motion-ease)}
+ .rp-team article:hover{transform:translateY(-4px);box-shadow:0 2px 0 var(--gg-green)}
+ .rp-projects article{transition:border-color .3s}
+ .rp-projects article:hover{border-color:var(--gg-green)}
+ .gg-business-row__arrow{transition:transform .3s}
+ .gg-business-row:hover .gg-business-row__arrow{transform:translate(3px,-3px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .gg-motion-pending{opacity:1}
+ html:root{scroll-behavior:auto!important}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}
+}

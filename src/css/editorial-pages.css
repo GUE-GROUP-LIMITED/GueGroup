@@ -1,0 +1,128 @@
+/* Shared editorial system for the remaining routed pages. */
+main.about-page,main.sectors-page,main.projects-page,main.insights-page,main.ir-page,main.careers-page,main.contact-page,main.policy-page{background:#f3f1e9!important;color:#1c2520!important;overflow:hidden}
+main:is(.about-page,.sectors-page,.projects-page,.insights-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.container,.hero-container,.projects-container,.insights-container,.policy-container,.policy-hero-container){width:min(calc(100% - 2 * var(--gg-gutter)),1360px);max-width:1440px;margin-inline:auto}
+main:is(.about-page,.sectors-page,.projects-page,.insights-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.badge,.hero-badge,.section-label,.policy-badge){display:inline-flex;align-items:center;width:auto;padding:0;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#0b6b4b!important;font:700 .72rem/1.4 'DM Sans',sans-serif!important;letter-spacing:.16em;text-transform:uppercase}
+main:is(.about-page,.sectors-page,.projects-page,.insights-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(h1,h2,h3,h4){color:#1c2520!important;font-family:'DM Sans',sans-serif!important;letter-spacing:-.055em!important}
+main:is(.about-page,.sectors-page,.projects-page,.insights-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(p,li){color:#526158;line-height:1.65}
+main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page) .page-hero,main.projects-page .projects-hero,main.policy-page .policy-hero{position:relative;min-height:0!important;padding:175px 0 100px!important;background:#e6e9df!important;color:#1c2520!important;border-bottom:1px solid rgba(28,37,32,.18)}
+main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page) .page-hero:before,main.projects-page .projects-hero:before,main.policy-page .policy-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 86% 15%,rgba(11,107,75,.12),transparent 38%);pointer-events:none}
+main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.page-hero h1,.projects-hero h1,.policy-hero h1){max-width:1050px;font-size:clamp(4rem,8vw,8.5rem)!important;line-height:.96!important;margin:25px 0!important;color:#1c2520!important;text-shadow:none!important}
+main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.page-hero p,.projects-hero p,.policy-hero p){max-width:720px;font-size:clamp(1.12rem,1.6vw,1.4rem)!important;line-height:1.6!important;color:#526158!important}
+main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page) .page-hero .container{position:relative;z-index:1}
+main.contact-page .contact-hero__inner{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;text-align:left!important}
+main.sectors-page .sectors-hero__inner{text-align:left!important}
+main.contact-page .contact-lead__copy{border:0!important;background:transparent!important;box-shadow:none!important}
+/* Recompose legacy page sections as editorial spreads with consistent rhythm. */
+main.about-page .about-page-hero__inner{grid-template-columns:1.2fr .8fr}
+main.about-page .about-page-hero__highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+main.about-page .about-highlight{border-bottom:1px solid rgba(28,37,32,.16);padding:18px 18px 18px 0}
+main.about-page .portfolio-panel__companies{display:grid;grid-template-columns:repeat(2,1fr);gap:0 20px}
+main.about-page .portfolio-company{border-bottom:1px solid rgba(28,37,32,.15);padding:13px 0}
+main.about-page .origin-grid{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(28,37,32,.2)}
+main.about-page .origin-card__year{font-size:2rem;font-weight:700;color:#0b6b4b}
+main.about-page .history-grid{max-width:1000px;margin:auto}
+main.about-page .model-pillars{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(28,37,32,.2)}
+main.about-page .model-pillar__icon{color:#0b6b4b;margin-bottom:20px}
+main.projects-page .projects-lead{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-bottom:100px}
+main.projects-page .projects-lead__cards{display:grid;grid-template-columns:1fr 1fr;align-content:start}
+main.projects-page .projects-intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end}
+main.projects-page .project-list{display:grid;grid-template-columns:1fr 1fr;gap:0 35px}
+main.projects-page .projects-cta{margin-top:70px}
+main.insights-page .insights-hero{display:flex;align-items:end;padding:150px max(40px,calc((100vw - 1440px)/2)) 85px;min-height:78vh}
+main.insights-page .insights-hero h1{max-width:1000px}
+main.insights-page .insights-hero-overlay{background:linear-gradient(90deg,rgba(13,28,20,.78),rgba(13,28,20,.08))!important}
+main.insights-page .sustainability-lead{display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:end;margin-bottom:90px}
+main.insights-page .sustainability-lead__stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(28,37,32,.2)}
+main.insights-page .sustainability-lead__stat{padding:20px 12px 20px 0}
+main.insights-page .insights-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(28,37,32,.2)}
+main.insights-page .insight-card{padding:30px 25px 35px 0!important}
+main.insights-page .insights-focus{margin-top:110px}
+main.insights-page .topic-grid{display:grid;grid-template-columns:repeat(2,1fr)}
+main.contact-page .contact-lead{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-bottom:100px}
+main.contact-page .contact-lead__cards{display:grid;grid-template-columns:1fr 1fr}
+main.contact-page .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr}
+main.contact-page .contact-form-wrap{padding-left:35px!important}
+@media(max-width:700px){
+ main.about-page :is(.about-page-hero__inner,.about-page-hero__highlights,.origin-grid,.model-pillars),main.projects-page :is(.projects-lead,.projects-intro,.project-list),main.insights-page :is(.sustainability-lead,.insights-grid,.topic-grid),main.contact-page :is(.contact-lead,.contact-lead__cards,.contact-grid){grid-template-columns:1fr}
+ main.about-page .team-grid{grid-template-columns:1fr}
+ main.insights-page .insights-hero{padding:140px 20px 65px}
+ main.contact-page .contact-form-wrap{padding-left:0!important}
+}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page) :is(.about-page-hero__inner,.ir-hero__inner,.careers-hero__inner){display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:6vw;align-items:center}
+main.about-page .about-page-hero__visual,main.ir-page .ir-hero__visual,main.careers-page .careers-hero__visual{min-width:0}
+main.about-page .portfolio-panel{border:1px solid rgba(28,37,32,.2);background:#f3f1e9;box-shadow:none;border-radius:0}
+main.about-page .about-page-hero__highlights{border-top:1px solid rgba(28,37,32,.18);border-bottom:1px solid rgba(28,37,32,.18);margin-block:35px;padding-block:15px}
+main.sectors-page .sectors-hero__icons{margin-top:55px;border-top:1px solid rgba(28,37,32,.18);padding-top:22px}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) .section{padding-block:115px!important}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) .section-head{max-width:1000px;text-align:left!important;margin:0 0 55px!important}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) .section-head h2,main.projects-page :is(.projects-lead h2,.projects-intro h2),main.insights-page :is(.sustainability-lead h2,.insights-focus h2){font-size:clamp(3rem,5.6vw,6.4rem)!important;line-height:1.02!important;margin:20px 0 25px}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) .section-head p{max-width:700px;font-size:1.17rem}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) :is(.origin-grid,.history-grid,.model-pillars,.sectors-lead__stats,.ir-highlights,.ir-thesis-grid,.ir-exposure-grid,.ir-gov-grid,.careers-grid,.benefits-grid,.contact-lead__cards){gap:0!important}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) :is(.origin-card,.history-item,.model-pillar,.ir-highlight,.ir-thesis-card,.ir-exposure-card,.ir-gov-card,.careers-card,.benefit-card,.contact-lead__cards article){background:transparent!important;border:0!important;border-top:1px solid rgba(28,37,32,.24)!important;border-radius:0!important;box-shadow:none!important;padding:30px 24px 38px 0!important;transform:none!important}
+main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) :is(.origin-card,.history-item,.model-pillar,.ir-highlight,.ir-thesis-card,.ir-exposure-card,.ir-gov-card,.careers-card,.benefit-card,.contact-lead__cards article):hover{background:rgba(11,107,75,.035)!important}
+main.about-page .history-item__year,main.ir-page .ir-highlight__value{color:#0b6b4b!important}
+main.about-page .team-level{border-top:1px solid rgba(28,37,32,.2);padding-top:30px;margin-top:70px}
+main.about-page .team-card{background:transparent;border:0;border-radius:0;box-shadow:none}
+main.about-page .team-card__img{border-radius:0;overflow:hidden}
+main.about-page .team-card__body{padding:24px 0;border-bottom:1px solid rgba(28,37,32,.2)}
+main.about-page .team-grid{grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:24px}
+main.about-page .team-card{width:100%;max-width:none}
+main.sectors-page .sectors-lead__inner,main.contact-page .contact-lead,main.careers-page .careers-lead,main.projects-page .projects-lead,main.insights-page .sustainability-lead{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+main.sectors-page .sectors-grid{display:block!important}
+main.sectors-page .sector-card{display:grid!important;grid-template-columns:35% 1fr;gap:5vw;align-items:center;margin:0!important;padding:35px 0!important;border:0!important;border-top:1px solid rgba(28,37,32,.2)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+main.sectors-page .sector-card:last-child{border-bottom:1px solid rgba(28,37,32,.2)!important}
+main.sectors-page .sector-card__img{height:330px!important;border-radius:0!important}
+main.sectors-page .sector-card__body{padding:0!important}
+main.sectors-page .sector-card h2{font-size:clamp(2.4rem,4vw,4.5rem)!important;line-height:1}
+main.sectors-page .sector-card__services{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}
+main.sectors-page .sector-card__services li{border:1px solid rgba(28,37,32,.2);border-radius:99px;padding:8px 13px;font-size:.78rem}
+main.sectors-page .sector-card__services{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+main.sectors-page .sector-card__services li{background:transparent!important;box-shadow:none!important}
+main.sectors-page .sectors-cta,main.projects-page .projects-cta,main.ir-page :is(.ir-contact,.ir-reports),main.careers-page .careers-apply{border-radius:0!important;box-shadow:none!important;background:#d9e1d3!important;color:#1c2520!important;padding:65px!important}
+main.projects-page .projects-content,main.insights-page .insights-content{padding:110px 0!important;background:#f3f1e9!important}
+main.projects-page .projects-lead__cards{gap:0}
+main.projects-page .projects-lead__cards>*{background:transparent;border:0;border-top:1px solid rgba(28,37,32,.2);border-radius:0;box-shadow:none;padding:25px 15px 25px 0}
+main.projects-page .projects-intro{padding:90px 0;border-block:1px solid rgba(28,37,32,.2)}
+main.projects-page .category-section{padding:60px 0;border-bottom:1px solid rgba(28,37,32,.2)}
+main.projects-page .category-section h2{font-size:clamp(2.5rem,4vw,4.5rem)!important}
+main.projects-page .project-item{background:transparent!important;border:0!important;border-top:1px solid rgba(28,37,32,.18)!important;border-radius:0!important;box-shadow:none!important;padding:24px 0!important}
+main.insights-page .insights-hero{min-height:75vh}
+main.insights-page .insights-hero h1{font-size:clamp(4rem,8vw,8.5rem)!important;line-height:.95!important;letter-spacing:-.06em}
+main.insights-page .sustainability-esg-spotlight{background:#d9e1d3!important;color:#1c2520!important;padding-block:110px}
+main.insights-page .about-esg{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+main.insights-page .esg-card,main.insights-page .insight-card,main.insights-page .topic-item{background:transparent!important;border:0!important;border-top:1px solid rgba(28,37,32,.2)!important;border-radius:0!important;box-shadow:none!important;padding:30px 0!important}
+main.insights-page .insights-grid{gap:28px}
+main.ir-page :is(.ir-section,.ir-return-panel,.ir-structure-node){border-radius:0!important;box-shadow:none!important}
+main.ir-page .ir-section{padding-block:75px;border-top:1px solid rgba(28,37,32,.2)}
+main.ir-page .ir-return-panel{background:#e7e9df!important;padding:55px!important}
+main.contact-page .contact-grid{gap:7vw}
+main.contact-page :is(.contact-info,.contact-form-wrap){background:transparent!important;border:0!important;border-top:1px solid rgba(28,37,32,.2)!important;border-radius:0!important;box-shadow:none!important;padding:35px 0!important}
+main.contact-page .contact-form-header__icon,main.contact-page .contact-detail__icon{background:#d9e1d3!important;color:#0b6b4b!important;border-radius:50%}
+main.contact-page :is(input,textarea,select){background:#fff!important;border:1px solid #c7d0c3!important;border-radius:2px!important}
+main.contact-page .contact-map{border-radius:0;overflow:hidden}
+main.policy-page .policy-content{padding:90px 0;background:#f3f1e9}
+main.policy-page .policy-card{max-width:900px;margin:auto;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+main.policy-page .policy-card h2{font-size:clamp(2rem,3vw,3.2rem)!important;padding-top:30px;margin-top:55px;border-top:1px solid rgba(28,37,32,.2)}
+main.policy-page .policy-card :is(p,li){font-size:1.05rem;line-height:1.8}
+main.policy-page .policy-meta{border-bottom:1px solid rgba(28,37,32,.2);padding-bottom:25px}
+.gg-footer{background:#1c2921;color:#edf1e9;font-family:'DM Sans',sans-serif}
+.gg-footer .gg-shell{padding-top:100px}
+.gg-footer__top{border-bottom:1px solid rgba(255,255,255,.24);padding-bottom:90px}
+.gg-footer__top .gg-section-label{color:#aac9af}
+.gg-footer__headline{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-top:30px;color:#f0f3eb;font-size:clamp(4rem,8vw,9rem);font-weight:500;line-height:.95;letter-spacing:-.07em}
+.gg-footer__headline:hover{color:#b8d8b8}
+.gg-footer__headline em{font-family:var(--gg-font);font-style:normal;font-weight:inherit;letter-spacing:inherit;color:#a9c7ad}
+.gg-footer__headline svg{flex:none;width:clamp(45px,6vw,85px);height:auto;stroke-width:1}
+.gg-footer__middle{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:5vw;padding-block:65px 85px}
+.gg-footer__brand{font-size:2.1rem;font-weight:800;letter-spacing:-.09em;color:#f0f3eb}.gg-footer__brand span{color:#a9c7ad}
+.gg-footer__identity p{margin:20px 0 25px;font-size:1.05rem;line-height:1.5;color:#d1dfd1!important}
+.gg-footer__identity>a:last-child{border-bottom:1px solid #819886;padding-bottom:4px}
+.gg-footer__nav{display:flex;flex-direction:column;gap:12px}
+.gg-footer__nav>span,.gg-footer__address>span{color:#9eb5a1;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}
+.gg-footer__nav a,.gg-footer__address p,.gg-footer__identity>a:last-child{color:#e8eee4!important;font-size:.88rem;line-height:1.55}
+.gg-footer__nav a:hover,.gg-footer__bottom a:hover{color:#a9c7ad}
+.gg-footer__address p{margin:0}
+.gg-footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:25px;border-top:1px solid rgba(255,255,255,.24);padding:25px 0 35px;color:#9eb5a1;font-size:.72rem}
+.gg-footer__bottom div{display:flex;gap:25px}.gg-footer__bottom a{color:#c8d5ca}
+@media(max-width:900px){main:is(.about-page,.sectors-page,.projects-page,.insights-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.container,.hero-container,.projects-container,.insights-container,.policy-container,.policy-hero-container){width:min(calc(100% - 2 * var(--gg-gutter)),1360px)}main:is(.about-page,.sectors-page,.ir-page,.careers-page) :is(.about-page-hero__inner,.ir-hero__inner,.careers-hero__inner),main.insights-page .about-esg{grid-template-columns:1fr}main.sectors-page .sector-card{grid-template-columns:1fr}.gg-footer__middle{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.page-hero,.projects-hero,.policy-hero){padding:140px 0 65px!important}main:is(.about-page,.sectors-page,.projects-page,.ir-page,.careers-page,.contact-page,.policy-page) :is(.page-hero h1,.projects-hero h1,.policy-hero h1){font-size:clamp(3.4rem,13vw,5rem)!important}main:is(.about-page,.sectors-page,.ir-page,.careers-page,.contact-page) .section{padding-block:75px!important}main.sectors-page .sector-card__img{height:230px!important}main.projects-page .projects-content,main.insights-page .insights-content{padding:75px 0!important}main:is(.sectors-page,.projects-page,.ir-page,.careers-page) :is(.sectors-cta,.projects-cta,.ir-contact,.ir-reports,.careers-apply){padding:35px!important}.gg-footer .gg-shell{padding-top:75px}.gg-footer__top{padding-bottom:55px}.gg-footer__headline{font-size:clamp(3.5rem,12vw,5.5rem)}.gg-footer__middle{grid-template-columns:1fr 1fr;gap:40px 25px;padding-block:50px}.gg-footer__identity{grid-column:1/-1}.gg-footer__address{grid-column:1/-1}.gg-footer__bottom{flex-direction:column;align-items:start;gap:14px}.gg-footer__bottom div{gap:20px}}
